@@ -1,0 +1,1754 @@
+{
+  "vn": {
+    "more": false,
+    "results": [
+      {
+        "aliases": [
+          "朱雀四重奏"
+        ],
+        "alttitle": "朱雀四重奏 -\"最強\"ノ刀姫-",
+        "description": "The game is set in the 5th sea-top special district, the Sumiyoshi Academic Centre.\nThings seem somewhat strange today at Murakumo Academy, the only place you can learn Jindou.\nThe uniforms that were once unified are now all over the place, but the students don't seem find it strange at all.\nIt seems that a boundary has been set up all throughout the Sumiyoshi Academic Centre.\n\n[Translated from [url=https://dlsoft.dmm.co.jp/detail/spal_0198/]DMM[/url]]",
+        "developers": [
+          {
+            "id": "p7001",
+            "name": "CRYSTALiA",
+            "original": null
+          }
+        ],
+        "id": "v55293",
+        "length": 2,
+        "length_minutes": 128,
+        "length_votes": 11,
+        "relations": [
+          {
+            "id": "v21465",
+            "relation": "orig",
+            "relation_official": true,
+            "title": "Kizuna Kirameku Koi Iroha"
+          },
+          {
+            "id": "v28712",
+            "relation": "orig",
+            "relation_official": true,
+            "title": "Akatsuki Yureru Koi Akari"
+          },
+          {
+            "id": "v47880",
+            "relation": "orig",
+            "relation_official": true,
+            "title": "Setsuna ni Kakeru Koi Hanabi"
+          }
+        ],
+        "released": "2025-05-30",
+        "tags": [
+          {
+            "category": "cont",
+            "id": "g616",
+            "name": "Sword Wielding Protagonist",
+            "rating": 3,
+            "spoiler": 0
+          },
+          {
+            "category": "cont",
+            "id": "g47",
+            "name": "School",
+            "rating": 1,
+            "spoiler": 0
+          },
+          {
+            "category": "tech",
+            "id": "g355",
+            "name": "Brief NVL Scenes",
+            "rating": 1,
+            "spoiler": 0
+          },
+          {
+            "category": "cont",
+            "id": "g66",
+            "name": "Sword Combat",
+            "rating": 3,
+            "spoiler": 0
+          },
+          {
+            "category": "tech",
+            "id": "g32",
+            "name": "ADV",
+            "rating": 3,
+            "spoiler": 0
+          },
+          {
+            "category": "cont",
+            "id": "g293",
+            "name": "Confinement",
+            "rating": 3,
+            "spoiler": 0
+          },
+          {
+            "category": "cont",
+            "id": "g1196",
+            "name": "White Haired Heroine",
+            "rating": 2,
+            "spoiler": 0
+          },
+          {
+            "category": "cont",
+            "id": "g3161",
+            "name": "Non-twin Heroine Sisters",
+            "rating": 3,
+            "spoiler": 0
+          },
+          {
+            "category": "tech",
+            "id": "g145",
+            "name": "Linear Plot",
+            "rating": 2,
+            "spoiler": 0
+          },
+          {
+            "category": "tech",
+            "id": "g1646",
+            "name": "Varied Title Screens",
+            "rating": 1,
+            "spoiler": 0
+          }
+        ],
+        "title": "Suzaku Shijuusou -\"Saikyou\" no Katana Hime-",
+        "titles": [
+          {
+            "lang": "ja",
+            "latin": "Suzaku Shijuusou -\"Saikyou\" no Katana Hime-",
+            "main": true,
+            "official": true,
+            "title": "朱雀四重奏 -\"最強\"ノ刀姫-"
+          }
+        ]
+      }
+    ]
+  },
+  "characters_v55293": [
+    {
+      "aliases": [],
+      "description": "Romance: An older wife (年上女房)",
+      "id": "c62574",
+      "name": "Suzakuin Tsubaki",
+      "original": "朱雀院 椿",
+      "sex": [
+        "f",
+        "f"
+      ],
+      "vns": [
+        {
+          "id": "v21465",
+          "role": "primary",
+          "spoiler": 0
+        },
+        {
+          "id": "v23744",
+          "role": "primary",
+          "spoiler": 0
+        },
+        {
+          "id": "v28537",
+          "role": "primary",
+          "spoiler": 0
+        },
+        {
+          "id": "v55293",
+          "role": "primary",
+          "spoiler": 0
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "description": "[spoiler]She is one of the warrior (戦人) like Touki, a Saniwa that can fight. In other words, she can use her body as a medium to activate spirit katana.[/spoiler]",
+      "id": "c64321",
+      "name": "Suzakuin Miyako",
+      "original": "朱雀院 都子",
+      "sex": [
+        "f",
+        "f"
+      ],
+      "vns": [
+        {
+          "id": "v21465",
+          "role": "side",
+          "spoiler": 0
+        },
+        {
+          "id": "v23744",
+          "role": "side",
+          "spoiler": 0
+        },
+        {
+          "id": "v55293",
+          "role": "primary",
+          "spoiler": 0
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "description": null,
+      "id": "c91890",
+      "name": "Suzakuin Momiji",
+      "original": "朱雀院 紅葉",
+      "sex": [
+        "f",
+        "f"
+      ],
+      "vns": [
+        {
+          "id": "v28712",
+          "role": "primary",
+          "spoiler": 0
+        },
+        {
+          "id": "v31177",
+          "role": "primary",
+          "spoiler": 0
+        },
+        {
+          "id": "v55293",
+          "role": "primary",
+          "spoiler": 0
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "description": null,
+      "id": "c132292",
+      "name": "Suzakuin Nadeshiko",
+      "original": "朱雀院 撫子",
+      "sex": [
+        "f",
+        "f"
+      ],
+      "vns": [
+        {
+          "id": "v47880",
+          "role": "primary",
+          "spoiler": 0
+        },
+        {
+          "id": "v51363",
+          "role": "primary",
+          "spoiler": 0
+        },
+        {
+          "id": "v55293",
+          "role": "primary",
+          "spoiler": 0
+        }
+      ]
+    }
+  ],
+  "series_characters_by_vn": {
+    "v55293": [
+      {
+        "aliases": [],
+        "description": "Romance: An older wife (年上女房)",
+        "id": "c62574",
+        "name": "Suzakuin Tsubaki",
+        "original": "朱雀院 椿",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v28537",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v55293",
+            "role": "primary",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": "[spoiler]She is one of the warrior (戦人) like Touki, a Saniwa that can fight. In other words, she can use her body as a medium to activate spirit katana.[/spoiler]",
+        "id": "c64321",
+        "name": "Suzakuin Miyako",
+        "original": "朱雀院 都子",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v55293",
+            "role": "primary",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c91890",
+        "name": "Suzakuin Momiji",
+        "original": "朱雀院 紅葉",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v28712",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v31177",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v55293",
+            "role": "primary",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c132292",
+        "name": "Suzakuin Nadeshiko",
+        "original": "朱雀院 撫子",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v47880",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v51363",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v55293",
+            "role": "primary",
+            "spoiler": 0
+          }
+        ]
+      }
+    ],
+    "v21465": [
+      {
+        "aliases": [],
+        "description": "Romance: Good Wife, Wise Mother (良妻賢母)",
+        "id": "c62573",
+        "name": "Kamiizumi Saya",
+        "original": "上和泉 桜夜",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": "Romance: An older wife (年上女房)",
+        "id": "c62574",
+        "name": "Suzakuin Tsubaki",
+        "original": "朱雀院 椿",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v28537",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v55293",
+            "role": "primary",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [
+          "Shia",
+          "シア"
+        ],
+        "description": "Romance: Full of curiosity (好奇心旺盛)\n\nProtagonist's kouhai and daughter of weapon manufacturer owner outside Japan.",
+        "id": "c62575",
+        "name": "Freesia Godspeed",
+        "original": "フリージア・ゴッドスピード",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": "Romance: Meddlesome person (世話焼き)",
+        "id": "c62576",
+        "name": "Aihara Shion",
+        "original": "藍原 しおん",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v28538",
+            "role": "primary",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": "Ayase is a guardian deity for Sanjou Family [spoiler]but that is because Aihara Family work. Her origin is a curse from Byakko after Byakko killed by Kamiizumi's swordsman using a katana that forged by Sanjou blacksmith and blessed with spiritual power to become spirit sword by Aihara's shrine maiden at that time. Later that curse weakened by Aihara's shrine maiden and sealed to iron mirror as a guardian deity for Sanjou Family. But not all curse can sealed to iron mirror, the proof is like curse in Touki's body, that later named herself as Magatsumi though she said that she didn't have a name[/spoiler]",
+        "id": "c62577",
+        "name": "Ayase",
+        "original": "綾瀬",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [
+          "シショー",
+          "Shisho"
+        ],
+        "description": "[spoiler]Touki has the qualities of a [i]Saniwa[/i], a person who judges which god or spirit has taken possession of a miko (Shinto). Because this quality, he can be a vessel for any spirit like Magatsumi, Ayase, or rakshasa (a type of evil spirit). But Rakshasa are a special spirit exclusive for Kamiizumi Family, and since Touki has a blood relative with the Kamiizumi Family, he can awaken Rakshasa's blood. This Rakshasa's blood is the cause for his trauma against forging katana, and feelings of guilt towards murdering his childhood friend. He also possesses the qualities of a warrior (戦人), tailoring to a high combat effectiveness.[/spoiler]",
+        "id": "c63831",
+        "name": "Sanjou Touki",
+        "original": "三城 刀輝",
+        "sex": [
+          "m",
+          "m"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "main",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "main",
+            "spoiler": 0
+          },
+          {
+            "id": "v28537",
+            "role": "main",
+            "spoiler": 0
+          },
+          {
+            "id": "v28538",
+            "role": "main",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c64319",
+        "name": "Sengoku Aoi",
+        "original": "千石 葵",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c64320",
+        "name": "Ichouda Meina",
+        "original": "銀杏田 萌生菜",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": "[spoiler]She is one of the warrior (戦人) like Touki, a Saniwa that can fight. In other words, she can use her body as a medium to activate spirit katana.[/spoiler]",
+        "id": "c64321",
+        "name": "Suzakuin Miyako",
+        "original": "朱雀院 都子",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v55293",
+            "role": "primary",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c65005",
+        "name": "Sasaki Mikoto",
+        "original": "佐々木 巫琴",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v26242",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v28712",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v47880",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c65006",
+        "name": "Shinonome Hibari",
+        "original": "東雲 ひばり",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [
+          "Hiraga Densan Rei-Shiki Shikou-ki YSR-04E",
+          "平賀電算霊式試行機ＹＳＲ－０４Ｅ"
+        ],
+        "description": null,
+        "id": "c65007",
+        "name": "Yorishiro-kun",
+        "original": "ヨリシロくん",
+        "sex": null,
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      }
+    ],
+    "v23744": [
+      {
+        "aliases": [],
+        "description": "Romance: Good Wife, Wise Mother (良妻賢母)",
+        "id": "c62573",
+        "name": "Kamiizumi Saya",
+        "original": "上和泉 桜夜",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": "Romance: An older wife (年上女房)",
+        "id": "c62574",
+        "name": "Suzakuin Tsubaki",
+        "original": "朱雀院 椿",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v28537",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v55293",
+            "role": "primary",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [
+          "Shia",
+          "シア"
+        ],
+        "description": "Romance: Full of curiosity (好奇心旺盛)\n\nProtagonist's kouhai and daughter of weapon manufacturer owner outside Japan.",
+        "id": "c62575",
+        "name": "Freesia Godspeed",
+        "original": "フリージア・ゴッドスピード",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": "Romance: Meddlesome person (世話焼き)",
+        "id": "c62576",
+        "name": "Aihara Shion",
+        "original": "藍原 しおん",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v28538",
+            "role": "primary",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": "Ayase is a guardian deity for Sanjou Family [spoiler]but that is because Aihara Family work. Her origin is a curse from Byakko after Byakko killed by Kamiizumi's swordsman using a katana that forged by Sanjou blacksmith and blessed with spiritual power to become spirit sword by Aihara's shrine maiden at that time. Later that curse weakened by Aihara's shrine maiden and sealed to iron mirror as a guardian deity for Sanjou Family. But not all curse can sealed to iron mirror, the proof is like curse in Touki's body, that later named herself as Magatsumi though she said that she didn't have a name[/spoiler]",
+        "id": "c62577",
+        "name": "Ayase",
+        "original": "綾瀬",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [
+          "シショー",
+          "Shisho"
+        ],
+        "description": "[spoiler]Touki has the qualities of a [i]Saniwa[/i], a person who judges which god or spirit has taken possession of a miko (Shinto). Because this quality, he can be a vessel for any spirit like Magatsumi, Ayase, or rakshasa (a type of evil spirit). But Rakshasa are a special spirit exclusive for Kamiizumi Family, and since Touki has a blood relative with the Kamiizumi Family, he can awaken Rakshasa's blood. This Rakshasa's blood is the cause for his trauma against forging katana, and feelings of guilt towards murdering his childhood friend. He also possesses the qualities of a warrior (戦人), tailoring to a high combat effectiveness.[/spoiler]",
+        "id": "c63831",
+        "name": "Sanjou Touki",
+        "original": "三城 刀輝",
+        "sex": [
+          "m",
+          "m"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "main",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "main",
+            "spoiler": 0
+          },
+          {
+            "id": "v28537",
+            "role": "main",
+            "spoiler": 0
+          },
+          {
+            "id": "v28538",
+            "role": "main",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c64319",
+        "name": "Sengoku Aoi",
+        "original": "千石 葵",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c64320",
+        "name": "Ichouda Meina",
+        "original": "銀杏田 萌生菜",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": "[spoiler]She is one of the warrior (戦人) like Touki, a Saniwa that can fight. In other words, she can use her body as a medium to activate spirit katana.[/spoiler]",
+        "id": "c64321",
+        "name": "Suzakuin Miyako",
+        "original": "朱雀院 都子",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v55293",
+            "role": "primary",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c65005",
+        "name": "Sasaki Mikoto",
+        "original": "佐々木 巫琴",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v26242",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v28712",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v47880",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c65006",
+        "name": "Shinonome Hibari",
+        "original": "東雲 ひばり",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [
+          "Hiraga Densan Rei-Shiki Shikou-ki YSR-04E",
+          "平賀電算霊式試行機ＹＳＲ－０４Ｅ"
+        ],
+        "description": null,
+        "id": "c65007",
+        "name": "Yorishiro-kun",
+        "original": "ヨリシロくん",
+        "sex": null,
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [
+          "クレナイスザク"
+        ],
+        "description": "Affiliation: Origami maker \"KAMINAGI\"",
+        "id": "c76272",
+        "name": "Kaguya",
+        "original": "カグヤ",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      }
+    ],
+    "v28537": [
+      {
+        "aliases": [],
+        "description": "Romance: An older wife (年上女房)",
+        "id": "c62574",
+        "name": "Suzakuin Tsubaki",
+        "original": "朱雀院 椿",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v28537",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v55293",
+            "role": "primary",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [
+          "シショー",
+          "Shisho"
+        ],
+        "description": "[spoiler]Touki has the qualities of a [i]Saniwa[/i], a person who judges which god or spirit has taken possession of a miko (Shinto). Because this quality, he can be a vessel for any spirit like Magatsumi, Ayase, or rakshasa (a type of evil spirit). But Rakshasa are a special spirit exclusive for Kamiizumi Family, and since Touki has a blood relative with the Kamiizumi Family, he can awaken Rakshasa's blood. This Rakshasa's blood is the cause for his trauma against forging katana, and feelings of guilt towards murdering his childhood friend. He also possesses the qualities of a warrior (戦人), tailoring to a high combat effectiveness.[/spoiler]",
+        "id": "c63831",
+        "name": "Sanjou Touki",
+        "original": "三城 刀輝",
+        "sex": [
+          "m",
+          "m"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "main",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "main",
+            "spoiler": 0
+          },
+          {
+            "id": "v28537",
+            "role": "main",
+            "spoiler": 0
+          },
+          {
+            "id": "v28538",
+            "role": "main",
+            "spoiler": 0
+          }
+        ]
+      }
+    ],
+    "v28712": [
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c65005",
+        "name": "Sasaki Mikoto",
+        "original": "佐々木 巫琴",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v26242",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v28712",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v47880",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c91888",
+        "name": "Kazamine Setsugekka",
+        "original": "風嶺 雪月花",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v28712",
+            "role": "primary",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": "Protagonist best friend, Kuki Takahisa younger sister. She had a crush on protagonist ever since her childhood. First year student of martial arts section and part of special class, Takamuragumi.",
+        "id": "c91889",
+        "name": "Kuki Asahi",
+        "original": "九鬼 旭",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v28712",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v31178",
+            "role": "primary",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c91890",
+        "name": "Suzakuin Momiji",
+        "original": "朱雀院 紅葉",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v28712",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v31177",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v55293",
+            "role": "primary",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c91891",
+        "name": "Tobe Ririmu",
+        "original": "十部 梨々夢",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v28712",
+            "role": "primary",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c91892",
+        "name": "Muragaki Iori",
+        "original": "村垣 伊織",
+        "sex": [
+          "m",
+          "m"
+        ],
+        "vns": [
+          {
+            "id": "v28712",
+            "role": "main",
+            "spoiler": 0
+          },
+          {
+            "id": "v31177",
+            "role": "main",
+            "spoiler": 0
+          },
+          {
+            "id": "v31178",
+            "role": "main",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c92307",
+        "name": "Tennouji Victoria",
+        "original": "天王寺 ヴィクトリア",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v28712",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c92308",
+        "name": "Minamoto Shizuku",
+        "original": "源 雫",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v28712",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c92309",
+        "name": "Arakawa Sonomi",
+        "original": "荒川 園美",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v28712",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c92310",
+        "name": "Kazamine Keisetsu",
+        "original": "風嶺 蛍雪",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v28712",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c92970",
+        "name": "Suzakuin Miyako",
+        "original": "朱雀院 都子",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v28712",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c92971",
+        "name": "Suzakuin Tsubaki",
+        "original": "朱雀院 椿",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v28712",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": "Asahi's older brother.",
+        "id": "c94719",
+        "name": "Kuki Takahisa",
+        "original": "九鬼 隆久",
+        "sex": [
+          "m",
+          "m"
+        ],
+        "vns": [
+          {
+            "id": "v28712",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c157028",
+        "name": "Nakamura Sakura",
+        "original": "中邑 さくら",
+        "sex": null,
+        "vns": [
+          {
+            "id": "v28712",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v47880",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c157029",
+        "name": "Sassa Naruko",
+        "original": "佐々 鳴子",
+        "sex": null,
+        "vns": [
+          {
+            "id": "v28712",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v47880",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      }
+    ],
+    "v47880": [
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c65005",
+        "name": "Sasaki Mikoto",
+        "original": "佐々木 巫琴",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v21465",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v23744",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v26242",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v28712",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v47880",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c132290",
+        "name": "Takigawa Kazuma",
+        "original": "滝川 一馬",
+        "sex": [
+          "m",
+          "m"
+        ],
+        "vns": [
+          {
+            "id": "v47880",
+            "role": "main",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c132291",
+        "name": "Kuki Asahi",
+        "original": "九鬼 旭",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v47880",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c132292",
+        "name": "Suzakuin Nadeshiko",
+        "original": "朱雀院 撫子",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v47880",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v51363",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v55293",
+            "role": "primary",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c132293",
+        "name": "Takigawa Komari",
+        "original": "滝川  小鞠",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v47880",
+            "role": "primary",
+            "spoiler": 0
+          },
+          {
+            "id": "v51364",
+            "role": "primary",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [
+          "Pearl Wilhelmina Hanabusa"
+        ],
+        "description": null,
+        "id": "c132294",
+        "name": "Hanabusa Palvi",
+        "original": "英 パルヴィ",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v47880",
+            "role": "primary",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c132295",
+        "name": "Yagyuu Kurome",
+        "original": "柳生 クロメ",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v47880",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c132296",
+        "name": "Shibusawa Niina",
+        "original": "渋澤 ニーナ",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v47880",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [
+          "利郎",
+          "Toshiro"
+        ],
+        "description": "Juubee is his stage name as the 3rd strongest from the Yagyuu household. Toshiro is his real name.",
+        "id": "c132297",
+        "name": "Yagyuu Juubee",
+        "original": "柳生 十兵衛",
+        "sex": [
+          "m",
+          "m"
+        ],
+        "vns": [
+          {
+            "id": "v47880",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c132621",
+        "name": "Kazamine Uino",
+        "original": "風嶺 初乃",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v47880",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c132622",
+        "name": "Shirogane Mei",
+        "original": "白銀 メイ",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v47880",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c132623",
+        "name": "Ibagami Kuyou",
+        "original": "伊庭神 九曜",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v47880",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c132624",
+        "name": "Hanabusa Ibuki",
+        "original": "英 いぶき",
+        "sex": [
+          "f",
+          "f"
+        ],
+        "vns": [
+          {
+            "id": "v47880",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c157028",
+        "name": "Nakamura Sakura",
+        "original": "中邑 さくら",
+        "sex": null,
+        "vns": [
+          {
+            "id": "v28712",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v47880",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      },
+      {
+        "aliases": [],
+        "description": null,
+        "id": "c157029",
+        "name": "Sassa Naruko",
+        "original": "佐々 鳴子",
+        "sex": null,
+        "vns": [
+          {
+            "id": "v28712",
+            "role": "side",
+            "spoiler": 0
+          },
+          {
+            "id": "v47880",
+            "role": "side",
+            "spoiler": 0
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "dist_dir": "d:\\Documents\\Suzaku4\\dist",
+  "font_used_for_wrapping": "BarlowSemiCondensed-Medium.ttf",
+  "font_size": 30,
+  "text_draw_width": 840,
+  "wrap_width_px": 805,
+  "overlay": {
+    "path": "d:\\Documents\\Suzaku4\\dist\\suzaku4_en.dat",
+    "entries": 4630,
+    "size": 273847,
+    "sha256": "921aa2314910138c57f19da34ca94e1eb02228b8f36fe32550bd6374d9a492f0"
+  },
+  "csv_pac": {
+    "output": "d:\\Documents\\Suzaku4\\dist\\csv.pac",
+    "size": "34507",
+    "sha256": "0ec92e2822418acfe43938371a778e05d37063293a4995da7de2e6950ececde4",
+    "entries": "17"
+  },
+  "patch_pac": {
+    "output": "d:\\Documents\\Suzaku4\\dist\\patch.pac",
+    "size": "3918363",
+    "sha256": "f86d159f9b892ad9a8c2968cd7d9394c2f74879ddfd847c1e85342fbcb6a07b2",
+    "entries": "97"
+  },
+  "bundled_fonts": [
+    "BarlowSemiCondensed-Medium.ttf",
+    "EncodeSansSemiCondensed-Medium.ttf",
+    "FiraSansCondensed-Medium.ttf",
+    "FiraSansCondensed-Regular.ttf"
+  ],
+  "inject_stats": {
+    "files_total": 22,
+    "files_translated": 21,
+    "files_missing_kept_original": 0,
+    "records_updated": 2616,
+    "names_updated": 2014,
+    "overflow_warnings": [],
+    "tag_errors": [],
+    "encoding_errors": [],
+    "overflow_warning_count": 0
+  }
+}

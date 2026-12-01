@@ -1,0 +1,770 @@
+[
+  {
+    "name": "Tsubaki",
+    "message": "\"Fuuuuuu...\""
+  },
+  {
+    "message": "I let out a long, long breath."
+  },
+  {
+    "message": "...Truthfully, I don't want to fight anyone. But if I have no choice but to fight..."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I'll be the one to defeat everyone, no one else.\""
+  },
+  {
+    "message": "Because if I do that, I'm sure no one will have to die."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Oh my, still thinking you can win? That's pretty bold of you~. Even though you couldn't even beat me alone.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"The me you know is from a few months ago, Miyako-neesan. If you get cocky, I'll sweep the legs right out from under you.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Interesting. Let's see how much you've grown since then.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Wh-wh-what should we do, we have to stop them, Momiji-oneechan! Those two are totally serious about this!?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Isn't it fine? We were going to fight anyway.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I-I guess so. So does that mean I'm fighting you, Onee-chan?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hold on, strategy time first. I've got something to talk to you about, Nadeshiko.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hey, how about we all take down Miyako first?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Wh-whaaat!?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Think about it, Miyako is the oldest one here. Which means she's the one who's honed her skills the most.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Y-yeah, I guess you're right.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"If the three of us get picked off one by one, we're in big trouble. So before that happens, we take Miyako out first.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"But that basically means three-on-one, right? Doesn't that feel kind of cowardly?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Then how would you feel if the other three pointed their blades at you, Nadeshiko?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Hmm, that would mean everyone thinks I'm the strongest and not to be underestimated, right?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ah, that might actually make me a little happy.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Exactly, so I'm sure Miyako will be happy too.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I see! Then let's all fight Miyako-chan together!\""
+  },
+  {
+    "message": "In addition to me, who already has my blade drawn, Momiji-neesan and Nadeshiko-neesan also point their blades at Miyako-neesan."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Fufu, so I'm the first target, huh? How perilous~\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Enjoy that composure while you still can, Miyako.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"I wonder about that.\""
+  },
+  {
+    "message": "Miyako-neesan grinned and turned to face Nadeshiko-neesan."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hey Nadeshiko, do you really think what she just said is true?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Huh, what do you mean?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Sure, I might be the oldest one here, and maybe the strongest.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"But still, are you really okay with dancing to Momiji's tune? If anyone knows who the slyest of us four is, it's you, right, Nadeshiko?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"The slyest... Well, that's obviously Momiji-oneechan!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I'm not sly at all, not at all!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Momiji thinks she can easily fool you, Nadeshiko.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Remember that time long ago when we were all play-fighting with swords, made Tsubaki cry, and got scolded by Ojii-sama?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Yeah, that happened, that happened. He was super scary~\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Yet for some reason, Momiji, who was supposed to be play-fighting right there with us, was nowhere to be found.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Right, right! Only Miyako-chan and I got scolded~! And we were the only two made to scrub the floors!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"And there were also those times she'd call it 'allowance' and make us clean her room for pocket change, remember?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"There are tons of times! That was seriously awful!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"And even after all that, you're still going to listen to what Momiji says?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Muu~~! Now that I remember it, I'm getting kinda pissed off!\""
+  },
+  {
+    "message": "Spinning around, Nadeshiko-neesan points her blade at Momiji-neesan."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Momiji-oneechan is so unfair! I'm taking you down first after all!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"No, no, no! Miyako is way slyer than I am!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Saying things like that, you're just trying to manipulate me again, aren't you? I'm not falling for that trick anymore!\""
+  },
+  {
+    "message": "Pressed hard by Nadeshiko-neesan's onslaught, Momiji-neesan is forced on the defensive."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Miyako~ Bringing up stuff from the past is playing dirty!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"I believe they call that reaping what you sow?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hey, hey, look at her, Nadeshiko! Look at Miyako's face--she's clearly plotting something! You really think I'm more suspicious than that?!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Muu... I definitely think Miyako-chan has the face of a bad person.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Oh dear, I've been labeled a villain.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Come to think of it, Miyako-chan, you always seem like you're only thinking about yourself too~\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Well, I wouldn't deny it~\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Alright, it's decided! First, I'll take down Miyako-chan after all!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Phew, I'm glad you understand.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"And then, next I'll take down Momiji-oneechan!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hmm, well, whatever... Anyway, let's go with that.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Okay, here I come, Miyako-chan!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Sigh, well, fine by me. Though, Nadeshiko's sword is heavy~\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Not yet! This isn't even close to all I've got!!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Suzakuin Nadeshiko's ultimate technique--Garou Shikku!!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Haaaaaaahhh!!!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Kuh, the pressure is intense...!\""
+  },
+  {
+    "message": "Paying no mind to any counterattack, Nadeshiko-neesan charges in to point-blank range and corners Miyako-neesan."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"H-Hey, Nadeshiko-neesan! Miyako-neesan is my opponent...!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Useless, useless. Nadeshiko can't hear you.\""
+  },
+  {
+    "message": "Just as Momiji-neesan says, Nadeshiko-neesan ignores my call and snaps at Miyako-neesan like a wolf."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I was thinking of striking Miyako's opening in sync with Nadeshiko's charge, but coordinating with her in that state might be tough.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"............\""
+  },
+  {
+    "message": "Having Miyako-neesan taken from me is frustrating, but this works out nicely."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Momiji-neesan, there's something I want to ask you.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Go ahead, ask anything.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Why do we have to fight?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I explained it earlier, didn't I? Because it seems there's no other way to get out of here besides all of us performing the Sacred Martial Dedication.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"If you say so, Momiji-neesan, then it might actually be true.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"But I can't accept this at all. Even starting now, let's look for another way.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"We can't do that, Tsubaki.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"If we investigate more, we might find another way. In fact, I did find another method that has a slight possibility.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Then...!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"However, to make that method a reality, I'd need to undergo training. As I am right now, it's completely impossible to pull off.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Even so, there's still a way, right! Then you just need to train. I'll help too!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"You make it sound easy, but it could take years, or maybe even decades, before I can pull it off.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Can you wait that long? By then, you might already be a middle-aged woman, or even a grandma.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Th-That's...\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Tsubaki, I have a place I want to return to. There are people waiting for me. People who have lived the same time and walked alongside me.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"To give that up and spend years training and living here... Is that the kind of future you want, Tsubaki?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"............\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Tsubaki, I don't want any pointless fighting either.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"But from ancient times until now, the only one who has ever left Enmi's Insect Jar is the last person standing.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Tsubaki, are you willing to quietly step aside and give the spot to me?\""
+  },
+  {
+    "message": "...Momiji-neesan has a place she wants to return to. People waiting for her to come back."
+  },
+  {
+    "message": "But it's the exact same for me."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"...I also have a place I want to return to. People I want to see.\""
+  },
+  {
+    "message": "I want to live together with Saya-chan, Shion-chan, and Sia-chan. And more than anything, I want to see Touki-kun."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"There's no way I could ever give that up.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Right. Both you and I, and surely Miyako and Nadeshiko too.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Giving up what's precious to us and quietly stepping aside is out of the question. There is no such path for someone of the Suzakuin family.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"If it's truly precious to you, you carve out that path with your own blade.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"That's the path we chose, isn't it, Tsubaki?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"...Yeah, you're right.\""
+  },
+  {
+    "message": "If you're born into the Suzakuin family, you carve out your own path yourself."
+  },
+  {
+    "message": "That is the way of the Suzakuin, whose core creed is \"Self-Reliance.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Well then, I'll leave Miyako to Nadeshiko. Just waiting around is boring, so shall we start things off lightly too?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Sure. Though I'm not going to kill anyone.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"You're too soft, Tsubaki. I don't mind, but don't cry if you lose, okay?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"You're acting all high and mighty, but you shouldn't underestimate me. There's a clear gap in experience between you and me.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I'll teach you firsthand what that means!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"What's wrong? You're too slow, Momiji-neesan!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Kuh, so many strikes...!\""
+  },
+  {
+    "message": "A complaint involuntarily slips from my lips at Tsubaki's fierce onslaught."
+  },
+  {
+    "message": "The grown-up Tsubaki uses Dual-Wielding, and she's remarkably skilled at it. Because of that, I'm forced onto the defensive."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I thought Dual-Wielding was just a flashy performance, but to think you can actually use it so naturally...!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Something like this is easy with practice. If you can't handle it well, you just haven't practiced enough!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"No, no, normally that's completely impossible just from practicing!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"If normal practice isn't enough, you practice more. If that's still not enough, you add even more practice.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"You keep at it until you can do it. It's as simple as that.\""
+  },
+  {
+    "message": "Tsubaki stares straight at me with unwavering eyes. A chill runs down my spine."
+  },
+  {
+    "name": "Momiji",
+    "message": "(I see, so this is the gap in experience Tsubaki was talking about...!)"
+  },
+  {
+    "message": "Just how much training must it take for two blades to trace trajectories like flowing water without getting in each other's way?"
+  },
+  {
+    "message": "What I can say for certain is that the Tsubaki I am facing right now has gone through that mind-numbing amount of training."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Mgh, Tsubaki really is troublesome after all...!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I'm glad you think so, Momiji-neesan.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Otherwise, all my hard work wouldn't have been worth it!!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"That was close...!\""
+  },
+  {
+    "message": "While I was parrying one blade, the other slipped in from my blind spot. It nearly took my head off."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"This might be bad if I stay on the defensive...!\""
+  },
+  {
+    "message": "If I keep getting toyed with by her sheer number of strikes, I might end up taking a clean hit sooner or later."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Before that happens, I'll take the offensive!!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Hehe, I read you!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Damn it!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I can read that too.\""
+  },
+  {
+    "message": "Tsubaki effortlessly parries my flash of a strike."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Then how about this--?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Secret Art, Tsubame Gaeshi!!!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"It's useless. I've already got a counter for that too.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "(Ugh, nothing's getting through at all!)"
+  },
+  {
+    "message": "Her movements practically scream that everything was already accounted for. She's reading my hand completely."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"H-Hey, Tsubaki-chan, how are you so strong~?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I've fought against your student-era self in Yorishiro-kun countless times, Neesan. Which means I know everything you can do right now.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"You can figure out that much just from Yorishiro-kun!?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"There are things you can't grasp in one try. But if you keep at it ten times, a hundred times, you can push it to the absolute limit.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I've just been stubbornly doing that over and over!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Guh...!!\""
+  },
+  {
+    "message": "This is bad. I underestimated Tsubaki way too much."
+  },
+  {
+    "message": "Tsubaki has almost my entire repertoire covered. Meanwhile, I only know Tsubaki from when she was little."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"No choice, then. Guess I'll get serious--!\""
+  },
+  {
+    "message": "Sword techniques used, telegraphing motions, spacing, tactical algorithms, offensive and defensive skills, frequent routines, combination patterns, and combination probabilities."
+  },
+  {
+    "message": "Line of sight, facial expressions, blinking, breathing techniques, muscle reflexes, habits, weight distribution, blind spot compensation, and every other physiological reaction."
+  },
+  {
+    "message": "And psychological tendencies, personality traits, interpersonal judgment, logical reasoning, processing speed, stress tolerance, emotional restraint--"
+  },
+  {
+    "message": "I've known Tsubaki well ever since she first picked up a sword."
+  },
+  {
+    "message": "Even though the current Tsubaki has added experience on top of that, the foundation is still an extension of it."
+  },
+  {
+    "message": "Therefore, my grasp of her is more than sufficient--it is complete."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Shingan no Kiwamete, Start--!!\""
+  },
+  {
+    "message": "In an instant, I switch my brain's circuits and begin the calculations."
+  },
+  {
+    "message": "First move: roughly 25 predicted opening actions. Second move: 298 nodes in the action tree."
+  },
+  {
+    "message": "Third move: 3,550. Fourth move: 47,593. Fifth move: 631,586. Sixth move: 10,784,018. Seventh, eighth, ninth, tenth--"
+  },
+  {
+    "message": "Forming an action tree up to 12 moves ahead, I derive the optimal solution from roughly 1.9e+23 terminal nodes of predicted futures."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Ngh, too many moves...!\""
+  },
+  {
+    "message": "According to my predictions, not only would it take a considerable number of moves to defeat Tsubaki, but the probability of winning was a borderline 63%."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Momiji-neesan, are you ready?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Yeah, but this is the end.\""
+  },
+  {
+    "message": "The fact that it takes so many moves to bring her down is also proof of just how much stronger Tsubaki has become."
+  },
+  {
+    "message": "Still, the path I need to take is set."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Here I come, Tsubaki.\""
+  },
+  {
+    "message": "Shifting gears up all at once, I begin tracing."
+  },
+  {
+    "message": "First move: a Tsubame Gaeshi from the very edge of my range--hit."
+  },
+  {
+    "message": "Second move: a flash aimed at countering her--98.83% match--reach +3.52 cm beyond prediction, correcting data--evaded."
+  },
+  {
+    "message": "Third move: after spinning around, I knock up her second blade's horizontal sweep and deliver a diagonal slash--hit."
+  },
+  {
+    "message": "Fourth move: hit. Fifth move: evaded. Sixth move: hit. Seventh move: hit. Eighth move: evaded. Ninth move: evaded--!"
+  },
+  {
+    "message": "Hit, evaded, hit, evaded, evaded, evaded, evaded, evaded--!!"
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Wh-what... I-I can't hit her...!?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"--I knew you'd come at me like that, Momiji-neesan.\""
+  },
+  {
+    "message": "Before I know it, both of Tsubaki's blades are free."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Crap...!!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"It's useless to run! Once you're in my territory, I'll never let you escape!!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Take this--Unnou Shinzui: Akebasami!!!\""
+  },
+  {
+    "message": "Blades closing in from both left and right--I barely manage to avoid being scissored in half."
+  },
+  {
+    "message": "However, I only managed to parry one of the blades. The other reaches my body--violently shredding my Barrier Jacket."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"No way, how can you move like that!?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I knew from the start that you'd use Shingan no Kiwamete, Momiji-neesan. And if I know that, I can counter it.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"You calculate your opponent's actions from their behavior, right, Neesan?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"But what do you think happens if lies are mixed into that?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Don't tell me... you've been mixing feints into all your words and actions up until now...?\""
+  },
+  {
+    "message": "That's impossible."
+  },
+  {
+    "message": "I constantly read every single casual movement, muscle twitch, eye movement, and expression of my opponent, storing it all in my brain's memory."
+  },
+  {
+    "message": "Even if someone could slip in one or two feints, maintaining consistency across all their words and actions is impossible."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"It's not impossible. If you practice, you can do it.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Th-that's not humanly possible...!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Miyako-neesan does it. So I figured I should be able to do it too. I practiced with that in mind, and I learned how.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"H-hahaha... that's a joke, right?\""
+  },
+  {
+    "message": "Certainly, Miyako does have a habit of disguising her usual self. I had vaguely realized that much."
+  },
+  {
+    "message": "But I never imagined even Tsubaki was putting on that kind of act."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"You see, I normally use Single-Blade Style, not Dual-Wielding. I only use Dual-Wielding against opponents I can't beat without it.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I switch between them. Many different versions of myself, depending on my opponent.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"...I see. That certainly was a blind spot.\""
+  },
+  {
+    "message": "It's hard to believe, but Tsubaki intentionally controls her everyday demeanor. Does that mean the Tsubaki I know is only a small part of her?"
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Still, lies won't work forever.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I suppose not. You're smart, Momiji-neesan. You never forget something once you've seen it, and the same trick won't work on you twice.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"That's why--I've prepared plenty of them just for you, Momiji-neesan. Dozens of versions of me that you don't know.\""
+  },
+  {
+    "message": "A chill involuntarily runs down my spine at the cruel smile Tsubaki shows."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"From here on, it's a battle of endurance, Momiji-neesan.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Which will come first: me showing everything I've got, or you falling?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Let's test which of us gives up first.\""
+  },
+  {
+    "message": "With those words, Tsubaki spread her two swords wide like wings--"
+  }
+]

@@ -1,0 +1,431 @@
+[
+  {
+    "message": "After Sasaki-sensei disappeared. We all returned to the Takamura Class classroom to discuss what to do next."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Now then, let's talk about what we're going to do from here.\""
+  },
+  {
+    "message": "Momiji-neesan stands in front and addresses us."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"What we learned from Sasaki-sensei's advice is that we're trapped inside this barrier.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"So, here's my proposal.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Going forward, I think the four of us should always act together. If anything happens, having someone nearby means we can deal with it.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"And together, we'll investigate this barrier. Well, I'll be the one doing most of the investigating, though.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"If we figure out how to deal with it, great. If they make a move on us before that, we'll eliminate them together.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Until we resolve this, we'll live together here. How does that sound?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I have no objections. I agree.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Yeah, yeah, I think that's a good idea!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Eh, I think I'm against it~\""
+  },
+  {
+    "message": "Miyako-neesan is the only one making a bothered face."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Why are you against it, Miyako?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"If we all move together, even with four heads, we only have the manpower of one, right? Splitting up to find the cause is faster.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Well, that's true. If that's what you want, Miyako, I don't mind if you act separately on your own.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Hold on, Miyako-neesan, you're way too uncooperative. At a time like this, we should be working together.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Oh my~ Is Tsubaki-chan scared of being alone~?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"This isn't the time for joking around. I'm saying you're acting way too arbitrarily, Miyako-neesan.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Isn't Self-Reliance the golden rule of our Suzakuin family?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"That depends on the time and place!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"The less confident people are in themselves, the more they want to flock together and depend on others.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Touki-kun isn't here for you to spoil yourself on, after all. So does that mean you want to depend on me instead?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Why you...!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Both of you, stop it.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Nadeshiko-neesan...\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Tsubaki-chan, Miyako-chan, fighting isn't good. We're sisters, so let's get along.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Getting along just because we're sisters... we're not kids, you know.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Being kids or not has nothing to do with it. We're sisters connected by blood. No matter how old we get, that will never change.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Even if we get married, even when we become grandmas. Onee-chan, Miyako-chan, and Tsubaki-chan--you're all my precious family.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"So, Miyako-chan. I want you to stay with us. That way, both I and everyone else can feel at ease.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"And what if I say no?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Miyako-chan, please.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hey, are you even listening to me?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Please, please, please, pleeeaaase!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"............\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Miyako-chan, please?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"...*sigh* Fine, I got it, I got it.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"You'll stay with us?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Yes, yes, I'll stay. A samurai never goes back on their word.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Phew, thank goodness! Gotcha, Miyako-chan~\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Oh my, Nadeshiko wrapped it all up.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Once Nadeshiko-neesan starts, she's pretty persistent, after all.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Good grief, I'm no match for Nadeshiko.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Now then, since that's all settled!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"What are we going to do?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Let's go back to our own rooms and take it easy~!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Nadeshiko, Miyako, and Tsubaki, you all have your own rooms in the dorm, right?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"We do, but before that, I have a question.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Oh, go ahead and say it, Tsubaki.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Don't tell me we're splitting up after this to go back to our own rooms and relax?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Huh, we can't?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "<s36>\"Of course we can't!!\"</s>"
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"We just decided a minute ago that 'from now on, the four of us will always stick together'! Are you trying to go back on that?!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Ugh... W-Well, yeah, but~\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I just thought having zero private time at all might be a bit tough. Don't you think so too, Miyako?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hehe, could it be that Momiji doesn't want to let us into her room?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ah, I get it. Momiji-oneechan's room is actually super messy, isn't it?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"*Gulp*!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"In that case, shall we all storm into Momiji's room first?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Aye, aye~ I'm in!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Wait, wait! I'll clean it up, so give me ten minutes!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"It's obvious you wouldn't even be done after an hour. Tsubaki, hold Momiji down.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Okay!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"H-Hey, stop it~~~!\""
+  },
+  {
+    "message": "Restraining a reluctant Momiji-neesan so she couldn't get in the way, we arrived at her private room."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Just as I thought, it really is messy...\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Whoa, it's packed with personal stuff...\""
+  },
+  {
+    "message": "Books and empty cans are scattered around the room, and several bulging trash bags are left sitting against the far wall."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Ugh~ That's why I didn't want to show you!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Momiji-neesan, for someone who's insanely smart, your life skills IQ is shockingly low.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I just don't want to waste brainpower on unnecessary things!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Then why don't you clean your room?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"C-Cleaning is more efficient when you do it all at once!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"That's typical lazy-person logic.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"H-Hey, everyone! It's an emergency!!\""
+  },
+  {
+    "message": "Nadeshiko-neesan rushes into the room in a panic."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"You've been going in and out of the room for a while now, what's wrong?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"This is my room!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Huh? Isn't it Momiji-neesan's room?\""
+  },
+  {
+    "message": "Unlike Momiji-neesan, Nadeshiko-neesan is good at tidying up. I can't possibly believe she's the owner of this room."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"The room I lived in was the corner room on the 5th floor, and this is the corner room on the 5th floor!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"I see, so Nadeshiko was using the same room as Momiji.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"What do you mean?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Inside this Sorcery Barrier where space-time is distorted, Momiji's room and Nadeshiko's room have probably merged into one.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Most likely, after Momiji graduated from the academy, Nadeshiko moved into this room once it became vacant.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Gasp, the little things I used are right here!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"So in other words, the two of your rooms fused together.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ehh, I don't want my room to fuse with Momiji-oneechan's room~, it's so dirty~\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Stop calling it dirty, dirty! It doesn't get in the way of living!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"But it's my room too, you know. And yet you've left it so messy, making it such a disaster...\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Then Nadeshiko can clean it up. I'll give you an allowance.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Yay, an allowance! I'll do it, I'll do it~!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Did you think I'd say that! I'm not falling for that anymore!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Tch... You've gotten smart-alecky.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Miyako-neesan, what should we do?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"I was living in Freesia-sama's room, and Tsubaki had a standard single room, right? This one is the biggest, so if we're going to live together, wouldn't this room be best?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"But this... isn't it impossible unless someone cleans it up?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Obviously, Momiji is the one who's going to clean it up.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Ehh, that's such a pain~. Everyone, help me out~.\""
+  },
+  {
+    "message": "Pleaded with by Momiji-neesan, the three younger sisters exchange glances."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Sigh, I guess it can't be helped... I'll help.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"If Tsubaki-chan is doing it, then I suppose I will too.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"If we just toss everything outside the room one after another, it'll be over in no time. We're inside a Sorcery Barrier anyway, so there's no need to worry.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Oh, right. It's not the real room, after all. So once we go back to the original world, everything will be back to normal.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Then that's a relief. Let's throw all the trash outside the room!\""
+  },
+  {
+    "message": "The older sisters triumphantly carry the unwanted things outside."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Well, common sense doesn't apply in the world of sorcery, though. When we get back, things might turn out outrageous.\""
+  },
+  {
+    "message": "Miyako-neesan flashes a wicked smile while carrying out the trash."
+  },
+  {
+    "message": "...I didn't hear anything, okay."
+  }
+]

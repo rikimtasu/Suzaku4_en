@@ -1,0 +1,137 @@
+# 朱雀四重奏 -"最強"ノ刀姫- (Suzaku Shijuusou -"Saikyou" no Katana Hime-) EN Glossary
+# Reference: https://vndb.org/v55293 (+ KATANA series VNDB v21465 / v28712 / v47880)
+# Format: JP<TAB>EN<TAB>Note
+
+# --- Characters (VNDB v55293 + KATANA Series Continuity) ---
+朱雀院紅葉	Suzakuin Momiji	Primary heroine (VNDB c91890), female, 1st/eldest Suzakuin sister (from Akatsuki Yureru Koi Akari era)
+紅葉	Momiji	Given name of Suzakuin Momiji (eldest sister; calls younger sisters without honorifics)
+朱雀院撫子	Suzakuin Nadeshiko	Primary heroine (VNDB c132292), female, 2nd Suzakuin sister, reigning Touji Gon-guuji (from Setsuna ni Kakeru Koi Hanabi era)
+撫子	Nadeshiko	Given name of Suzakuin Nadeshiko (2nd sister; calls Momiji 'Momiji-oneechan', Miyako/Tsubaki '-chan')
+朱雀院都子	Suzakuin Miyako	Primary heroine (VNDB c64321), female, 3rd Suzakuin sister, Freesia's maid (from Kizuna Kirameku Koi Iroha era)
+都子	Miyako	Given name of Suzakuin Miyako (3rd sister; physically older than Momiji/Nadeshiko in this cross-time story)
+朱雀院椿	Suzakuin Tsubaki	Primary heroine (VNDB c62574), female, 4th/youngest Suzakuin sister, Toujinegi (from Kizuna Kirameku Koi Iroha era)
+椿	Tsubaki	Given name of Suzakuin Tsubaki (youngest sister; calls all three older sisters '-neesan')
+朱雀院	Suzakuin	Surname of the Suzakuin family (Momiji, Nadeshiko, Miyako, Tsubaki, Masamori)
+佐々木巫琴	Sasaki Mikoto	Recurring series character (VNDB c65005), female, Murakumo Academy doctor
+佐々木	Sasaki	Surname of Sasaki Mikoto (often 'Sasaki-sensei')
+巫琴	Mikoto	Given name of Sasaki Mikoto (female)
+朱雀院柾盛	Suzakuin Masamori	The four sisters' grandfather (ruby: まさもり), retired master swordsman
+柾盛	Masamori	Given name of Suzakuin Masamori (male, sisters' grandfather)
+フリード	Freed	Male American underworld fighter in Miyako's US flashback (not Freesia)
+三城刀輝	Sanjou Touki	Kizuna Kirameku Koi Iroha protagonist (VNDB c63831), male; Tsubaki's love interest
+三城	Sanjou	Surname of Sanjou Touki
+刀輝	Touki	Given name of Sanjou Touki (male; called 'Touki-kun' by Tsubaki)
+上和泉桜夜	Kamiizumi Saya	Kizuna Kirameku Koi Iroha heroine (VNDB c62573), female
+上和泉	Kamiizumi	Surname of Kamiizumi Saya
+桜夜	Saya	Given name of Kamiizumi Saya (female; called 'Saya-chan' by Tsubaki)
+フリージア・ゴッドスピード	Freesia Godspeed	Kizuna heroine (VNDB c62575), female, Miyako's mistress
+フリージア	Freesia	Given name of Freesia Godspeed (female)
+シアちゃん	Sia-chan	Tsubaki's affectionate nickname for Freesia Godspeed
+藍原しおん	Aihara Shion	Kizuna heroine (VNDB c62576), female
+しおん	Shion	Given name of Aihara Shion (female)
+カグヤ	Kaguya	Tsubaki Renka / Kizuna character (VNDB c76272), female
+ヨリシロくん	Yorishiro-kun	Murakumo Academy mascot/device (VNDB c65007)
+風嶺雪月花	Kazamine Setsugekka	Yureaka heroine (VNDB c91888), female; also appears as a shadow opponent
+風嶺	Kazamine	Surname of Kazamine family (Setsugekka, Keisetsu, Uino)
+雪月花	Setsugekka	Given name of Kazamine Setsugekka (female)
+風嶺蛍雪	Kazamine Keisetsu	Yureaka side character (VNDB c92310), female
+蛍雪	Keisetsu	Given name of Kazamine Keisetsu (female)
+村垣伊織	Muragaki Iori	Yureaka protagonist (VNDB c91892), male, homeroom teacher ('Iori-sensei')
+伊織	Iori	Given name of Muragaki Iori (male)
+九鬼旭	Kuki Asahi	Yureaka heroine / Setsuna side character (VNDB c91889), female, #2 Enbushi
+旭	Asahi	Given name of Kuki Asahi (female)
+滝川一馬	Takigawa Kazuma	Setsuna ni Kakeru Koi Hanabi protagonist (VNDB c132290), male; taught Nadeshiko Rigen Isshin-ryuu
+一馬	Kazuma	Given name of Takigawa Kazuma (male; called 'Kazuma-san' by Nadeshiko)
+風嶺初乃	Kazamine Uino	Setsuna side character (VNDB c132621), female; Nadeshiko's partner/manager
+初乃	Uino	Given name of Kazamine Uino (female)
+滝川小鞠	Takigawa Komari	Setsuna heroine (VNDB c132293), female (appears in engine tail table)
+小鞠	Komari	Given name of Takigawa Komari
+英パルヴィ	Hanabusa Palvi	Setsuna heroine (VNDB c132294), female (appears in engine tail table)
+パルヴィ	Palvi	Given name of Hanabusa Palvi
+
+# --- Speaker Box Labels (All 19 TEXT.DAT Speakers) ---
+黒い闇の男	Man in Black Darkness	Speaker label
+ゆるい女の子	Laid-Back Girl	Speaker label
+ふんわりした女の子	Fluffy Girl	Speaker label
+謎の男	Mysterious Man	Speaker label
+雪月花の影	Shadow of Setsugekka	Speaker label
+？？？	???	Speaker label
+ちっこい椿	Little Tsubaki	Speaker label
+黒スーツの男	Man in a Black Suit	Speaker label
+紅葉＆撫子	Momiji & Nadeshiko	Speaker label
+椿＆撫子＆紅葉	Tsubaki, Nadeshiko & Momiji	Speaker label
+
+# --- World-Building, Organizations, Lore, Sword Styles & Techniques ---
+朱雀四重奏	Suzaku Shijuusou	[title] VNDB v55293 main title ('Suzaku Quartet')
+朱雀四重奏 -"最強"ノ刀姫-	Suzaku Shijuusou -"Saikyou" no Katana Hime-	[title] Official VNDB v55293 full romaji title
+厭魅の蟲壺	Enmi's Insect Jar	[lore] Ruby: えんみのちゅうこ; forbidden Special-Grade Cursed Relic stolen from the Spirit Agency Vault (kodoku jar)
+神々の舞台	Stage of the Gods	[lore] Original ancient name of Enmi's Insect Jar
+特級呪物	Special-Grade Cursed Relic	[lore] Classification of Enmi's Insect Jar
+蟲毒	Kodoku	[lore] Ruby: こどく; survival-of-the-last-standing curse ritual
+異ノ道	Inomichi	[lore] Ruby: いのみち; spiritual barrier / otherworldly domain
+奉納演武	Sacred Martial Dedication	[lore] Ritual battle to determine the strongest blade user (origin of the Grand Dedication)
+呪術結界	Sorcery Barrier	[lore] Human-woven spiritual barrier created by the jar
+無明の闇	Darkness of Ignorance	[lore] Mumyou no Yami; primordial/causal darkness behind Keyou and Miyako's blade
+叢雲学園	Murakumo Academy	[location] Jindou academy on Sumiyoshi Academic Island
+住吉学府	Sumiyoshi Academic Island	[location] 5th sea-top special district / floating academic island
+篁組	Takamura Class	[organization] Ruby: たかむら; homeroom class at Murakumo Academy
+武芸科	Martial Arts Division	[organization] Combat track at Murakumo Academy
+叢雲演武祭	Murakumo Martial Festival	[event] Annual academy Jindou tournament (allows hand-to-hand combat)
+演武祭	Martial Festival	[event] Short for Murakumo Martial Festival
+大奉演	Grand Dedication	[event] Daihouen; professional Jindou tournament circuit (Setsuna era; hand-to-hand banned)
+大奉演番付	Grand Dedication Rankings	[event] Ranking ladder of professional Enbushi (Nadeshiko #1, Asahi #2)
+神所霊庁	Spirit Agency	[organization] Government supernatural bureau (keeps cursed relics in its Treasury/Vault)
+宝物殿	Treasury Vault	[location] Sealed vault of the Spirit Agency storing cursed relics
+佩刀護身会	Sword-Bearing Self-Defense Association	[organization] Aligned with yureaka_en
+朱雀院家	Suzakuin Family	[organization] Illustrious blade-wielding clan of the four sisters
+ＫＡＭＩＮＡＧＩ	KAMINAGI	[organization] Major Origami (Spirit-Type Mechanical Blade) manufacturer
+刃道	Jindou	[lore] Way of the Blade competitive martial art
+刀仕禰宜	Toujinegi	[title] Champion title at Murakumo Academy
+刀仕権宮司	Touji Gon-guuji	[title] Top professional Jindou champion title (#1 in Grand Dedication; held by Nadeshiko)
+演武士	Enbushi	[role] Professional Jindou martial artist competing in the Grand Dedication
+退魔師	Exorcist	[role] Spirit Agency exorcist
+守人	Warden	[role] Ruby: もりびと; guardian assigned to the Spirit Agency Treasury Vault
+天呪	Tenju	[lore] Supernatural spirit arts/curses (controlled Keyou power)
+オリガミ	Origami	[lore] Spirit-Type Mechanical Blade (Katakana form of 折紙)
+霊式機巧刀	Spirit-Type Mechanical Blade	[lore] Formal name of Origami swords
+霊式機巧	Spirit-Type Mechanics	[lore] Spiritual-mechanical technology
+霊式具装	Spirit-Type Armament	[lore] Combat attire/equipment for Jindou
+バリアジャケット	Barrier Jacket	[lore] Protective Jindou energy armor
+霊刀	Spirit Blade	[lore] Reitou; sacred spirit katana (e.g., Suzakuin's Spirit Blade)
+戦人	Ikusabito	[lore] Ruby: いくさびと; ancient warrior / spirit fighter
+化妖	Keyou	[lore] Apparition / demonized spirit
+半妖	Hanyou	[lore] Half-apparition
+国津神	Kunitsukami	[lore] Earthly deities (Japanese mythology)
+天津神	Amatsukami	[lore] Heavenly deities (Japanese mythology)
+諸法無我	Shohou Muga	[lore] State of selflessness / Buddhist principle
+闘気の鎧	Armor of Fighting Spirit	[lore] 《闘気の鎧》
+天元齊命流	Tengen Saimei-ryuu	[martial_art] Ruby: てんげんさいめいりゅう; sword style (aligned with yureaka_en)
+理元一辰流	Rigen Isshin-ryuu	[martial_art] Sword style of rationality ('Blade of Rationality') learned by Nadeshiko from Kazuma
+合理の剣	Blade of Rationality	[martial_art] Core philosophy of Rigen Isshin-ryuu
+雪月花流	Setsugekka-ryuu	[martial_art] Setsugekka's style (referenced with Kongouhou)
+神眼極手	Shingan no Kiwamete	[technique] Ruby: しんがんのきわめて; Momiji's predictive combat eye ('Shingan no Kiwamete, Start--!!')
+朱雀演舞	Suzaku Enbu	[technique] Ruby: すざくえんぶ; Tsubaki's secret ultimate art (秘選奥義)
+改二連・朱雀演舞	Kai-Niren: Suzaku Enbu	[technique] Modified Double-Chain Suzaku Enbu (climax combo)
+燕返し	Tsubame Gaeshi	[technique] Swallow Reversal (秘選)
+燕五連	Tsubame Goren	[technique] Fivefold Swallow Reversal (秘選)
+蘊奥神髄、朱鋏	Unnou Shinzui: Akebasami	[technique] Ruby: うんのうしんずい、あけばさみ; Momiji's scissor-blade ultimate
+朱鋏	Akebasami	[technique] Ruby: あけばさみ; Vermilion Shears
+餓狼疾駆	Garou Shikku	[technique] Ruby: がろうしっく; Nadeshiko's ultimate (Hungry Wolf Charge)
+心義・餓狼疾駆	Shingi: Garou Shikku	[technique] Heart-Technique: Garou Shikku (Nadeshiko)
+神華刀滅――斬・霊・剣	Shinka Toumetsu -- Zan-Rei-Ken	[technique] Ruby: ざんれいけん; Nadeshiko's spirit-cleaving strike
+斬・霊・剣	Zan-Rei-Ken	[technique] Ruby: ざんれいけん
+天地神命――愛染・明王剣	Tenchi Shinmei -- Aizen Myououken	[technique] Ruby: みょうおうけん; Nadeshiko's supreme Aizen Wisdom King Blade
+愛染・明王剣	Aizen Myououken	[technique] Ruby: みょうおうけん
+雷光剣	Raikouken	[technique] Ruby: らいこうけん; True Art (真技) Lightning Blade
+雷光・巌龍剣	Raikou Ganryuuken	[technique] Ruby: らいこうがんりゅうけん; True Art (真技) Lightning Ganryuu Blade
+我流・無明道	Garyuu: Mumyoudou	[technique] Ruby: むみょうどう; Miyako's self-styled Path of Ignorance
+天元齊命真伝・無明道	Tengen Saimei Shinden: Mumyoudou	[technique] Ruby: てんげんさいめい / むみょうどう; Miyako's climax finisher
+無明道	Mumyoudou	[technique] Ruby: むみょうどう
+表裏渾然・炎姫連斬	Hyouri Konzen: Enki Renzan	[technique] Suzakuin Secret Art (朱雀院奥義); twin-flame blade rush in climax
+金剛砲	Kongouhou	[technique] Ruby: こんごうほう; Vajra Cannon (aligned with yureaka_en)
+居合抜刀	Iai Quick-Draw	[technique] Iai battou
+二刀流	Dual-Wielding	[martial_art] Two-sword style (Tsubaki's trump card)
+一刀流	Single-Blade Style	[martial_art] One-sword style
+スザクハイパードラァイ	Suzaku Hyper Dry	[misc] Beer parody (Zero non-alcoholic version in opening; aligned with yureaka_en)
+鮭とば	Salmon Jerky	[misc] Sake-toba, Momiji's drinking snack
+発泡麦茶	Sparkling Barley Tea	[misc] Momiji's tongue-in-cheek euphemism for non-alcoholic beer

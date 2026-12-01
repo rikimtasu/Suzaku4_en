@@ -1,0 +1,386 @@
+[
+  {
+    "name": "Momiji",
+    "message": "\"Well, now that all four sisters are gathered here.\""
+  },
+  {
+    "message": "To talk things over together, we gathered in the Takamura Class room for the time being."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"What should we do now?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Miyako-neesan, do you know what caused this?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"How could I possibly know? I'm not a god, you know.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"But Miyako, when you first saw our faces, you said, 'Ah, so you were here after all,' right?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Didn't something click when you ran into us?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"As expected of the eldest sister. Momiji is so sharp.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Hey, Miyako-neesan, she's still our older sister, so calling her without honorifics is a bit much. You should at least show some respect on the surface.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"'On the surface'--watch how you phrase that!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hmm, even so, Momiji is way younger than me right now, so calling her 'Onee-chan' would definitely feel weird.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Besides, Tsubaki, you don't exactly respect me either, do you?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Urk, well, that's true, but...!\""
+  },
+  {
+    "message": "In Miyako-neesan's case, her everyday behavior is just way too terrible."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"You can call me whatever you want, Miyako. More importantly, please continue what you were saying.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"I'm just pretending like I know something; I actually don't know anything at all.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Liar! You definitely figured something out!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Calling me a liar out of nowhere is so mean~. You could at least trust me a little.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Look who's talking! You extorted allowance money out of me by threatening to tell Father how messy my room was!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I still haven't forgotten that grudge!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Whoa, you actually did that...\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Fine, I'll tell you. This place is an Inomichi covered in powerful spiritual energy. Basically, it's like a barrier that we can't easily escape from.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Like that otherworld-creating device Kaguya made?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"That was a cheap imitation made with Spirit-Type Mechanics. This one is the real deal--a Sorcery Barrier woven by humans using spiritual power.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"We can't just smash a machine and call it a day like last time.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Wait, are Tsubaki-chan and Miyako-chan from the same era?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"That's right. You're just realizing that now?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Eeh, I had no idea! You could've told me~\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"There's no point in telling you, Nadeshiko.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"How cruel! Even if it's true, there are things you should and shouldn't say! I'm thinking as hard as I can, you know!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"It's fine, we don't expect that from you anyway.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Sniff, sniff... Tsubaki-chaaan, Miyako-chan is being so cold! She's gone delinquent and turned into a bad adult~!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Yeah, Miyako-neesan is an irredeemable villain.\""
+  },
+  {
+    "message": "It wasn't entirely wrong, so I decided to comfort her."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"...Both of you, quiet down. Someone might be here.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Miyako, who is it?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Follow me.\""
+  },
+  {
+    "message": "Without waiting for our reply, Miyako-neesan briskly started walking."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"...So this is where the presence is coming from.\""
+  },
+  {
+    "message": "We arrived at the academy's infirmary."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Miyako-chan, is someone really in a place like this?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"It's fine. I think it's probably someone we all know.\""
+  },
+  {
+    "name": "???",
+    "message": "\"...Tch, what a stubborn barrier. How about this?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"S-Sasaki-sensei?!\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Oh, Tsubaki. And Momiji, Nadeshiko, and Miyako are here too.\""
+  },
+  {
+    "message": "The one who appeared was, surprisingly, Sasaki-sensei."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Good day to you, Sasaki Mikoto-sensei.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Knock it off, Miyako. Watching you do that maid act is so unfitting it gives me the chills.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Your tongue is as sharp as ever, Mikoto-san.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Hmph, mind your own business.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Sasaki-sensei, I'm sorry to ask right away, but there's something we'd like to hear about.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Momiji, huh? Seeing you as a student brings back memories. And Nadeshiko is a student too?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Huh, aren't you the Mikoto-san from my worldline?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Sasaki-sensei doesn't look like she ages at all, so it's hard to tell, isn't it?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Well, she's not human. Being a Hanyou sure is convenient.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"On the inside, she's at a level that would make a seventy-seven-year-old grandma run away barefoot.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Hey Miyako, I still pass for being in my twenties. Say anything unnecessary and I'll make it so you can never speak again!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Oh, how scary. A loose tongue brings calamity, doesn't it?\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Look who's talking. More importantly, are you all okay?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Okay or not, what is this place?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"What kind of state are you in, Sasaki-sensei?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"I'd like to know how to get out.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"More importantly, how old are you actually, Sasaki-sensei?\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"What a noisy bunch, don't ask questions all at once. And Nadeshiko, never mind you, just shut up.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Why is it always just meee~\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"First off, this situation won't last long.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Even now, I'm on edge wondering if a curse-reflection spell will come flying at me just for interfering with you like this.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"So I'll explain briefly.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Right now, you're trapped inside a powerful Sorcery Barrier. The barrier's range covers the entire Sumiyoshi Academic Island, including the academy.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"I looked into it a bit, and this barrier is ridiculously sturdy. Even I could barely manage to find a tiny hole.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"What's standing in front of you right now is just a part of my thoughts, not my real body.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"So that's why you're translucent.\""
+  },
+  {
+    "message": "Sasaki-sensei gives a firm nod."
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"This barrier is packed with tremendous malice. It's either the work of a legendary-class Keyou, or something like a Special-Grade Cursed Relic.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"It's not something a flesh-and-blood human can break just by hitting it. I've called in Exorcists, but it'll take several weeks to pinpoint the cause and break it.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Even if we could destroy it, there's no telling whether you lot inside would make it out unscathed.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"...In other words, what are we supposed to do?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"It means we have no choice but to break through ourselves. Isn't that right, Sasaki-sensei.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"I'm sorry to say it, but that's right.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"No way...!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"What's the reason we were gathered from different eras?\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"It's just a guess, but it's likely because the Sorcery Barrier was activated using Murakumo Academy as a \"locus\"\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"It forcibly pulled you all in through your \"ties\" to Murakumo Academy. As a result, you who were students there got caught up in it.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"That's strange. I'm a maid, you know.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"You were never enrolled at the academy in the first place. You were probably pulled in through Tsubaki's connection or something.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Haah, so I'm just a bonus along with Tsubaki? Cleaning up after my little sister's mess is quite the misfortune.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Stop making it sound like it's my fault!\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Don't underestimate them, Miyako. Gathering people from the same era is one thing, but this person warped \"time\" to activate the barrier.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"If an ordinary person used such an outrageous sorcery, they'd pay a catastrophic price. It wouldn't just cost them their life.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"It's not something an amateur could pull off with half-baked knowledge.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"In short, our opponent is quite skilled, then.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"That's right, stay on your guard.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"S-Sasaki-sensei!?\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Tch... Looks like they've noticed me. Time's up.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"You lot, I've told you pretty much everything I know.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Whoever put up the barrier trapped you here and is plotting something.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Never let your guard down. Make it back alive.\""
+  },
+  {
+    "message": "Leaving those words behind, Sasaki-sensei's figure vanished into thin air."
+  }
+]

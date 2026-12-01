@@ -1,0 +1,485 @@
+[
+  {
+    "name": "Momiji",
+    "message": "\"*Yaaawn*... M'rning~\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Good morning!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Morning, Nee-san.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Tsubaki, what's for breakfast~?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Why do you assume I'm making it? Isn't preparing it yourself an option?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Nope. I live in a dorm, so I've never made breakfast before.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"What kind of diet are you even living on...\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Hey, hey, where did Miyako-chan go?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Who knows. She was already gone when I woke up.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Aha, maybe she ran away.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Miyako-chan said 'A warrior never goes back on her word.' Let's trust her!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"I'm back. Finally awake, everyone?\""
+  },
+  {
+    "message": "Just as we were talking about that, Miyako-neesan came back."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Where did you go?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"My usual training. And a bit of scouting.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Ooh, how admirable of you, Miyako~\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Momiji, aren't you slacking off a bit too much just because you don't have classes? How did you even become Toujinegi being that careless?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I get serious when I need to, okay? I can't be acting like the daughter of a martial house head 24/7.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"No fair, no fair~! You went training, Miyako-chan! Then let's spar together!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Too much trouble, so no.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ehh, why?! Let's do mutual-attack sparring~! I don't mind if it's with Momiji-oneechan or Tsubaki-chan instead, you know?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I refuse.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I'll pass.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"You two are so mean~!\""
+  },
+  {
+    "message": "Because Nadeshiko-neesan never lets us stop sparring halfway through."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"More importantly, I found something out from scouting.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Oh, I want to hear about that.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"It looks like the Sorcery Barrier has entered its next stage.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"What do you mean?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"There are familiar faces walking around outside.\""
+  },
+  {
+    "message": "Hearing Miyako-neesan's report, we hurried outside."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Now then, shall we look for these familiar faces?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"You were so sloppy at home, yet you act like a completely different person.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"It's fine, as long as nobody finds out, there's no problem!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"More importantly, did you spot anyone you know?\""
+  },
+  {
+    "message": "Since it's just before noon, quite a few academy students are walking around."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Ah, I think I found someone.\""
+  },
+  {
+    "message": "It seems Momiji-neesan spotted someone in the distance."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Whoa, they look exactly alike!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"That's Kazamine Setsugekka and Keisetsu. They're twins.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Twins, huh? No wonder they look so similar.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I-Is she getting scolded?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"The one with long hair is the older sister, Keisetsu, and the one with short hair is the younger sister, Setsugekka. Setsugekka is really sloppy, so she's always getting scolded by Keisetsu.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"What kind of person is this Setsugekka?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hmm, I guess she's like an even dumber version of Nadeshiko.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"That sounds completely hopeless...\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Wait, isn't that indirectly insulting me!? I'm not dumb, okay!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I think I've seen this Keisetsu person before. Wasn't she at the Kazamine Tower construction site?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Huh, so they really are building it. Keisetsu is amazing. She's definitely aiming to be the head of the Kazamine family.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"She seemed like a dignified person, though in front of her kids she was just acting like a normal mom.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hmm... wait, a kid!?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Yeah, it looked like she has one daughter.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"No way, there's no way that Keisetsu would get married! She was like an iron maiden!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Speaking of marriage, Momiji-neesan, you're pretty sloppy yourself--\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Ah, wait, I don't wanna hear it! My future is still undecided! I don't want to learn half-baked things about the future and despair!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hehe, so the current Momiji is a dreamy, romance-loving academy student.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I wonder if it's really that great.\""
+  },
+  {
+    "message": "While everyone was talking, Setsugekka-san and Keisetsu-san walked off somewhere."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"They really are puppets, aren't they. They can't hear what we're saying over here.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"We can't hear what they're talking about either, so we're even.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Oh, there's someone I know over there!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Look, this person--Kuki Asahi-san!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Whaaaaat!? This is Asahi!?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Someone you know, Momiji?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Yeah, a classmate. But this Asahi is more grown up than the one I know. Mostly, various parts of her body have become much more adult.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Hehehe, Asahi-san is a top-class Enbushi ranked #2 in the Grand Dedication Rankings. Not only is her Iai Quick-Draw amazing, her underhanded tactics are too.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Especially her continuous Tsubame Gaeshi, the Tsubame Goren--it's seriously insane!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Huh, Tsubame Goren is my technique, though!?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Come to think of it, she also used things like Setsugekka-ryuu's Kongouhou.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Setsugekka's techniques too!?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"But the toughest one was Tengen Saimei-ryuu. When she pulled that out, I seriously thought I was going to lose~\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"What's with this Super Asahi, she's obviously way too strong...\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"It's okay, I still won in my Touji Gon-guuji title defense match!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Nadeshiko, you're a lot stronger than I imagined.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Yeah~, thanks to Kazuma-san, I've grown so much. I have no blind spots now!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ow!?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Wide open. Your training is lacking, Nadeshiko.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Ahahaha, you're full of blind spots.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ghhh~, I just let my guard down for a second! If we were on stage, I'd never lose!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"For a swordsman, their entire life is a stage.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Miyako-neesan, don't force your own principles on others.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Yes, yes, you're so kind, Tsubaki~\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Ah, Ojou-sama...!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Someone from overseas... meaning that girl Freesia who came back from America with Miyako?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Yeah, Freesia Godspeed. Apparently she's the daughter of the president of a company that makes guns and stuff.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"What's that, a mafia boss...?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Momiji, Ojou-sama is fundamentally different from such filthy trash. Say that again and I'll make you understand by force.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Scary! If anything, Miyako seems more like a mafia bodyguard.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"In my case that's pretty much true, so feel free.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Hmm, so this is Miyako-chan's lover.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"I have dedicated my entire life to Ojou-sama.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"It is on a completely different level from a fleeting, frivolous relationship like 'lovers,' which is merely bound by romantic feelings.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I think the only reason the company president's daughter, Sia-chan, is allowed to study abroad is because she has a fanatical bodyguard like Miyako-neesan.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Well, she is pretty much the strongest bodyguard around.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Any insolent fools who dare oppose Ojou-sama will be paid back a hundredfold and erased from this earth forever before they even have a chance to regret it.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"With Miyako-neesan, it's not something you can just laugh off...\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hm, who are these people?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Ah, this is Sanjou-sama and Kamiizumi-san. The boy Tsubaki loves dearly, and his childhood friend.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Hey, what do you mean 'love him to pieces'?!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Aha, I see. So he's your special someone, Tsubaki?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Stop iiiit! It's not like we're in that kind of relationship!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"You two look so close~, almost like a couple.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Wait, wait, wait! Why are you two snuggling up together?! Hey, get away from Touki-kun!\""
+  },
+  {
+    "name": "Saya",
+    "message": "\"............\""
+  },
+  {
+    "message": "When I hurriedly pulled the two of them apart, Saya-chan's doll glared at me."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Could this doll be reacting to our actions?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Well, the other dolls also respond if you talk to them, sort of. Though most of the time it's just random, nonsensical replies.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Seriously, Touki-kun, you're getting all lovey-dovey too. Big sister is disappointed in you!\""
+  },
+  {
+    "name": "Touki",
+    "message": "\"............\""
+  },
+  {
+    "message": "Touki-kun shows signs of remorse. Good, as long as he understands."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Hey, hey, Tsubaki-chan, what did you mean by 'big sister'?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Huh...? W-Well, that's, um...\""
+  },
+  {
+    "message": "Darn, I might have said something unnecessary."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Tsubaki doesn't have any younger sisters, so she just wants to act like a big sister, right?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I see, she is the youngest, after all.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Does that mean Tsubaki-chan looks up to us?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Well, she probably envies us, don't you think?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Shut up, shut up! Stop prying into things that don't concern you!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"But right now, Tsubaki is the older one, isn't she, Tsubaki-oneechan?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"You wanted to be relied on, didn't you? Tsubaki-oneechan is so cute.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I told you to stop it!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hehehe, I'm glad you got some younger sisters~, Tsubaki-oneechan.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "<s32>\"You're still older than me even nooooow!!\"</s>"
+  }
+]

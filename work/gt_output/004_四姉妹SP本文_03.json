@@ -1,0 +1,1084 @@
+[
+  {
+    "message": "I kept running nonstop until I arrived in front of the academy's main gate."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"What is going on with this academy...!\""
+  },
+  {
+    "message": "All sorts of strange things had happened on my way here."
+  },
+  {
+    "message": "First of all, there were hardly any other students."
+  },
+  {
+    "message": "At this hour, there should have been plenty of students commuting to school, yet almost none were in sight."
+  },
+  {
+    "message": "I called out to the one student who was walking by, but they were completely spaced out and couldn't hold a proper conversation."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"That was definitely not normal...!\""
+  },
+  {
+    "message": "Second, I couldn't make any calls over the internet at all."
+  },
+  {
+    "message": "Because of that, I couldn't contact anyone. Not Touki-kun, of course, nor Saya-chan or anyone else."
+  },
+  {
+    "message": "It was as if all communications had been cut off."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Still, there should definitely be academy teachers here.\""
+  },
+  {
+    "message": "It was before school hours, but there ought to be one or two full-time teachers remaining inside."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Anyway, I just need to find someone--anyone--who can actually hold a conversation...\""
+  },
+  {
+    "message": "Just as I was thinking that."
+  },
+  {
+    "name": "Laid-Back Girl",
+    "message": "\"Sob, sob... How did things end up like this...!\""
+  },
+  {
+    "message": "...A girl dressed in a very laid-back outfit appeared."
+  },
+  {
+    "name": "Laid-Back Girl",
+    "message": "\"Even though I haven't had a single drop of alcohol! I'm not a drunkard... Why did this happen!\""
+  },
+  {
+    "message": "Looking closely, contrary to her youthful appearance, she was clutching salmon jerky and a non-alcoholic beer in her hands."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Whoa, she's like an old man...\""
+  },
+  {
+    "name": "Laid-Back Girl",
+    "message": "\"What did you say! I can't let that slide! Hey you, apologize to the people who made non-alcoholic beer and salmon jerky!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Um, what are you even talking about? I don't really get it.\""
+  },
+  {
+    "name": "Laid-Back Girl",
+    "message": "\"Ugh, so stuck-up. I hate this kind of rich-girl attitude.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I'm not a rich girl, I'm just a normal student. Well, technically? I am this academy's Toujinegi, though.\""
+  },
+  {
+    "name": "Laid-Back Girl",
+    "message": "\"Huh? I'm the Toujinegi, actually.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Huh? There's no way you're the Toujinegi. No matter how you look at it, you're just an uncool shut-in.\""
+  },
+  {
+    "name": "Laid-Back Girl",
+    "message": "\"Th-This outfit is... just my loungewear! I'm usually much more put-together!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Even though you're walking around outside in it?\""
+  },
+  {
+    "name": "Laid-Back Girl",
+    "message": "\"Urk... Th-This is just some kind of accident! It's not nice to take advantage of people's weaknesses!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Hmm, I'm getting a strange sense of deja vu...\""
+  },
+  {
+    "message": "Come to think of it, I feel like there's someone like this in my family. An older sister who's insanely good with a sword, yet super lazy."
+  },
+  {
+    "name": "Laid-Back Girl",
+    "message": "\"I don't know who you're getting deja vu from, but I don't know you.\""
+  },
+  {
+    "name": "Laid-Back Girl",
+    "message": "\"In fact, you haven't even introduced yourself. Before treating me like an old man, at least tell me your own name.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"That's my line, isn't it? Wait, you don't know me? I'm a three-time consecutive Toujinegi, you know?\""
+  },
+  {
+    "name": "Laid-Back Girl",
+    "message": "\"Ehh, never heard of you, never seen you either.\""
+  },
+  {
+    "message": "This girl... she's got some nerve!"
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Whatever, my name is Suzakuin Tsubaki. And you?\""
+  },
+  {
+    "name": "Laid-Back Girl",
+    "message": "\"...Huh? What did you just say?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I said, Suzakuin Tsubaki. The fourth daughter of the Suzakuin Family!\""
+  },
+  {
+    "name": "Laid-Back Girl",
+    "message": "\"N-No way! You're lying... There's no way! Because Tsubaki is still thiiis tiny!?\""
+  },
+  {
+    "message": "Saying that, the girl holds her hand up around her chest. Roughly 100 cm."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Listen, I'm a third-year in the Martial Arts Division at Murakumo Academy. So, what's your name?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Um... it's Suzakuin Momiji, though.\""
+  },
+  {
+    "message": "My thoughts came to a halt."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"...Hey.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Yes.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"The Momiji-neesan I know isn't young like you. To put it bluntly, she's already an old lady.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Heeeeeeeeeeeeeey!?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I kind of figured as much, but you mustn't say that! That's an eternal taboo you're never supposed to touch!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Then should I go with 'madam' or something?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"That's sexy so it's okay... Wait, no!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I'm a second-year in the Martial Arts Division! I'm still young and fresh!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Um, what does that mean?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Well, from here on it's just my guess, too.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I'm Momiji, a second-year in the Martial Arts Division, and you're Tsubaki, a third-year in the Martial Arts Division. So that's basically what it means, right?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Sorry, I don't really get it. A little more detail, please.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"When you came here, didn't you get hit by something like dizziness?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Yeah, I did. How did you know?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I think that was probably some kind of sorcery. We were caught up in that spell and summoned here.\""
+  },
+  {
+    "message": "...I see, so that's what happened."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Does that mean you're really Momiji-neesan?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Yeah, probably. And you're my little sister, Tsubaki.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Ah, I'm starting to get a headache...\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"You'll get used to it, you'll get used to it. I've already wrapped my head around it. I have no problem with you being Tsubaki. We're sisters, after all.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"You say we're sisters, but I'm the older one, aren't I? Having a younger older sister feels kind of wrong.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"How sad, that the little, cute Tsubaki grew up to be so cheeky...\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"The Tsubaki I know was an innocent kid who'd start sniffling and crying, 'I don't wanna go home yet~'\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Stop iiiit! Don't dig up my dark history like that!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Come to think of it, you were really attached to Miyako back then.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I'm telling you to stop. I don't want to remember.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Scary. What's the harm? They're good memories from when you were young, aren't they?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"You can only say that because you don't know how Miyako-neesan is now. She's become completely outrageous.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Whoa... I wonder how Miyako grew up.\""
+  },
+  {
+    "message": "Hearing that, I vaguely remembered."
+  },
+  {
+    "message": "When I was little, Miyako-neesan brought me to this academy once. I feel like the Momiji-neesan I met back then was just like this."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Well, whatever. Anyway, what are we going to do from here?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"First, gather information, I guess.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"As long as we can talk normally like this, there's no immediate urgency. Then let's walk around and try to get a grasp of the current situation.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"It'll probably be hard to resolve this with just the information we have.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Agreed. Let's do that.\""
+  },
+  {
+    "message": "Momiji-neesan switches modes in an instant and derives the optimal solution. That part of her is the exact same sister I know."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"But... before that, I want to go back to the dorms once!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Why?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"B-Because it's embarrassing to stay dressed like this...!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Sorry to keep you waiting, Tsubaki. I'm all changed!\""
+  },
+  {
+    "message": "As I waited in front of the dorm, Momiji-neesan returned in her uniform."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Momiji-neesan's uniform is a little different from mine.\""
+  },
+  {
+    "message": "While waiting for Momiji-neesan to change, I also changed into my uniform. However, my uniform and my sister's are slightly different."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Mine is probably the older one.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"By the way, after I changed, I took a quick look around inside the dorm.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Some had the same uniform as me, and others had the same uniform as Tsubaki. It felt like there were two types of academy students inside.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Just a guess, but I think the old and new are all mixed together here. And I'm sure it's not just inside the dorm.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"You mean the whole town is mixed together too?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"If so, that's scary. Well, we'll figure it out eventually as we investigate.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"You're really easygoing about everything, Momiji-neesan.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"It's not that I'm easygoing. Flailing around won't get us anywhere, so I'm just saying let's do what we need to do.\""
+  },
+  {
+    "message": "I wish I had that calm and collectedness too..."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"That aside, isn't your uniform a bit flashy, Tsubaki? The skirt is all frilly and everything~\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I'm just wearing the uniform I was given.\""
+  },
+  {
+    "message": "The designer's personal tastes must have been involved."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"But you wearing a cape is copying me, right?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I wear this as a hobby. It has nothing to do with Momiji-neesan.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Ohhh? So that's how it is.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I remember every single word, you know? What Little Tsubaki said to me when she came to visit me at the academy.\""
+  },
+  {
+    "name": "Little Tsubaki",
+    "message": "\"Momiji-oneechan, your outfit is super cool too!\""
+  },
+  {
+    "name": "Little Tsubaki",
+    "message": "\"I wanna enter Murakumo Academy and wear that outfit too~\""
+  },
+  {
+    "name": "Little Tsubaki",
+    "message": "\"Ehehe, then when I enroll, I'll ask Ojii-sama for a cape too!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Ahh~, Tsubaki back then was so precious!!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Stop it, stop it! Don't bring up stuff from when we were kids!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Heh heh heh, don't think a little sister can beat her big sister, okay?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Guhhh, your personality is so wicked...!\""
+  },
+  {
+    "message": "Right, she's always been like this. Only her appearance is different; on the inside, she's definitely Momiji-neesan."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Well then, let's just walk around the area for a bit.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Yes, yes, understood, dear sister.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hmm, not looking too good.\""
+  },
+  {
+    "message": "We tried calling out to the few academy students we spotted, but we didn't get any good results."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"They don't even think it's weird that their uniforms are all mixed up, and when I ask what classes they're taking, they can't answer.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"On top of that, when I asked what year it is, they didn't answer at all. No matter how you look at it, that's weird!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"And they don't even question why they can't answer.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Conclusion: I don't think the people here are human. Maybe they're like dolls made with sorcery.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I think so too. Though I'm not a doll, of course.\""
+  },
+  {
+    "message": "While walking and thinking, we ended up in front of the station."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Since we're here, might as well try asking the station attendant too.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Should I come too?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"It's fine, stay here and keep an eye out to see if anyone else is around.\""
+  },
+  {
+    "message": "Momiji-neesan ran off toward the station."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Even if you tell me to keep an eye out...\""
+  },
+  {
+    "message": "Office workers and OLs are coming and going in the street. But they're probably dolls too."
+  },
+  {
+    "message": "If I call out to them one by one, the sun will set before I'm done."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Oh, I know! Maybe I'll try shouting really loud as a test. If they can hear me, they should react.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"But what should I say?\""
+  },
+  {
+    "message": "If I just call out normally, they'll think I'm just another doll. Let's go with something easy to understand."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Ahem, everyone on the street~!\""
+  },
+  {
+    "message": "The moment I called out, the eyes of the passersby gathered on me."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I'm going to do a quick gag right now! If you think it's funny, please, please give me a round of applause!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Here goes...!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"If you're naughty, big sis is gonna punish you*\""
+  },
+  {
+    "message": "Siiiiiiiiiiiiiiiiilence."
+  },
+  {
+    "message": "Nobody said a word, and everyone just started walking normally again."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"S-So embarrassing...!!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Ugh, kill me, just kill me already...\""
+  },
+  {
+    "message": "I clutch my chest and crouch down."
+  },
+  {
+    "name": "???",
+    "message": "\"Excuse me, miss! Miss!\""
+  },
+  {
+    "message": "...Just then, someone called out to me."
+  },
+  {
+    "name": "Fluffy Girl",
+    "message": "\"You're the one who was just screaming, right, miss?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Ah, yeah, well...\""
+  },
+  {
+    "message": "The one who called out to me was a baby-faced academy girl. It wasn't a face I recognized."
+  },
+  {
+    "name": "Fluffy Girl",
+    "message": "\"Oh, thank goodness! There's someone I can talk to~\""
+  },
+  {
+    "name": "Fluffy Girl",
+    "message": "\"Wait, you probably have no idea what I'm talking about, right? Um, I think I got reincarnated into another world!\""
+  },
+  {
+    "name": "Fluffy Girl",
+    "message": "\"I was supposed to get to the Grand Dedication stage, but the trains aren't running and I can't get ahold of Uino either,\""
+  },
+  {
+    "name": "Fluffy Girl",
+    "message": "\"And I was like, 'I'm doomed!' and about to cry! Well, actually, I was crying.\""
+  },
+  {
+    "name": "Fluffy Girl",
+    "message": "\"But you know what, miss? When I really thought about it, there was nothing to cry about!\""
+  },
+  {
+    "name": "Fluffy Girl",
+    "message": "\"Because if this is another world, that means I'm not late yet! Amazing!\""
+  },
+  {
+    "name": "Fluffy Girl",
+    "message": "\"Which means nobody's going to get mad at me! Yayyyy!\""
+  },
+  {
+    "name": "Fluffy Girl",
+    "message": "\"Um, are you listening?\""
+  },
+  {
+    "message": "...Ah, yeah. I think I might know who this is."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Could you be Nadeshiko-neesan?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ah, yes, I'm Suzakuin Nadeshiko. Peace, peace!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Wait, 'neesan'? I'm not your older sister, you know?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"No, 'neesan' is right. Because I'm Suzakuin Tsubaki.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Pffft, what a joke!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Do I look like I'm joking?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ugh, you kinda look like you're mad, though...\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Stop it~, I'm really bad at getting scolded~\""
+  },
+  {
+    "message": "That gesture--there's no mistaking it, that's Nadeshiko-neesan."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Tsubaki, I asked around... wait, who's this girl?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Hey, listen to me~, this girl is scolding me for some reason~. Even though I didn't do anything wrong~!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Ah, I think I get it.\""
+  },
+  {
+    "message": "As expected of Momiji-neesan, she seemed to understand immediately."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I probably won't be able to convince Nadeshiko-neesan, so I'm counting on you, Momiji-neesan.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Pushing the troublesome stuff onto me... well, whatever.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"H-huh? Momiji-neesan? What do you mean?\""
+  },
+  {
+    "message": "To Nadeshiko-neesan, who had question marks practically floating over her head, Momiji-neesan took plenty of time to explain."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"...And that's the gist of it. Nadeshiko, do you get it?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Hmmmm, I don't get it.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hey, come on, I've already explained it three times! Just get it already!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ugh~, that part of you is just like Momiji-oneechan~\""
+  },
+  {
+    "message": "Glared at by Momiji-neesan, Nadeshiko-neesan's eyes welled up with tears. It was a scene I'd seen countless times back at our parents' house."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Not 'just like,' I *am* the real Suzakuin Momiji. Believe me already.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ugh, okay. Anyway, you're Momiji-oneechan, and this one is Tsubaki-chan, right?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"'Tsubaki-chan'... I'm not at an age where I should be called '-chan' anymore. You can just call me by my name.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Hmm, to people around us I say 'Thank you for looking after my younger sister Tsubaki,' but Tsubaki-chan is family, you know~\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"So, I'm definitely going with Tsubaki-chan!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"You really don't listen to a single millimeter of what anyone says, do you, Nadeshiko?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"That's not true~, I'm listening properly!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"You're just listening, you don't actually follow through!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"It can't be helped, I have my own way of thinking.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Ah, that's Nadeshiko-neesan all right...\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Even after a hundred years, this won't change.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"More importantly, why do you look so dignified, Tsubaki-chan? And Momiji-oneechan looks kinda younger too.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Ah, apparently Tsubaki is a 3rd-year in the Martial Arts Division. So she looks older than me and Nadeshiko, who are 2nd-years in the Martial Arts Division.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Momiji-neesan, could you stop saying I just 'look' older? I'm properly older on the inside too.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Haha, the youngest little sister is saying something.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Tsubaki-chan is still Tsubaki-chan, huh~\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"These guys are looking down on me...!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Listen, the Tsubaki from your time might have been your little sister, but right now I'm your older sister.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Don't underestimate me just because you think I'm below you.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Eh, I'm not really underestimating you or anything?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Grown-up Tsubaki-chan sure is rebellious~\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Anyway, the trains aren't running. We've figured out that we can't get out of here.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Yeah, even asking the station staff was pointless.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"We're trapped in Sumiyoshi Academic Island. Knowing that, the question is what we're going to do from here.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Hey, Tsubaki-cha~n, there's one thing I'm curious about.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Nadeshiko-neesan, be quiet. Don't interrupt the conversation.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Uuu~, I'm sorry, I'm sorry!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Now, now, Tsubaki, let's hear her out for now. Nadeshiko, what are you curious about?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Um, there's me, Momiji-oneechan, and Tsubaki-chan. That's three of us Suzakuins here, right?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"What about it?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"What about Miyako-chan? Isn't Miyako-chan here?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"We're four sisters, right? I think it's kinda weird that only Miyako-chan isn't here...\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I see, you might have a point.\""
+  },
+  {
+    "message": "Momiji-neesan begins to ponder Nadeshiko-neesan's remark."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"If this is sorcery, then someone's will is definitely involved.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I don't know who it is, but if we're the targets, it wouldn't make sense to leave out Miyako alone.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Conversely, if Miyako-neesan is here...\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I think it's pretty much confirmed that the four of us sisters are the targets.\""
+  },
+  {
+    "message": "The three of them look at each other."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"We've got our next objective. Let's search if Miyako is here.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ah, but I heard from Miyako-chan herself that she left home and went to America.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"It's fine, she came back.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Oh, really? Thank goodness.\""
+  },
+  {
+    "message": "Well, it was in a pretty unexpected way, though..."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Tsubaki, do you know anywhere Miyako might hang out?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Hmm, probably, but I think she's living in the dorms right now with the American girl she came back with.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"OK, let's head to the dorms then.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Hey Tsubaki-chan, come to think of it, what was Miyako-chan doing after she went to America? Have you heard anything?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I don't know the details either. Before I knew it, she had come back to the academy with a returnee from America.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I see. Miyako-chan made a friend over there.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"A friend of Miyako's, huh... Sounds super dangerous.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Her name is Freesia, and she's a really good girl. She's super curious and has a bit of a foul mouth, though.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"So right now, that girl and Miyako-chan are living together?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Yeah, that's right.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"D-Does that mean she's Miyako-chan's lover?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Could it be that she blossomed in various ways in America and ended up in a relationship where she can casually make love with girls too!?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Kyaa~, how progressive~!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Nadeshiko, you're as simple-minded as ever, or rather, your brain is all pink.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Well, she is a muscle-brain, after all.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"That's not true! I'm super wholesome! If anything, Tsubaki-chan is the closet pervert!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"And besides, I'm not a meathead!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Then your head must be filled with pink liquid or something.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Waaah, Onee-chan is being mean, Tsubaki-chaaan!\""
+  },
+  {
+    "message": "While we were doing that--"
+  },
+  {
+    "name": "Miyako",
+    "message": "\"...Ah, I knew you'd be here.\""
+  },
+  {
+    "message": "Miyako-neesan came out of the dorm."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Oh, it's a maid.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Whoa~, she's so pretty. Hello!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Nice to meet you. I am the maid serving Freesia-sama.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Pardon the sudden question, but would you happen to know where Freesia-sama went?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"S-S-Sorry, I don't know!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I don't think she's here.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Is that so? Thank you very much for your trouble. Now then, please excuse me.\""
+  },
+  {
+    "message": "Giving a polite bow, Miyako-neesan calmly walked away."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Hey, like hell I'm letting you go!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"What are you doing? Please stop this rough behavior.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Tsubaki-chan, no! You can't do that to a stranger.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"What's wrong, Tsubaki? Did something bother you?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"This person is someone we know.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Huh?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Come on, hurry up and introduce yourself.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Nice to meet you, I'm Suzakuin Miyako~!\""
+  },
+  {
+    "name": "Momiji & Nadeshiko",
+    "message": "\"...Huh?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"One more time, introduce yourself properly.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"The flower maid, Suzakuin Miyako-chan!\""
+  },
+  {
+    "name": "Momiji & Nadeshiko",
+    "message": "<s36>\"Whaaaaaaaaaaaaat?!</s>\""
+  },
+  {
+    "message": "Momiji-neesan and Nadeshiko-neesan are so shocked they take a step back. Well, that's a pretty natural reaction..."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"M-Miyako-chan has turned into a super gorgeous adult!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"No way! Why? Why a maid?!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"If I started explaining how I became a maid, it'd take forever~. It's a three-hour epic story, wanna hear it?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I do, I do! Tell me, Miyako-chan!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"No, it's too long. We're not in a situation for that right now.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"When I asked her, she said something like, 'I'm going to meet someone stronger than me.'\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Whoa~, even the reason sounds so much like Miyako, it really is her, isn't it?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Long time no see, Momiji. Not since the first-year Martial Festival, huh?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Whoa, you actually remember?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"That was when Tsubaki and I ran away from home, right? I remember it clearly.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"What about me? Hey, Miyako-chan, what about me~?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"The last time we met was before Nadeshiko became a student at the academy. I think I only spilled the beans about going to America to Nadeshiko.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Eh, I was the only one? Ehehe, I'm so trusted~\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Why didn't you tell me?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I didn't hear about it either.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Because if it's Nadeshiko, even if she told someone else, they'd just think, 'She's spouting nonsense again.'\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Ah, I see. Nadeshiko's words aren't exactly reliable, after all.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Why~?! My existence is way too lightweight~!\""
+  },
+  {
+    "message": "It seemed to be common knowledge that Nadeshiko-neesan was unreliable."
+  }
+]

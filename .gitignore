@@ -1,0 +1,30 @@
+# Original copyrighted game assets & extracted Japanese source text
+work/original/
+work/gt_input/
+work/metadata/
+work/ui_orig_ref/
+
+# Generated image overrides and previews (rebuilt via tools/render_ui.py)
+work/pgd_overrides/
+work/ui_preview/
+
+# Built patch output directories & release archives (rebuilt via tools/build_patch.py)
+dist/
+dist_smoke/
+*.zip
+*.7z
+
+# Native C++ build outputs (rebuilt via hook/build.bat)
+hook/*.obj
+hook/*.lib
+hook/*.exp
+hook/*.pdb
+hook/*.ilk
+hook/version.dll
+
+# Python & OS clutter
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db

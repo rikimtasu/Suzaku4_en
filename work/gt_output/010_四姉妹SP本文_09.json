@@ -1,0 +1,641 @@
+[
+  {
+    "name": "Nadeshiko",
+    "message": "\"Owwwww!?\""
+  },
+  {
+    "message": "Having taken my strike, Nadeshiko-neesan was sent flying backward in a flashy display."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ugh, Tsubaki-chan is way stronger than I thought!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"This much is normal.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Hmm, that's weird. The Tsubaki-chan I know used to be way cuter~\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"The me you know hadn't even entered the academy yet, right? I'm already a third-year now. If you underestimate me, you're gonna get hurt.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Got it, then I'll get serious too!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Abubah!?\""
+  },
+  {
+    "message": "I lightly parried Nadeshiko-neesan as she charged straight in, and in the same motion, ran my blade across her torso."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Guh, I can't catch Tsubaki-chan! My attacks aren't landing at all~\""
+  },
+  {
+    "message": "I've fought Nadeshiko-neesan countless times using the academy's Yorishiro-kun. She's within my expectations, so I can easily read her movements."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "(Even so, Nadeshiko-neesan is so tough...!)"
+  },
+  {
+    "message": "Even though she took my flash of a strike head-on, it didn't seem to affect her. There was no end in sight to when I'd actually wear her down."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Alright, if it's come to this, we're keeping this up until tomorrow morning~\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Are you kidding me!? I'm not sticking around for that!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"No, no, no! I'm definitely gonna land a hit too!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Geez, you're so selfish!\""
+  },
+  {
+    "message": "--As we were going back and forth like that."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Hm? Is that...\""
+  },
+  {
+    "message": "Someone caught the corner of my eye, and I stopped my hands."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ah, that's Momiji-oneechan's friend, right? Wonder what's up.\""
+  },
+  {
+    "message": "A single figure was walking toward Nadeshiko-neesan and me. It was Kazamine Setsugekka-san."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"...Nadeshiko-neesan, be careful.\""
+  },
+  {
+    "message": "I readied my sword toward Setsugekka-san."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"W-What's wrong all of a sudden?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"That's not normal. Probably...\""
+  },
+  {
+    "message": "Faster than I could reply--"
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"See, I knew it!!\""
+  },
+  {
+    "message": "I blocked the attack from Setsugekka-san, who had charged straight at us."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"What's with the sudden attack?!\""
+  },
+  {
+    "name": "Shadow of Setsugekka",
+    "message": "\"--------!\""
+  },
+  {
+    "message": "Setsugekka-san is silent. Instead, she returns a blow filled with killing intent, and I understand completely."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"C-Could it be this person wants to do mutual-attack sparring too?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"There's no way that's it!\""
+  },
+  {
+    "message": "With her attack parried, Setsugekka-san slowly backs away. Then, this time, she shifts her target to Nadeshiko-neesan."
+  },
+  {
+    "name": "Shadow of Setsugekka",
+    "message": "\"--------!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Whoa, so suddenly?!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ow?! Hey, wait, kicking is a foul!\""
+  },
+  {
+    "message": "The regulations between the Grand Dedication and the Murakumo Martial Festival are slightly different. Hand-to-hand combat is allowed in the Martial Festival, but it's a foul in the Grand Dedication."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"That doesn't matter right now! This isn't sparring or a match, our opponent is serious!\""
+  },
+  {
+    "message": "This person--no, this shadow--is seriously trying to kill us. You can tell immediately just by looking at her swordsmanship."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Hmm, I see... So it's not sparring, that's too bad.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Then this isn't the time to be playing around, is it?\""
+  },
+  {
+    "message": "Suddenly, Nadeshiko-neesan's atmosphere changed."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Then I'm going all out--!\""
+  },
+  {
+    "message": "Nadeshiko-neesan abruptly goes on the offensive."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Not yet!!\""
+  },
+  {
+    "name": "Shadow of Setsugekka",
+    "message": "\"--------!?\""
+  },
+  {
+    "message": "Setsugekka-san's shadow loses her balance badly from Nadeshiko-neesan's blow. Dust kicks up from the sheer impact."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"How about this! Shinka Toumetsu -- Zan-Rei-Ken!!\""
+  },
+  {
+    "message": "Just a single blow. Though she blocked Neesan's blade, she was shattered along with her own."
+  },
+  {
+    "message": "Setsugekka-san's shadow is sent flying, rolling across the ground--"
+  },
+  {
+    "message": "And just like that, she melted away and vanished."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Huh, it's already over? Maybe I overdid it a little.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"...Amazing, she really is strong.\""
+  },
+  {
+    "message": "The Nadeshiko-neesan I knew was strong. So much so that it was only natural for her to be the Touji Gon-guuji."
+  },
+  {
+    "message": "Even this Nadeshiko-neesan, who should be younger than that, was also the possessor of extraordinary spiritual power."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Neesan, was that attack just now serious?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Nope, about 60%, I guess. But there was no resistance at all. It kind of felt like fighting Yorishiro-kun.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"What do you mean by that?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Well, you see, when I hit it like this, it felt kinda hollow. With a normal person, there's more of a solid thud...\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"And when I slashed it, it felt super paper-thin--not like a deep *shluk*, more like a crisp *shhhk*.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Sorry, I was an idiot for asking you, Nadeshiko-neesan. I have no idea what you're talking about.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Why, why~?! How could you not get it from that?!\""
+  },
+  {
+    "message": "I forgot that this person is terrible at explaining things."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Anyway, that means it wasn't human, it really was a shadow. I wonder if the real human is stronger.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Yeah, I don't think a real swordsman would get blown away by that.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I'm not confident I could take a hit like that though...\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"No, no~, you'll be fine, Tsubaki-chan!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"You have zero basis for that!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Oh, then wanna try taking a little hit as a test?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I'll pass!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Aww, let's do a little tasting of each other's moves~. I wanna get a taste of one of your strikes too, Tsubaki-chan!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I just told you no!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Good grief, you're such a musclehead, Nadeshiko~\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Oh, it's Miyako-chan!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"I came to back you up because a shadow attacked, yet things look a lot more peaceful than I expected.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"It's not peaceful at all. I was about to get beaten up by Nadeshiko-neesan as a test.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Ahh, that sounds rough.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"More importantly, are you really Miyako-neesan? You're not a shadow by any chance, are you?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"A shadow wouldn't talk this fluently, would it? Or what, if I were a shadow, would you take me on, Tsubaki?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"You're joking, right? I'd leave it to Nadeshiko-neesan and watch from the sidelines.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Ugh~, I'd really rather not do that.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Why are you so against it?! What's wrong with fighting me!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Still, this might not be the time for a leisurely chat.\""
+  },
+  {
+    "message": "People who appeared to be shadows gathered in the training ground one after another. Every single one of them was directing hostility toward us."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Don't tell me we have to defeat all of these people?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ah~, Master is here! Long time no see, Master~!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Nadeshiko, that's a shadow too.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Oh, right... It's not the real one, huh. That's kind of lonely.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"The mastermind probably factored that in. Aren't they sending opponents we'd have a hard time fighting?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Muu, that's so mean!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hehe, so in other words, we can go all out without holding back, right?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"In that case, we can kill them without hesitation too.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"That's already the mindset of an assassin...\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I see, so that means I can give it my all too!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Yeah, no need for hesitation or holding back. Our stamina is limited, so let's finish this quickly.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Agreed. We don't know what's waiting up ahead, either.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Then let's go.\""
+  },
+  {
+    "message": "We drew our swords and each faced our opponents."
+  },
+  {
+    "message": "As if in response, the shadows attacked!"
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Tch... So my opponent is Saya-chan, huh!\""
+  },
+  {
+    "message": "The one who charged at me was Saya-chan. I parried a lethal strike aimed at my throat and launched a counterattack."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Good grief, every single strike is as sharp as ever.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"But you know, if you scatter bloodlust like that, it's going to rub off on me too!\""
+  },
+  {
+    "message": "I won't hold back. Without hesitation, I swung my twin blades, pressuring her without leaving an opening."
+  },
+  {
+    "message": "Unable to withstand it, Saya-chan steadily retreated."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Come on, what's wrong! The Saya-chan I know wouldn't flinch at something like this!\""
+  },
+  {
+    "message": "She somehow managed to send a counter-slash my way, but it fell completely short."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"...Hmph, just a shadow after all, huh.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Imitating Saya-chan's form with that level of skill--your arrogance goes too far!!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"--Unnou Shinzui: Akebasami!!!\""
+  },
+  {
+    "message": "Saya-chan tried to dodge in an instant, but she didn't make it in time."
+  },
+  {
+    "message": "The sliced-up shadow crumbled and vanished."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Here I go again~, Shinka Toumetsu -- Zan-Rei-Ken!!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Too green! At this level, you're not even worth talking to!!\""
+  },
+  {
+    "message": "In a matter of moments, the three shadows were slashed apart and disappeared."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Oh my, they disappeared.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"That was easier than I thought.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"You two, if you let your guard down, you'll get stabbed in the back.\""
+  },
+  {
+    "message": "Before Miyako-neesan even finished speaking, black smoke slowly gathered, and the shadows gradually rose back up."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"What is this, did they just revive...?!\""
+  },
+  {
+    "name": "Shadow of Setsugekka",
+    "message": "\"--------!\""
+  },
+  {
+    "message": "Unlike before, the revived shadows' eyes were dark and sunken, giving them the appearance of ghosts."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Eeh, that's unfair. Since we won, I'd like them to admit defeat gracefully~\""
+  },
+  {
+    "message": "If the shadows keep getting back up no matter how many times we defeat them, eventually our stamina will run out and we'll become their prey."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"At this rate, we're just going to be worn down...!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"I wonder about that.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Just like us, their supply isn't inexhaustible. If this repeats, their spiritual power will eventually run out.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"So basically, it's a battle of endurance to see whether our stamina or their spiritual power gives out first?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Yes, but a game of chicken isn't very smart, and I don't think they want that either. So--\""
+  },
+  {
+    "name": "Shadow of Setsugekka",
+    "message": "\"--------...\""
+  },
+  {
+    "message": "Just as the outlines of Setsugekka-san and the others' shadows frayed, turning into black mist and beginning to fall apart."
+  },
+  {
+    "name": "Man in Black Darkness",
+    "message": "\"...Heh heh heh, to think you would repel these ones.\""
+  },
+  {
+    "message": "From the gathered black darkness, an eerie man appeared."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Look, the boss has made his entrance.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"...Are you the mastermind who trapped us in here?\""
+  },
+  {
+    "name": "Man in Black Darkness",
+    "message": "\"Indeed. It was none other than I who threw you lot into the jar.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Um, who might you be?\""
+  },
+  {
+    "name": "Man in Black Darkness",
+    "message": "\"Do not get ahead of yourselves, you lapdogs stained with the blood of Keyou. I have no name to give to the likes of you.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"You're the one who's full of himself, you third-rate punk.\""
+  },
+  {
+    "name": "Man in Black Darkness",
+    "message": "\"Insolent... It seems the bloodline of ayakashi knows no manners. To think you cannot even survive without our protection...!\""
+  },
+  {
+    "message": "Provoked by Miyako-neesan, the man in the darkness bares his anger."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"You sure seem confident. Did you create this Sorcery Barrier all by yourself?\""
+  },
+  {
+    "name": "Man in Black Darkness",
+    "message": "\"Of course. This was created by refining cursed relics from my Treasury Vault, born across a thousand ages.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"...I see, so it won't be easy to break, huh.\""
+  },
+  {
+    "name": "Man in Black Darkness",
+    "message": "\"Naturally. No matter what tricks little brats who are only good for swinging sticks around try to pull, there is no way you could undo it.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hey now, you seem to be looking down on us quite a bit, but if you get carried away, you're gonna regret it.\""
+  },
+  {
+    "name": "Man in Black Darkness",
+    "message": "\"Hmph, nonsense. What could the likes of you possibly do?\""
+  },
+  {
+    "message": "A twisted smile forms on the dark face--"
+  },
+  {
+    "name": "Momiji",
+    "message": "\"--Secret Art, Tsubame Goren!!!!\""
+  },
+  {
+    "message": "The twisted chuckle was sliced to pieces from behind."
+  },
+  {
+    "name": "Man in Black Darkness",
+    "message": "\"Wha--...!!!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Haha, where are you looking, you idiot!!\""
+  },
+  {
+    "message": "Miyako-neesan closes in on the mass of shadow whose attention was drawn behind it, hacking it to pieces until its original shape is unrecognizable."
+  },
+  {
+    "name": "Man in Black Darkness",
+    "message": "\"Gah, aaaagh...!?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Good grief, you've stopped being human, yet you still haven't kicked your old habits. That's why you leave yourself wide open.\""
+  },
+  {
+    "name": "Man in Black Darkness",
+    "message": "\"Y-You bastards... How dare you...!!!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"O-Onee-chan, why are you here?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Well, my little sisters were getting harassed by some super shady guy, so my hands moved before my mouth did. Was there a problem?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"No problem, good job.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Though, honestly, taking care of an idiot who wanders right into a swordsman's range is something I could've handled alone.\""
+  },
+  {
+    "name": "Man in Black Darkness",
+    "message": "\"Guh... For mere brats to commit such a savage, foolish act, I will never forgive you...!!!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"H-He seems really angry, though...\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"It's fine, it's fine. This guy can't do anything anymore.\""
+  },
+  {
+    "message": "I don't know what makes her so sure of that, but if Miyako-neesan says so, it must be true."
+  },
+  {
+    "name": "Man in Black Darkness",
+    "message": "\"Damn you, damn you...!!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"I've heard everything I wanted to know, and I have no more use for you. You're pathetic, so hurry up and disappear.\""
+  },
+  {
+    "name": "Man in Black Darkness",
+    "message": "\"R-Remember this, you lapdogs...!! I will definitely make you bastards pay for this!!!\""
+  },
+  {
+    "message": "With those agonizing death throes."
+  },
+  {
+    "message": "The man's face, along with the black darkness, vanished into the void."
+  }
+]

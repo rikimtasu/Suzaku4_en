@@ -1,0 +1,873 @@
+[
+  {
+    "name": "Nadeshiko",
+    "message": "\"Uaaah, Miyako-chan got away!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"It's all because you got in the way, Momiji-oneechan! I'll take out this grudge on you, Onee-chan!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hey now, I'm a victim here too!\""
+  },
+  {
+    "message": "To escape Nadeshiko's pursuit, Miyako deliberately stepped into my territory."
+  },
+  {
+    "message": "Naturally, there was no way I'd let that slide. I countered seriously, only to have it parried effortlessly."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Good grief... Using someone as a shield to dodge a pursuit, where did she learn such a dirty trick?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Fufufu, that's what they call American-trained.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Why are you acting so proud about it, Nadeshiko?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Anyway, Nadeshiko, let's team up here. If we don't all take down Miyako together, it's going to be a huge pain later.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"No! I refuse!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Huh? Are you still believing what Miyako says?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I feel bad about tricking you in various ways in the past. But this time is different.\""
+  },
+  {
+    "message": "I was just fighting Tsubaki a moment ago, and I was pushed pretty hard into a corner. She was way stronger than I imagined, which surprised me."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"If even Tsubaki is that strong, Miyako is probably even stronger. I'll likely have a really tough time handling her alone.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"So lend me a hand, Nadeshiko.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Nope, I won't.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Nadeshiko!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I've been thinking about a lot of things, Onee-chan.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"No matter the goal, ganging up on one person and attacking them together just feels wrong to me.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Facing each other fair and square, one-on-one, and deciding the winner with our own strength. That's the Jindou I know.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"What you're saying might be right, Onee-chan, but I just can't bend on this.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Because I love Jindou.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"...I see. That's just the kind of girl you are, Nadeshiko.\""
+  },
+  {
+    "message": "Nine times out of ten, I figured Nadeshiko would arrive at this answer."
+  },
+  {
+    "message": "Nadeshiko never bends her principles. Once she believes in something, she charges straight ahead--she's really stubborn."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Got it. You can do things the way you want, Nadeshiko.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Thank you, Onee-chan!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Then I'll defeat you next, Momiji-oneechan!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Huh?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Wait a second! How did we end up talking about that!?\""
+  },
+  {
+    "message": "I knock Nadeshiko away with my naginata as she charges in."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Momiji-oneechan, you've been making up excuses to avoid sparring with me, haven't you? I knew it, you know.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Guh, th-that's not true...\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"It's always been like that. You'd find some excuse and never once see a match through to the end with me, Momiji-oneechan.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Well, going all out in just a practice match is a pain...\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Onee-chan! That's exactly what I'm talking about!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Ugh, yes, ma'am.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"This is a good opportunity, so I want to have a proper fight with you, Momiji-oneechan.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"It's a shame I couldn't settle things with Miyako-chan, but I want to settle things with you too, Momiji-oneechan.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Nadeshiko...\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Onee-chan, you used to hold back when you fought me, didn't you?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Even though you were definitely stronger, you'd pretend to lose on purpose or stop partway through to make it a draw.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"That was when we were little. It's only natural when sparring with my little sister.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Yeah, back then I was weaker than you. To you, I wasn't an opponent worth getting serious for.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"But you know, Onee-chan...\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I became the Touji Gon-guuji. Right now, I'm the strongest in the Grand Dedication.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"So, it's about time you showed me your true strength, Onee-chan. Now, even if you come at me with everything you've got, I won't lose.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"...Heh, you've certainly learned how to talk big.\""
+  },
+  {
+    "message": "Come to think of it, when was the last time I sparred with Nadeshiko? We hadn't even seen each other since I entered Murakumo Academy."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Nadeshiko, you've become a fine swordswoman. In that case, I'll take you on with everything I've got, too.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Yeah! Let's have a good match!\""
+  },
+  {
+    "message": "As I readied my blade, Nadeshiko turned hers toward me once again."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Well then, here I come!!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Yeah, yeah, bring it on whenever you're ready!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Owww--?!\""
+  },
+  {
+    "message": "I parried Nadeshiko with my long blade and knocked her out of my territory. I didn't forget to shave down her Barrier Jacket as a parting gift, either."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"W-Why you little--!!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Your footwork is sloppy! Are you a sitting duck?! Don't come charging in with such an obvious move!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ugh, Momiji-oneechan's Origami is way too long! I can't get close at all--!\""
+  },
+  {
+    "message": "Compared to Nadeshiko's Origami, mine is quite long. I definitely have the advantage in reach."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Giving up already? How do you even manage to be an Enbushi in that sorry state?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Don't make fun of Enbushi, you're just way too strong, Onee-chan!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Huh, would you still say that if I became an Enbushi? If you lost, you'd end up having to hand over the title of Touji Gon-guuji.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Oh, that sounds fun! You should become an Enbushi too, Onee-chan! I want to face you in the Grand Dedication!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"No way. I'm definitely not doing that.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ehh, why not~!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Because I hate standing out. Sucking up to strangers is exhausting, and I don't want to do it.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Momiji-oneechan, you're really an introvert at heart, aren't you...\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Don't say that! It actually hurts when you point it out!\""
+  },
+  {
+    "message": "An extrovert like Nadeshiko would probably never understand this feeling in her entire life."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Mmm, I'm suddenly getting an irresistible urge to beat Nadeshiko up.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Hmph, try it if you think you can~!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Alright, I'll make you regret those words!\""
+  },
+  {
+    "message": "Just as she dodged my attack, Nadeshiko surprisingly unleashed a counter-slash."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Not gonna happen!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Tch, getting cocky for Nadeshiko!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Heh, so Nadeshiko's learned how to counter, too.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Hmph, I learned Rigen Isshin-ryuu, you know!\""
+  },
+  {
+    "message": "I see, no wonder she's moving like never before. These movements seem to be from another sword style."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Interesting. Let's see just how far you can go!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Whoa, sharp as ever!\""
+  },
+  {
+    "message": "I precisely store Nadeshiko's movements into my memory, one by one."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hmm, your counter-initiative is pretty impressive.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Counter-initiative isn't all there is to Rigen Isshin-ryuu!\""
+  },
+  {
+    "message": "Just when I thought I had parried Nadeshiko's swung blade--she slid it along the spine of my weapon and sent her own blade straight toward me."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Whoa, close call...!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Not done yet!!\""
+  },
+  {
+    "message": "She advances even further--closing in to point--blank range simultaneously with her attack to unleash a horizontal sweep at my torso."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"No way, you can even handle that!? With a long weapon like that!?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hmph, of course. I'm used to handling long weapons.\""
+  },
+  {
+    "message": "I said that all high and mighty, but in reality, it was pretty close. If my reaction had been even a fraction slower, I definitely would have taken that hit."
+  },
+  {
+    "name": "Momiji",
+    "message": "(This is bad, Nadeshiko's gotten seriously strong too...!)"
+  },
+  {
+    "message": "At this rate, I'm going to slip up sooner or later."
+  },
+  {
+    "name": "Momiji",
+    "message": "(There's still Tsubaki and Miyako to worry about, so I want to minimize damage here and conserve my strength--)"
+  },
+  {
+    "message": "This is no longer the time to act all composed."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"...Can't be helped. Guess I'll use it.\""
+  },
+  {
+    "message": "Nadeshiko has grown tremendously through her matches in the Grand Dedication. On top of that, she's even acquired a new style called Rigen Isshin-ryuu."
+  },
+  {
+    "message": "However, including all of that, I've more or less \"figured out\" her movements up to this point."
+  },
+  {
+    "message": "Sword techniques used, telegraphing motions, spacing, tactical algorithms, offensive and defensive skills, frequent routines, combination patterns, and their combination probabilities."
+  },
+  {
+    "message": "Line of sight, facial expressions, blinking, breathing techniques, muscle reflexes, hand habits, weight manipulation, blind-spot compensation, and every other conceivable physiological reaction."
+  },
+  {
+    "message": "Psychological tendencies, personality traits, interpersonal judgment, logical reasoning ability, thinking speed, stress tolerance, emotional restraint, and their strategic impact."
+  },
+  {
+    "message": "It's not enough, but for now, this is more than sufficient."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"--Shingan no Kiwamete, Start!!\""
+  },
+  {
+    "message": "I switch my thought pattern to an ultra-ultra-high-speed predictive architecture. I crank the neural circuits in my brain to maximum speed."
+  },
+  {
+    "message": "First move, predicted vanguard actions... approximately 12 types."
+  },
+  {
+    "message": "Second move, 17 effective counters against predicted tactic #1, 11 effective counters against #2, effective counters against #3--"
+  },
+  {
+    "message": "Second move action tree node count: approximately 296; third move: 6,391; fourth move: 69,528; fifth move: 644,699; sixth move: 8,911,107--"
+  },
+  {
+    "name": "Momiji",
+    "message": "(There are way more nodes than the old Nadeshiko...!)"
+  },
+  {
+    "message": "Because I factored Rigen Isshin-ryuu's movements into the calculations, the rate at which the search nodes increase is higher than before."
+  },
+  {
+    "message": "Even so, in these 0.03 seconds, I read 21 moves ahead. The terminal node count is approximately 0.9e+19."
+  },
+  {
+    "name": "Momiji",
+    "message": "(It's fine, at this rate I can take her down on the final 21st move...!)"
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Nadeshiko, are you ready?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Of course, come at me anytime!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Got it, here I go--!!\""
+  },
+  {
+    "message": "Trace On Real, start."
+  },
+  {
+    "message": "The shadow of Nadeshiko, played back only inside my mind, begins to move. And as if tracing that shadow, Nadeshiko moves--"
+  },
+  {
+    "message": "First move--hit."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Guh... I'm not done yet!\""
+  },
+  {
+    "message": "Second move--hit."
+  },
+  {
+    "message": "Third move, fourth move, fifth move--hit."
+  },
+  {
+    "message": "Sixth move hit, seventh move evaded, eighth move hit, ninth move hit, tenth move hit--!!"
+  },
+  {
+    "message": "Hit, evaded, hit, hit, hit, hit, hit, hit--!!!"
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Kuuugh, I-I can't take this...!\""
+  },
+  {
+    "message": "Swept aside by my blade in rapid succession, Nadeshiko staggers. If she takes the next flash, she won't be able to stand anymore."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"This is the end, Nadeshiko!!!\""
+  },
+  {
+    "message": "And so--I send out the final blade toward the faltering Nadeshiko."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"...Just kidding!\""
+  },
+  {
+    "message": "Nadeshiko's eyes locked onto me. Brimming within them was an indomitable fighting spirit--"
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Too late! Secret Art--Tsubame Goren!!!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I was waiting for that!! True Art--Raikou Ganryuuken!!!\""
+  },
+  {
+    "message": "Without evading my Tsubame Goren, Nadeshiko charged straight in."
+  },
+  {
+    "message": "While taking the blade that should have been the decisive blow with her own body--she delivered a super--heavy strike to me."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Kuuuh, that hurt...!\""
+  },
+  {
+    "message": "I shake my head and put strength into my unsteady legs. Taking Nadeshiko's blow cleanly, my consciousness blacked out for an instant."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Uuu~h, Onee-chan's blade is so sharp!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hey, come on! That's just a mutual knockout...!!\""
+  },
+  {
+    "message": "Nadeshiko had unleashed a strike at me fully prepared for a mutual takedown, on the premise of eating my attack."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"If this were a real fight, Nadeshiko, you'd be dead, you know!?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I'm fine! This isn't a fight to the death, it's Jindou! Look, I'm still completely fine!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Don't lie! You're completely battered from getting slashed by me over and over!\""
+  },
+  {
+    "message": "Thanks to Shingan no Kiwamete, Nadeshiko's Barrier Jacket has been steadily chipped away. More than that, the final blow should have finished her off for sure."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Yeah, but this much is normal in the Grand Dedication. There's not a single match you can win easily.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Besides, I knew from the start how strong you are, Onee-chan. There's no way I could ever win cleanly.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"In that case, my only choice is to wear each other down.\""
+  },
+  {
+    "message": "A shiver runs down my spine at that smile full of confidence."
+  },
+  {
+    "message": "Nadeshiko--intended to drag me into a slugfest from the very beginning."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Listen, Nadeshiko.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I'm supposed to fight Miyako after this, you know. I can't afford to use up all my strength here.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"It's okay. I'll handle it for you.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"What's that supposed to mean? Are you saying you're going to defeat me?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Onee-chan, there's no Enbushi who fights intending to lose.\""
+  },
+  {
+    "message": "...Oh, really. Is that so."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"You know, I'm really not good at slugfests.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Yeah, I know. But I'm great at them.\""
+  },
+  {
+    "message": "Drag your opponent onto your own turf to win. That's a classic rule of the battlefield."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"To think Nadeshiko was this much of a tactician...!!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I'm not really thinking about tactics or anything. I just throw everything I can do at you with all my might. That's all there is to it.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Here I go, Onee-chan--Garou Shikku!!\""
+  },
+  {
+    "message": "The moment Nadeshiko's eyes gleamed like a wild beast's."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Uraaaaaaaaaaaaaahhh!!\""
+  },
+  {
+    "message": "Nadeshiko charged straight at me without a moment's hesitation."
+  },
+  {
+    "message": "I retreat while parrying Nadeshiko's fierce onslaught with my naginata. However, I can't deflect everything and take a blow aimed at my hand."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Like I'll let you get away!!\""
+  },
+  {
+    "message": "Nadeshiko immediately closes the distance."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Ugh, how annoying!!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Guh, this is nothing!!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"You little... Don't try to force a mutual takedown!!\""
+  },
+  {
+    "message": "No matter how I try to shake her off, Nadeshiko won't give up. She's clinging to me, more than willing to trade blows, making it impossible to put any distance between us."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"An opening! True Art--Raikouken!!\""
+  },
+  {
+    "message": "A blade tracing a random trajectory like lightning struck at me. It's hard to read completely, and I take this hit too."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Guh, like I'll go down for free!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Right back at you!\""
+  },
+  {
+    "message": "At zero range, a naginata's reach means nothing. We're just whittling each other down."
+  },
+  {
+    "message": "It was an unmistakable war of attrition."
+  },
+  {
+    "name": "Momiji",
+    "message": "(This is bad, we're completely at Nadeshiko's pace...!)"
+  },
+  {
+    "message": "A battle of wearing down Barrier Jackets favors Nadeshiko, who charges in with her abundant spiritual power and overwhelming stamina."
+  },
+  {
+    "name": "Momiji",
+    "message": "(I'm going to lose? You've got to be kidding me...!!)"
+  },
+  {
+    "message": "I'm not fighting for my own sake."
+  },
+  {
+    "message": "It's not because my self-discipline was spurred on, nor is it for my identity. Much less to satisfy curiosity."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"...I have something I must do.\""
+  },
+  {
+    "message": "I am the eldest sister, and the three of them are my little sisters. That's precisely why I will never lose in a place like this."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Sorry, Nadeshiko--I can't hold back anymore.\""
+  },
+  {
+    "message": "I flip a switch inside my mind."
+  },
+  {
+    "message": "From a match to a duel. Into a true, earnest clash in its original sense."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Phew--...\""
+  },
+  {
+    "message": "One deep breath. And then, I open the other eye resting in the depths of my soul."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"What's wrong? You're wide open!!\""
+  },
+  {
+    "message": "Ceasing all thought, I was freed from the yoke of causality. Even Nadeshiko's swordsmanship is now as clear to me as if I held it in my hand."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"H-Huh? Why? Why aren't my hits landing!?\""
+  },
+  {
+    "message": "Simply accepting things as they are, feeling them as they are, and unifying my own movements with the flow of all phenomena."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I'm not doing anything special. I'm just tracing the 'wind.'\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"What's that supposed to mean, 'wind'?! Can you see the future or something!?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"The 'wind' is--\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"This.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ow... I don't get it! How did that just hit me!?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Onee-chan, what on earth are you seeing...!?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"The flow of all things in creation, woven by information and the world. If the flowing air is ordinary 'wind,' then what I see is the 'wind of causality'\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Muu... I don't get it at all, but I at least get that you're seeing something.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"But you know, that doesn't mean I'm going to give up.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I carry the title of Touji Gon-guuji--number one in the rankings. No matter what happens, I won't fall until the very end!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"That's true. I can't afford to fall here either.\""
+  },
+  {
+    "message": "Both Nadeshiko and I have something we cannot yield. In that case, there is no other way forward than to settle it with our swords."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Then, here I come.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Suzakuin Nadeshiko's ultimate technique--Shingi: Garou Shikku!!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Haaaaaaaaaaaaah!!\""
+  },
+  {
+    "message": "Evading the slashes of a tenacious Nadeshiko."
+  },
+  {
+    "message": "I deliver my blade into her body."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I won't looooose!!!!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Kugh...!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Tch...!\""
+  },
+  {
+    "message": "Even knowing she would take a devastating blow, Nadeshiko still closes in to point-blank range."
+  },
+  {
+    "message": "The mutual-strike flash she unleashes from there was something I couldn't fully evade, even with the state of Shohou Muga."
+  },
+  {
+    "name": "Momiji",
+    "message": "(This girl, could she be...!)"
+  },
+  {
+    "message": "A honed slash unleashed from zero range. It is a guaranteed-kill strike that cannot be avoided no matter what future one advances into."
+  },
+  {
+    "message": "Nadeshiko had unconsciously chosen that \"inevitable causality.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"You really can't be underestimated, Nadeshiko...!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Of course!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Go down already!!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"No! I will never back down! I'll keep pushing forward!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"That is my pride--the pride of Suzakuin Nadeshiko!!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hah, haah, haah...!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Hah, hah... haah, haah...!\""
+  },
+  {
+    "message": "Whittling down each other's Barrier Jackets, chipping away at each other's armament. By now, we were both covered in wounds."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"It's about time, isn't it...!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"...Yeah, you're right.\""
+  },
+  {
+    "message": "Neither of us could afford to drag this battle of attrition out any longer. That was how cornered we were."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Let's settle this with the next blow, Momiji-oneechan.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Mn, got it.\""
+  },
+  {
+    "message": "This would be the final strike. Knowing that, the two of us exchanged a glance."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Here I come.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Yeah.\""
+  },
+  {
+    "message": "Nadeshiko closed in. Strangely, my heart was calm."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Pierce through!! Tenchi Shinmei -- Aizen Myououken!!!!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"--Secret Ultimate Art, Suzaku Enbu!!!!!\""
+  },
+  {
+    "message": "Nadeshiko's spirited strike and my slash crossed paths--"
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Aah... guess I'm no good after all...\""
+  },
+  {
+    "message": "A few moments later."
+  },
+  {
+    "message": "The one who collapsed onto the ground was Nadeshiko."
+  }
+]

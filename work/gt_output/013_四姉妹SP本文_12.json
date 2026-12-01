@@ -1,0 +1,414 @@
+[
+  {
+    "name": "Momiji",
+    "message": "\"Oh, it's really still here. Thank goodness, thank goodness.\""
+  },
+  {
+    "message": "The next day, after finally waking up past noon, Momiji-neesan brought us to the front of the arena."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Momiji-neesan, what business do we have in a place like this? And what's with these outfits...\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Now, now, I'll explain everything properly, so let's head inside first.\""
+  },
+  {
+    "message": "There is no one inside the arena, and it is completely silent."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Hmm, it really feels lonely without an audience~\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Nadeshiko, you're always fighting on the big stage of the Grand Dedication, right? This place might feel a little lacking for you.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"That's not true~ I fought here during my first year in the Martial Arts Division, too. And this is where I became Toujinegi.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Well, becoming Toujinegi was pretty easy for me, though~\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"That kinda sounds super sarcastic to me.\""
+  },
+  {
+    "message": "For someone like me who worked hard to maintain the Toujinegi title, those are words I can't just let slide."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I guess this is a familiar place for Tsubaki, huh.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Yeah. A lot happened here, really.\""
+  },
+  {
+    "message": "Fighting through rising freshmen, meeting Kaguya, and even Miyako-neesan--"
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Momiji, that's enough reminiscing. Get to the main point.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hm? What do you mean by 'main point'?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Don't play dumb. Isn't it about time you told us why you gathered us in a place like this?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hehe, you're sharp as ever, Miyako.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Acting like that is exactly why so many people are wary of you.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"It's fine, I'm used to being disliked.\""
+  },
+  {
+    "message": "A tense atmosphere flows between the two of them."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Um, so, Momiji-oneechan. What's the reason you gathered us here?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I spent all last night researching 'Enmi's Insect Jar.' I thought I'd share the results with everyone.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ah, did you figure something out?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I think the gist of it is just as Miyako said yesterday.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"The jar that trapped us in this barrier is a notorious Special-Grade Cursed Relic that has long been stored in the Spirit Agency's Treasury Vault.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"The Sorcery Barrier this thing deploys will never let anyone trapped inside out until only one person remains.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"In exchange, it's an outrageous piece of work that grants that last survivor the power of everyone who died in here.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"The jar has produced several great heroes, and according to oral tradition, without exception they all said, 'I spent a whole lifetime in there.'\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"In conclusion, unless we offer up what the Sorcery Barrier demands, time in here will never end.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hehe, I see.\""
+  },
+  {
+    "message": "Miyako-neesan wears a composed smile. But I'm not like that."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Wait a second, then what?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"In the end, you're saying the four of us can't go back to our original world until only one of us is left...!?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"That's how it is.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Don't just say 'that's how it is'! Momiji-neesan, do you even realize how serious this is!?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"That means the four of us have to kill each other!?\""
+  },
+  {
+    "message": "Everyone's gaze gathers on me as I shout."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I'm just stating the results of my research. Talking emotionally won't change the facts.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Even so, killing each other is completely out of the question!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Mikoto-san said it too. There's definitely a way, and nobody should die. There must be some other way!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"You two are jumping the gun. Listen to the whole story first. Even I'm a hard pass on sisters killing each other.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"O-oh... I'm sorry.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Yeah, yeah, that honest side of you is cute, Tsubaki.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Apparently, Enmi's Insect Jar was originally called the 'Stage of the Gods.'\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"In fact, this Sorcery Barrier really does grant the last survivor tremendous power, enough to rival the gods.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"When I looked into it, I found this legend left behind about the jar.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"--In prehistoric times, ancient people used this jar to hold a ritual to select the Ikusabito who would lead them.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"The Ikusabito who survived obtained a Spirit Blade and eventually became Kunitsukami, and after being ruled by the Amatsukami, they left behind their bloodlines as Sengoku warlords.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"In short, the distant ancestors of the warrior families currently listed in the Sword-Bearing Self-Defense Association might have been born from this jar.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Don't you think that's a pretty romantic story?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"So all our ancestors were killing each other inside a jar? That sounds kinda barbaric.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Yes, by the standards of our era it's a barbaric and cruel custom, but in ancient times it was a sacred ritual to birth a god from among themselves.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"That's why, changing its form and substance over time, it became a hollowed-out festival, leaving its traces behind to fit the modern era.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"One of those is the 'Sacred Martial Dedication'--a ritual where participants cross blades, compete in their respective martial arts, and select the strongest blade user.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Those we call Toujinegi and Touji Gon-guuji--only the very last person standing can earn those titles.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I see! So the jar that made this barrier is the origin of the Grand Dedication we participate in!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"That's right, you got it. Good girl, Nadeshiko.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Yay, she praised me!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Wait a second, I don't follow this at all.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Fine, maybe the jar that made the barrier is our roots, but what does that have to do with us right now?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"It's simple. If we want to break the barrier and return to our original world, we just have to do what the jar wants.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"So you're saying we have to kill each other...!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Tsubaki, remember what I just told you.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"What the jar truly wants is the 'Sacred Martial Dedication.'\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"And we're going to perform that ritual right now, the four of us.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"That doesn't change the outcome at all! In the end, it just means we have to fight and kill each other!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hmm, it's a little different from that... Well, if you don't get it, I guess you can interpret it as the same thing.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"What's that supposed to mean? Are you making fun of me?! Explain it properly!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"No, no, no, I just explained it properly, didn't I?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Tsubaki just wants you to look for a more peaceful, idealized solution where nobody has to get hurt, right?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Mmm, if there were a method like that, I'd have suggested it first thing. We're only doing this because there isn't one~\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Hmm, I don't really get the details, but basically we have no choice but to fight?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"That's right. Unfortunately, no other way could be found.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"When we fight, will it be like a Grand Dedication match?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Yeah, that's a good way to look at it, Nadeshiko~\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I see, then I don't mind! Basically, we just need to have a Jindou match here, right?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Nadeshiko-neesan, too... Killing each other until only one person is left isn't a match anymore!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Well, it's true we need to be prepared to kill each other. That's what Jindou was originally about, anyway. What do you think, Miyako?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"I don't really mind. We knew that from the start, after all.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"...I don't want to.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Why?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Because turning my blade on my own sisters over some curse cast by a nobody... That's just wrong!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I don't want to kill my sisters!!\""
+  },
+  {
+    "message": "My sisters have always been running ahead of me."
+  },
+  {
+    "message": "There were times I envied them. Times I was jealous."
+  },
+  {
+    "message": "But I've never hated them, not even once. There's no way I could ever want to kill my precious family."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"We're family before we're Suzakuin. So how can you say something like that so lightly...!\""
+  },
+  {
+    "message": "Tears well up out of frustration."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hey, Tsubaki, aren't you misunderstanding something?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Misunderstanding...?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"You don't need to worry about not wanting to kill us.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Because you're weaker than us, Tsubaki, right?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"...What did you say?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"In a match, the strong survive and the weak die. So, you see, we won't be the ones dying.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"If we fight, you're the one who's going to die, Tsubaki.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"You...!!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Stop hiding it and just say it clearly, Tsubaki.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"You're saying you don't want to kill your sisters, but the truth is, you just don't want to be killed yourself, right?\""
+  },
+  {
+    "message": "--I heard the sound of something snapping inside me."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"If you want me to take it back, stop making excuses and draw your sword.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Prove to us that that thing hanging from your waist isn't a toy.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"...Give me a break.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I have never once laid down my sword out of fear of death. I threw that away a long time ago.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I am a swordsman--a swordsman before I am a Suzakuin.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Take back those ridiculous words mocking a swordsman right now.\""
+  }
+]

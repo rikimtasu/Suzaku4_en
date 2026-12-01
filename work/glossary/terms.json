@@ -1,0 +1,1035 @@
+{
+  "schema": "suzaku4-en-glossary/1",
+  "reference": "https://vndb.org/v55293",
+  "series_references": [
+    "https://vndb.org/v21465",
+    "https://vndb.org/v23744",
+    "https://vndb.org/v28712",
+    "https://vndb.org/v47880"
+  ],
+  "title_jp": "朱雀四重奏 -\"最強\"ノ刀姫-",
+  "title_en": "Suzaku Shijuusou -\"Saikyou\" no Katana Hime-",
+  "conventions": {
+    "honorifics": "keep",
+    "ruby": "drop",
+    "name_order": "Family Given for full formal names (matching VNDB), Given name in casual speech/speaker box",
+    "sister_birth_order": [
+      "1st (eldest): Suzakuin Momiji (朱雀院 紅葉) — Yureaka era",
+      "2nd: Suzakuin Nadeshiko (朱雀院 撫子) — Setsuna era",
+      "3rd: Suzakuin Miyako (朱雀院 都子) — Kizuna era",
+      "4th (youngest): Suzakuin Tsubaki (朱雀院 椿) — Kizuna era"
+    ]
+  },
+  "characters": [
+    {
+      "jp": "朱雀院紅葉",
+      "en": "Suzakuin Momiji",
+      "note": "Primary heroine (VNDB c91890), female, 1st/eldest Suzakuin sister (from Akatsuki Yureru Koi Akari era)"
+    },
+    {
+      "jp": "紅葉",
+      "en": "Momiji",
+      "note": "Given name of Suzakuin Momiji (eldest sister; calls younger sisters without honorifics)"
+    },
+    {
+      "jp": "朱雀院撫子",
+      "en": "Suzakuin Nadeshiko",
+      "note": "Primary heroine (VNDB c132292), female, 2nd Suzakuin sister, reigning Touji Gon-guuji (from Setsuna ni Kakeru Koi Hanabi era)"
+    },
+    {
+      "jp": "撫子",
+      "en": "Nadeshiko",
+      "note": "Given name of Suzakuin Nadeshiko (2nd sister; calls Momiji 'Momiji-oneechan', Miyako/Tsubaki '-chan')"
+    },
+    {
+      "jp": "朱雀院都子",
+      "en": "Suzakuin Miyako",
+      "note": "Primary heroine (VNDB c64321), female, 3rd Suzakuin sister, Freesia's maid (from Kizuna Kirameku Koi Iroha era)"
+    },
+    {
+      "jp": "都子",
+      "en": "Miyako",
+      "note": "Given name of Suzakuin Miyako (3rd sister; physically older than Momiji/Nadeshiko in this cross-time story)"
+    },
+    {
+      "jp": "朱雀院椿",
+      "en": "Suzakuin Tsubaki",
+      "note": "Primary heroine (VNDB c62574), female, 4th/youngest Suzakuin sister, Toujinegi (from Kizuna Kirameku Koi Iroha era)"
+    },
+    {
+      "jp": "椿",
+      "en": "Tsubaki",
+      "note": "Given name of Suzakuin Tsubaki (youngest sister; calls all three older sisters '-neesan')"
+    },
+    {
+      "jp": "朱雀院",
+      "en": "Suzakuin",
+      "note": "Surname of the Suzakuin family (Momiji, Nadeshiko, Miyako, Tsubaki, Masamori)"
+    },
+    {
+      "jp": "佐々木巫琴",
+      "en": "Sasaki Mikoto",
+      "note": "Recurring series character (VNDB c65005), female, Murakumo Academy doctor"
+    },
+    {
+      "jp": "佐々木",
+      "en": "Sasaki",
+      "note": "Surname of Sasaki Mikoto (often 'Sasaki-sensei')"
+    },
+    {
+      "jp": "巫琴",
+      "en": "Mikoto",
+      "note": "Given name of Sasaki Mikoto (female)"
+    },
+    {
+      "jp": "朱雀院柾盛",
+      "en": "Suzakuin Masamori",
+      "note": "The four sisters' grandfather (ruby: まさもり), retired master swordsman"
+    },
+    {
+      "jp": "柾盛",
+      "en": "Masamori",
+      "note": "Given name of Suzakuin Masamori (male, sisters' grandfather)"
+    },
+    {
+      "jp": "フリード",
+      "en": "Freed",
+      "note": "Male American underworld fighter in Miyako's US flashback (not Freesia)"
+    },
+    {
+      "jp": "三城刀輝",
+      "en": "Sanjou Touki",
+      "note": "Kizuna Kirameku Koi Iroha protagonist (VNDB c63831), male; Tsubaki's love interest"
+    },
+    {
+      "jp": "三城",
+      "en": "Sanjou",
+      "note": "Surname of Sanjou Touki"
+    },
+    {
+      "jp": "刀輝",
+      "en": "Touki",
+      "note": "Given name of Sanjou Touki (male; called 'Touki-kun' by Tsubaki)"
+    },
+    {
+      "jp": "上和泉桜夜",
+      "en": "Kamiizumi Saya",
+      "note": "Kizuna Kirameku Koi Iroha heroine (VNDB c62573), female"
+    },
+    {
+      "jp": "上和泉",
+      "en": "Kamiizumi",
+      "note": "Surname of Kamiizumi Saya"
+    },
+    {
+      "jp": "桜夜",
+      "en": "Saya",
+      "note": "Given name of Kamiizumi Saya (female; called 'Saya-chan' by Tsubaki)"
+    },
+    {
+      "jp": "フリージア・ゴッドスピード",
+      "en": "Freesia Godspeed",
+      "note": "Kizuna heroine (VNDB c62575), female, Miyako's mistress"
+    },
+    {
+      "jp": "フリージア",
+      "en": "Freesia",
+      "note": "Given name of Freesia Godspeed (female)"
+    },
+    {
+      "jp": "シアちゃん",
+      "en": "Sia-chan",
+      "note": "Tsubaki's affectionate nickname for Freesia Godspeed"
+    },
+    {
+      "jp": "藍原しおん",
+      "en": "Aihara Shion",
+      "note": "Kizuna heroine (VNDB c62576), female"
+    },
+    {
+      "jp": "しおん",
+      "en": "Shion",
+      "note": "Given name of Aihara Shion (female)"
+    },
+    {
+      "jp": "カグヤ",
+      "en": "Kaguya",
+      "note": "Tsubaki Renka / Kizuna character (VNDB c76272), female"
+    },
+    {
+      "jp": "ヨリシロくん",
+      "en": "Yorishiro-kun",
+      "note": "Murakumo Academy mascot/device (VNDB c65007)"
+    },
+    {
+      "jp": "風嶺雪月花",
+      "en": "Kazamine Setsugekka",
+      "note": "Yureaka heroine (VNDB c91888), female; also appears as a shadow opponent"
+    },
+    {
+      "jp": "風嶺",
+      "en": "Kazamine",
+      "note": "Surname of Kazamine family (Setsugekka, Keisetsu, Uino)"
+    },
+    {
+      "jp": "雪月花",
+      "en": "Setsugekka",
+      "note": "Given name of Kazamine Setsugekka (female)"
+    },
+    {
+      "jp": "風嶺蛍雪",
+      "en": "Kazamine Keisetsu",
+      "note": "Yureaka side character (VNDB c92310), female"
+    },
+    {
+      "jp": "蛍雪",
+      "en": "Keisetsu",
+      "note": "Given name of Kazamine Keisetsu (female)"
+    },
+    {
+      "jp": "村垣伊織",
+      "en": "Muragaki Iori",
+      "note": "Yureaka protagonist (VNDB c91892), male, homeroom teacher ('Iori-sensei')"
+    },
+    {
+      "jp": "伊織",
+      "en": "Iori",
+      "note": "Given name of Muragaki Iori (male)"
+    },
+    {
+      "jp": "九鬼旭",
+      "en": "Kuki Asahi",
+      "note": "Yureaka heroine / Setsuna side character (VNDB c91889), female, #2 Enbushi"
+    },
+    {
+      "jp": "旭",
+      "en": "Asahi",
+      "note": "Given name of Kuki Asahi (female)"
+    },
+    {
+      "jp": "滝川一馬",
+      "en": "Takigawa Kazuma",
+      "note": "Setsuna ni Kakeru Koi Hanabi protagonist (VNDB c132290), male; taught Nadeshiko Rigen Isshin-ryuu"
+    },
+    {
+      "jp": "一馬",
+      "en": "Kazuma",
+      "note": "Given name of Takigawa Kazuma (male; called 'Kazuma-san' by Nadeshiko)"
+    },
+    {
+      "jp": "風嶺初乃",
+      "en": "Kazamine Uino",
+      "note": "Setsuna side character (VNDB c132621), female; Nadeshiko's partner/manager"
+    },
+    {
+      "jp": "初乃",
+      "en": "Uino",
+      "note": "Given name of Kazamine Uino (female)"
+    },
+    {
+      "jp": "滝川小鞠",
+      "en": "Takigawa Komari",
+      "note": "Setsuna heroine (VNDB c132293), female (appears in engine tail table)"
+    },
+    {
+      "jp": "小鞠",
+      "en": "Komari",
+      "note": "Given name of Takigawa Komari"
+    },
+    {
+      "jp": "英パルヴィ",
+      "en": "Hanabusa Palvi",
+      "note": "Setsuna heroine (VNDB c132294), female (appears in engine tail table)"
+    },
+    {
+      "jp": "パルヴィ",
+      "en": "Palvi",
+      "note": "Given name of Hanabusa Palvi"
+    }
+  ],
+  "speaker_names": {
+    "紅葉": "Momiji",
+    "都子": "Miyako",
+    "椿": "Tsubaki",
+    "撫子": "Nadeshiko",
+    "巫琴": "Mikoto",
+    "黒い闇の男": "Man in Black Darkness",
+    "フリード": "Freed",
+    "ゆるい女の子": "Laid-Back Girl",
+    "柾盛": "Masamori",
+    "ふんわりした女の子": "Fluffy Girl",
+    "謎の男": "Mysterious Man",
+    "雪月花の影": "Shadow of Setsugekka",
+    "？？？": "???",
+    "ちっこい椿": "Little Tsubaki",
+    "黒スーツの男": "Man in a Black Suit",
+    "紅葉＆撫子": "Momiji & Nadeshiko",
+    "桜夜": "Saya",
+    "刀輝": "Touki",
+    "椿＆撫子＆紅葉": "Tsubaki, Nadeshiko & Momiji"
+  },
+  "terms": [
+    {
+      "jp": "朱雀四重奏",
+      "en": "Suzaku Shijuusou",
+      "cat": "title",
+      "note": "VNDB v55293 main title ('Suzaku Quartet')"
+    },
+    {
+      "jp": "朱雀四重奏 -\"最強\"ノ刀姫-",
+      "en": "Suzaku Shijuusou -\"Saikyou\" no Katana Hime-",
+      "cat": "title",
+      "note": "Official VNDB v55293 full romaji title"
+    },
+    {
+      "jp": "厭魅の蟲壺",
+      "en": "Enmi's Insect Jar",
+      "cat": "lore",
+      "note": "Ruby: えんみのちゅうこ; forbidden Special-Grade Cursed Relic stolen from the Spirit Agency Vault (kodoku jar)"
+    },
+    {
+      "jp": "神々の舞台",
+      "en": "Stage of the Gods",
+      "cat": "lore",
+      "note": "Original ancient name of Enmi's Insect Jar"
+    },
+    {
+      "jp": "特級呪物",
+      "en": "Special-Grade Cursed Relic",
+      "cat": "lore",
+      "note": "Classification of Enmi's Insect Jar"
+    },
+    {
+      "jp": "蟲毒",
+      "en": "Kodoku",
+      "cat": "lore",
+      "note": "Ruby: こどく; survival-of-the-last-standing curse ritual"
+    },
+    {
+      "jp": "異ノ道",
+      "en": "Inomichi",
+      "cat": "lore",
+      "note": "Ruby: いのみち; spiritual barrier / otherworldly domain"
+    },
+    {
+      "jp": "奉納演武",
+      "en": "Sacred Martial Dedication",
+      "cat": "lore",
+      "note": "Ritual battle to determine the strongest blade user (origin of the Grand Dedication)"
+    },
+    {
+      "jp": "呪術結界",
+      "en": "Sorcery Barrier",
+      "cat": "lore",
+      "note": "Human-woven spiritual barrier created by the jar"
+    },
+    {
+      "jp": "無明の闇",
+      "en": "Darkness of Ignorance",
+      "cat": "lore",
+      "note": "Mumyou no Yami; primordial/causal darkness behind Keyou and Miyako's blade"
+    },
+    {
+      "jp": "叢雲学園",
+      "en": "Murakumo Academy",
+      "cat": "location",
+      "note": "Jindou academy on Sumiyoshi Academic Island"
+    },
+    {
+      "jp": "住吉学府",
+      "en": "Sumiyoshi Academic Island",
+      "cat": "location",
+      "note": "5th sea-top special district / floating academic island"
+    },
+    {
+      "jp": "篁組",
+      "en": "Takamura Class",
+      "cat": "organization",
+      "note": "Ruby: たかむら; homeroom class at Murakumo Academy"
+    },
+    {
+      "jp": "武芸科",
+      "en": "Martial Arts Division",
+      "cat": "organization",
+      "note": "Combat track at Murakumo Academy"
+    },
+    {
+      "jp": "叢雲演武祭",
+      "en": "Murakumo Martial Festival",
+      "cat": "event",
+      "note": "Annual academy Jindou tournament (allows hand-to-hand combat)"
+    },
+    {
+      "jp": "演武祭",
+      "en": "Martial Festival",
+      "cat": "event",
+      "note": "Short for Murakumo Martial Festival"
+    },
+    {
+      "jp": "大奉演",
+      "en": "Grand Dedication",
+      "cat": "event",
+      "note": "Daihouen; professional Jindou tournament circuit (Setsuna era; hand-to-hand banned)"
+    },
+    {
+      "jp": "大奉演番付",
+      "en": "Grand Dedication Rankings",
+      "cat": "event",
+      "note": "Ranking ladder of professional Enbushi (Nadeshiko #1, Asahi #2)"
+    },
+    {
+      "jp": "神所霊庁",
+      "en": "Spirit Agency",
+      "cat": "organization",
+      "note": "Government supernatural bureau (keeps cursed relics in its Treasury/Vault)"
+    },
+    {
+      "jp": "宝物殿",
+      "en": "Treasury Vault",
+      "cat": "location",
+      "note": "Sealed vault of the Spirit Agency storing cursed relics"
+    },
+    {
+      "jp": "佩刀護身会",
+      "en": "Sword-Bearing Self-Defense Association",
+      "cat": "organization",
+      "note": "Aligned with yureaka_en"
+    },
+    {
+      "jp": "朱雀院家",
+      "en": "Suzakuin Family",
+      "cat": "organization",
+      "note": "Illustrious blade-wielding clan of the four sisters"
+    },
+    {
+      "jp": "ＫＡＭＩＮＡＧＩ",
+      "en": "KAMINAGI",
+      "cat": "organization",
+      "note": "Major Origami (Spirit-Type Mechanical Blade) manufacturer"
+    },
+    {
+      "jp": "刃道",
+      "en": "Jindou",
+      "cat": "lore",
+      "note": "Way of the Blade competitive martial art"
+    },
+    {
+      "jp": "刀仕禰宜",
+      "en": "Toujinegi",
+      "cat": "title",
+      "note": "Champion title at Murakumo Academy"
+    },
+    {
+      "jp": "刀仕権宮司",
+      "en": "Touji Gon-guuji",
+      "cat": "title",
+      "note": "Top professional Jindou champion title (#1 in Grand Dedication; held by Nadeshiko)"
+    },
+    {
+      "jp": "演武士",
+      "en": "Enbushi",
+      "cat": "role",
+      "note": "Professional Jindou martial artist competing in the Grand Dedication"
+    },
+    {
+      "jp": "退魔師",
+      "en": "Exorcist",
+      "cat": "role",
+      "note": "Spirit Agency exorcist"
+    },
+    {
+      "jp": "守人",
+      "en": "Warden",
+      "cat": "role",
+      "note": "Ruby: もりびと; guardian assigned to the Spirit Agency Treasury Vault"
+    },
+    {
+      "jp": "天呪",
+      "en": "Tenju",
+      "cat": "lore",
+      "note": "Supernatural spirit arts/curses (controlled Keyou power)"
+    },
+    {
+      "jp": "オリガミ",
+      "en": "Origami",
+      "cat": "lore",
+      "note": "Spirit-Type Mechanical Blade (Katakana form of 折紙)"
+    },
+    {
+      "jp": "霊式機巧刀",
+      "en": "Spirit-Type Mechanical Blade",
+      "cat": "lore",
+      "note": "Formal name of Origami swords"
+    },
+    {
+      "jp": "霊式機巧",
+      "en": "Spirit-Type Mechanics",
+      "cat": "lore",
+      "note": "Spiritual-mechanical technology"
+    },
+    {
+      "jp": "霊式具装",
+      "en": "Spirit-Type Armament",
+      "cat": "lore",
+      "note": "Combat attire/equipment for Jindou"
+    },
+    {
+      "jp": "バリアジャケット",
+      "en": "Barrier Jacket",
+      "cat": "lore",
+      "note": "Protective Jindou energy armor"
+    },
+    {
+      "jp": "霊刀",
+      "en": "Spirit Blade",
+      "cat": "lore",
+      "note": "Reitou; sacred spirit katana (e.g., Suzakuin's Spirit Blade)"
+    },
+    {
+      "jp": "戦人",
+      "en": "Ikusabito",
+      "cat": "lore",
+      "note": "Ruby: いくさびと; ancient warrior / spirit fighter"
+    },
+    {
+      "jp": "化妖",
+      "en": "Keyou",
+      "cat": "lore",
+      "note": "Apparition / demonized spirit"
+    },
+    {
+      "jp": "半妖",
+      "en": "Hanyou",
+      "cat": "lore",
+      "note": "Half-apparition"
+    },
+    {
+      "jp": "国津神",
+      "en": "Kunitsukami",
+      "cat": "lore",
+      "note": "Earthly deities (Japanese mythology)"
+    },
+    {
+      "jp": "天津神",
+      "en": "Amatsukami",
+      "cat": "lore",
+      "note": "Heavenly deities (Japanese mythology)"
+    },
+    {
+      "jp": "諸法無我",
+      "en": "Shohou Muga",
+      "cat": "lore",
+      "note": "State of selflessness / Buddhist principle"
+    },
+    {
+      "jp": "闘気の鎧",
+      "en": "Armor of Fighting Spirit",
+      "cat": "lore",
+      "note": "《闘気の鎧》"
+    },
+    {
+      "jp": "天元齊命流",
+      "en": "Tengen Saimei-ryuu",
+      "cat": "martial_art",
+      "note": "Ruby: てんげんさいめいりゅう; sword style (aligned with yureaka_en)"
+    },
+    {
+      "jp": "理元一辰流",
+      "en": "Rigen Isshin-ryuu",
+      "cat": "martial_art",
+      "note": "Sword style of rationality ('Blade of Rationality') learned by Nadeshiko from Kazuma"
+    },
+    {
+      "jp": "合理の剣",
+      "en": "Blade of Rationality",
+      "cat": "martial_art",
+      "note": "Core philosophy of Rigen Isshin-ryuu"
+    },
+    {
+      "jp": "雪月花流",
+      "en": "Setsugekka-ryuu",
+      "cat": "martial_art",
+      "note": "Setsugekka's style (referenced with Kongouhou)"
+    },
+    {
+      "jp": "神眼極手",
+      "en": "Shingan no Kiwamete",
+      "cat": "technique",
+      "note": "Ruby: しんがんのきわめて; Momiji's predictive combat eye ('Shingan no Kiwamete, Start--!!')"
+    },
+    {
+      "jp": "朱雀演舞",
+      "en": "Suzaku Enbu",
+      "cat": "technique",
+      "note": "Ruby: すざくえんぶ; Tsubaki's secret ultimate art (秘選奥義)"
+    },
+    {
+      "jp": "改二連・朱雀演舞",
+      "en": "Kai-Niren: Suzaku Enbu",
+      "cat": "technique",
+      "note": "Modified Double-Chain Suzaku Enbu (climax combo)"
+    },
+    {
+      "jp": "燕返し",
+      "en": "Tsubame Gaeshi",
+      "cat": "technique",
+      "note": "Swallow Reversal (秘選)"
+    },
+    {
+      "jp": "燕五連",
+      "en": "Tsubame Goren",
+      "cat": "technique",
+      "note": "Fivefold Swallow Reversal (秘選)"
+    },
+    {
+      "jp": "蘊奥神髄、朱鋏",
+      "en": "Unnou Shinzui: Akebasami",
+      "cat": "technique",
+      "note": "Ruby: うんのうしんずい、あけばさみ; Momiji's scissor-blade ultimate"
+    },
+    {
+      "jp": "朱鋏",
+      "en": "Akebasami",
+      "cat": "technique",
+      "note": "Ruby: あけばさみ; Vermilion Shears"
+    },
+    {
+      "jp": "餓狼疾駆",
+      "en": "Garou Shikku",
+      "cat": "technique",
+      "note": "Ruby: がろうしっく; Nadeshiko's ultimate (Hungry Wolf Charge)"
+    },
+    {
+      "jp": "心義・餓狼疾駆",
+      "en": "Shingi: Garou Shikku",
+      "cat": "technique",
+      "note": "Heart-Technique: Garou Shikku (Nadeshiko)"
+    },
+    {
+      "jp": "神華刀滅――斬・霊・剣",
+      "en": "Shinka Toumetsu -- Zan-Rei-Ken",
+      "cat": "technique",
+      "note": "Ruby: ざんれいけん; Nadeshiko's spirit-cleaving strike"
+    },
+    {
+      "jp": "斬・霊・剣",
+      "en": "Zan-Rei-Ken",
+      "cat": "technique",
+      "note": "Ruby: ざんれいけん"
+    },
+    {
+      "jp": "天地神命――愛染・明王剣",
+      "en": "Tenchi Shinmei -- Aizen Myououken",
+      "cat": "technique",
+      "note": "Ruby: みょうおうけん; Nadeshiko's supreme Aizen Wisdom King Blade"
+    },
+    {
+      "jp": "愛染・明王剣",
+      "en": "Aizen Myououken",
+      "cat": "technique",
+      "note": "Ruby: みょうおうけん"
+    },
+    {
+      "jp": "雷光剣",
+      "en": "Raikouken",
+      "cat": "technique",
+      "note": "Ruby: らいこうけん; True Art (真技) Lightning Blade"
+    },
+    {
+      "jp": "雷光・巌龍剣",
+      "en": "Raikou Ganryuuken",
+      "cat": "technique",
+      "note": "Ruby: らいこうがんりゅうけん; True Art (真技) Lightning Ganryuu Blade"
+    },
+    {
+      "jp": "我流・無明道",
+      "en": "Garyuu: Mumyoudou",
+      "cat": "technique",
+      "note": "Ruby: むみょうどう; Miyako's self-styled Path of Ignorance"
+    },
+    {
+      "jp": "天元齊命真伝・無明道",
+      "en": "Tengen Saimei Shinden: Mumyoudou",
+      "cat": "technique",
+      "note": "Ruby: てんげんさいめい / むみょうどう; Miyako's climax finisher"
+    },
+    {
+      "jp": "無明道",
+      "en": "Mumyoudou",
+      "cat": "technique",
+      "note": "Ruby: むみょうどう"
+    },
+    {
+      "jp": "表裏渾然・炎姫連斬",
+      "en": "Hyouri Konzen: Enki Renzan",
+      "cat": "technique",
+      "note": "Suzakuin Secret Art (朱雀院奥義); twin-flame blade rush in climax"
+    },
+    {
+      "jp": "金剛砲",
+      "en": "Kongouhou",
+      "cat": "technique",
+      "note": "Ruby: こんごうほう; Vajra Cannon (aligned with yureaka_en)"
+    },
+    {
+      "jp": "居合抜刀",
+      "en": "Iai Quick-Draw",
+      "cat": "technique",
+      "note": "Iai battou"
+    },
+    {
+      "jp": "二刀流",
+      "en": "Dual-Wielding",
+      "cat": "martial_art",
+      "note": "Two-sword style (Tsubaki's trump card)"
+    },
+    {
+      "jp": "一刀流",
+      "en": "Single-Blade Style",
+      "cat": "martial_art",
+      "note": "One-sword style"
+    },
+    {
+      "jp": "スザクハイパードラァイ",
+      "en": "Suzaku Hyper Dry",
+      "cat": "misc",
+      "note": "Beer parody (Zero non-alcoholic version in opening; aligned with yureaka_en)"
+    },
+    {
+      "jp": "鮭とば",
+      "en": "Salmon Jerky",
+      "cat": "misc",
+      "note": "Sake-toba, Momiji's drinking snack"
+    },
+    {
+      "jp": "発泡麦茶",
+      "en": "Sparkling Barley Tea",
+      "cat": "misc",
+      "note": "Momiji's tongue-in-cheek euphemism for non-alcoholic beer"
+    }
+  ],
+  "music_csv_reference": [
+    {
+      "index": 0,
+      "flag": 0,
+      "file": "bgm001",
+      "icon": "bgm_note",
+      "title_jp": "FunctioN"
+    },
+    {
+      "index": 1,
+      "flag": 0,
+      "file": "bgm002",
+      "icon": "bgm_note",
+      "title_jp": "神理＜MYSTIC＞"
+    },
+    {
+      "index": 2,
+      "flag": 0,
+      "file": "bgm004",
+      "icon": "bgm_note",
+      "title_jp": "彫心鏤骨-DEVISING-"
+    },
+    {
+      "index": 3,
+      "flag": 0,
+      "file": "bgm005",
+      "icon": "bgm_note",
+      "title_jp": "見つめる瞳、見つめた朱"
+    },
+    {
+      "index": 4,
+      "flag": 0,
+      "file": "bgm008",
+      "icon": "bgm_note",
+      "title_jp": "天叢-KATANA-"
+    },
+    {
+      "index": 5,
+      "flag": 0,
+      "file": "bgm010",
+      "icon": "bgm_note",
+      "title_jp": "一騎当千、修羅の道"
+    },
+    {
+      "index": 6,
+      "flag": 0,
+      "file": "bgm013",
+      "icon": "bgm_note",
+      "title_jp": "天真爛漫-華-"
+    },
+    {
+      "index": 7,
+      "flag": 0,
+      "file": "bgm015",
+      "icon": "bgm_note",
+      "title_jp": "禍罪＜MAGATSUMI＞"
+    },
+    {
+      "index": 8,
+      "flag": 0,
+      "file": "bgm016",
+      "icon": "bgm_note",
+      "title_jp": "叢雲＜MURAKUMO＞"
+    },
+    {
+      "index": 9,
+      "flag": 0,
+      "file": "bgm019",
+      "icon": "bgm_note",
+      "title_jp": "Elucidation investigation"
+    },
+    {
+      "index": 10,
+      "flag": 0,
+      "file": "bgm020",
+      "icon": "bgm_note",
+      "title_jp": "こおりのせつな"
+    },
+    {
+      "index": 11,
+      "flag": 0,
+      "file": "bgm022",
+      "icon": "bgm_note",
+      "title_jp": "百花繚乱-凛-"
+    },
+    {
+      "index": 12,
+      "flag": 0,
+      "file": "bgm024",
+      "icon": "bgm_note",
+      "title_jp": "ShadowMoonNight"
+    },
+    {
+      "index": 13,
+      "flag": 0,
+      "file": "bgm025",
+      "icon": "bgm_note",
+      "title_jp": "刀争-CLIMAX-"
+    },
+    {
+      "index": 14,
+      "flag": 0,
+      "file": "bgm026",
+      "icon": "bgm_note",
+      "title_jp": "拮抗三頭-CONQUER-"
+    },
+    {
+      "index": 15,
+      "flag": 0,
+      "file": "bgm028",
+      "icon": "bgm_note",
+      "title_jp": "天衣無縫-翔-"
+    },
+    {
+      "index": 16,
+      "flag": 0,
+      "file": "bgm030",
+      "icon": "bgm_note",
+      "title_jp": "Battle of Eyelis"
+    },
+    {
+      "index": 17,
+      "flag": 0,
+      "file": "bgm032",
+      "icon": "bgm_note",
+      "title_jp": "The answer sleeps within me"
+    },
+    {
+      "index": 18,
+      "flag": 0,
+      "file": "bgm034",
+      "icon": "bgm_note",
+      "title_jp": "Slashing gusT"
+    },
+    {
+      "index": 19,
+      "flag": 0,
+      "file": "bgm038",
+      "icon": "bgm_note",
+      "title_jp": "絶望の行方"
+    },
+    {
+      "index": 20,
+      "flag": 0,
+      "file": "bgm039",
+      "icon": "bgm_note",
+      "title_jp": "感じる血の味は"
+    },
+    {
+      "index": 21,
+      "flag": 0,
+      "file": "bgm042",
+      "icon": "bgm_note",
+      "title_jp": "FUTURE　TALK"
+    },
+    {
+      "index": 22,
+      "flag": 0,
+      "file": "bgm048",
+      "icon": "bgm_note",
+      "title_jp": "則天去私-悟-"
+    },
+    {
+      "index": 23,
+      "flag": 0,
+      "file": "bgm051",
+      "icon": "bgm_note",
+      "title_jp": "EXPERIENCE SENTIENCE"
+    },
+    {
+      "index": 24,
+      "flag": 0,
+      "file": "bgm091",
+      "icon": "bgm_note",
+      "title_jp": "双繊月～歩きたりこう共に～"
+    },
+    {
+      "index": 25,
+      "flag": 0,
+      "file": "bgm122",
+      "icon": "bgm_note",
+      "title_jp": "SUnSHINER"
+    },
+    {
+      "index": 26,
+      "flag": 0,
+      "file": "bgm126",
+      "icon": "bgm_note",
+      "title_jp": "HEARTRADER"
+    },
+    {
+      "index": 27,
+      "flag": 0,
+      "file": "bgm202",
+      "icon": "bgm_note",
+      "title_jp": "普段の私といつもの私"
+    },
+    {
+      "index": 28,
+      "flag": 0,
+      "file": "bgm203",
+      "icon": "bgm_note",
+      "title_jp": "雪のように冷たい月と綺麗な花"
+    },
+    {
+      "index": 29,
+      "flag": 0,
+      "file": "bgm209",
+      "icon": "bgm_note",
+      "title_jp": "T-CAGE"
+    },
+    {
+      "index": 30,
+      "flag": 0,
+      "file": "bgm210",
+      "icon": "bgm_note",
+      "title_jp": "DiSTANCE"
+    },
+    {
+      "index": 31,
+      "flag": 0,
+      "file": "bgm212",
+      "icon": "bgm_note",
+      "title_jp": "PRESEIVCE"
+    },
+    {
+      "index": 32,
+      "flag": 0,
+      "file": "bgm213",
+      "icon": "bgm_note",
+      "title_jp": "SLiGHTBLΛDE"
+    },
+    {
+      "index": 33,
+      "flag": 0,
+      "file": "bgm214",
+      "icon": "bgm_note",
+      "title_jp": "SERiOUSNESS"
+    },
+    {
+      "index": 34,
+      "flag": 0,
+      "file": "bgm222",
+      "icon": "bgm_note",
+      "title_jp": "とらぶるっ！ばーじょんぜろ"
+    },
+    {
+      "index": 35,
+      "flag": 0,
+      "file": "bgm223",
+      "icon": "bgm_note",
+      "title_jp": "やっちまいやがりましたね？ばーじょんぜろ"
+    },
+    {
+      "index": 36,
+      "flag": 0,
+      "file": "bgm231",
+      "icon": "bgm_note",
+      "title_jp": "宙斬涙跡"
+    },
+    {
+      "index": 37,
+      "flag": 0,
+      "file": "bgm233",
+      "icon": "bgm_note",
+      "title_jp": "星霜流水"
+    },
+    {
+      "index": 38,
+      "flag": 0,
+      "file": "bgm234",
+      "icon": "bgm_note",
+      "title_jp": "DeeΓ thoughtS"
+    },
+    {
+      "index": 39,
+      "flag": 0,
+      "file": "bgm303",
+      "icon": "bgm_note",
+      "title_jp": "祭詩彩麗"
+    },
+    {
+      "index": 40,
+      "flag": 0,
+      "file": "bgm304",
+      "icon": "bgm_note",
+      "title_jp": "苦緊劣境"
+    },
+    {
+      "index": 41,
+      "flag": 0,
+      "file": "bgm305",
+      "icon": "bgm_note",
+      "title_jp": "愛染応報"
+    },
+    {
+      "index": 42,
+      "flag": 0,
+      "file": "bgm310",
+      "icon": "bgm_note",
+      "title_jp": "天真爛漫ー奇ー"
+    },
+    {
+      "index": 43,
+      "flag": 0,
+      "file": "bgm312",
+      "icon": "bgm_note",
+      "title_jp": "兄慈優存ー鈴ー"
+    },
+    {
+      "index": 44,
+      "flag": 0,
+      "file": "bgm316",
+      "icon": "bgm_note",
+      "title_jp": "NighTWalC"
+    },
+    {
+      "index": 45,
+      "flag": 0,
+      "file": "bgm318",
+      "icon": "bgm_note",
+      "title_jp": "/ntervaL."
+    }
+  ]
+}

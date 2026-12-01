@@ -1,0 +1,737 @@
+[
+  {
+    "name": "Tsubaki",
+    "message": "\"...What are we going to do, Momiji-neesan?\""
+  },
+  {
+    "message": "After hearing Sasaki-sensei's story. Everyone is quiet, wearing grim expressions."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Thanks to Sasaki-sensei, we managed to get a lot of information.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I don't know how far the internet reaches inside the barrier, but first I plan to look into as much as I can.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Will that actually work?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Who knows, we won't know until we try.\""
+  },
+  {
+    "message": "I understand Tsubaki's anxiety all too well. Still, I can't say anything definitive in this situation."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Anyway, I'll do everything I can. Just wait and don't worry.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I know. I don't doubt you, Momiji-neesan.\""
+  },
+  {
+    "message": "That's my little sister for you, saying such cute things."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Why don't you stop relying on others so much and move on your own, Tsubaki?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Even if you tell me to move, if we can't break the barrier, there's nothing I can do, right?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Relying on others in the end, huh. Self-Reliance would be appalled.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"What's your problem? Are you picking a fight with me?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Hey, Tsubaki-chan, and Miyako-chan too, calm down. This isn't the time to be arguing.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"...Sorry. I know that, but right now I can't stay calm around Miyako-neesan.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I'm going to cool my head.\""
+  },
+  {
+    "message": "Leaving those words behind, Tsubaki walked out of the classroom."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Oh boy, Tsubaki got mad because you said something unnecessary, Miyako.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Fufu, if she lets something like that go to her head, she'll never become a master swordsman.\""
+  },
+  {
+    "message": "That smug attitude of hers. Miyako hasn't changed a bit since she was little."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Sigh, I don't know what you're so irritated about, but you should stop provoking people so naturally like that.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"You know, even in the original world, Tsubaki lived by leaning on all sorts of people. Yet she refuses to let go of her pride as a Suzakuin.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"She preaches Self-Reliance, but in the end she doesn't try to live on her own. Seeing that kind of thing just gets on my nerves.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ehh, I think it's cute how she's trying so hard to act grown-up though~\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Miyako lives by Self-Reliance more than any of us, after all. Well, I'm sure she has her own thoughts about it.\""
+  },
+  {
+    "message": "She's an individualist to the core. She hates having her actions or thoughts read."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"By the way, I also really can't stand that condescending attitude of yours, Momiji~\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Is that why you didn't say anything to me when you ran away to America?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"That's exactly what I'm talking about, Momiji.\""
+  },
+  {
+    "message": "I had a vague hunch about it. Miyako must really have a hard time dealing with me."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Sigh, I can't stand it. It's like you're weirdly detached for your age. That's why your taste in food is like an old man's, isn't it?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hold on! That has nothing to do with this!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ah, I get it. On the inside, Momiji-oneechan is totally an old man.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Nadeshiko, you're definitely getting punished later.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ehh~, Miyako was the one who said it first~!?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Be quiet, I'm giving Nadeshiko a punishment.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Waaah~, spare me the punishment~!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Well, punishment aside, I actually have a favor to ask.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Hmm? What do you need me to do?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"It's about Tsubaki. She gets anxious and overthinks things when she's alone, so go over and support her, Nadeshiko.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I see. Yeah, got it. I'll head over now!\""
+  },
+  {
+    "message": "No sooner had she said that than Nadeshiko dashed out."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Good grief, you're especially soft on Tsubaki, aren't you, Momiji?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Well, she's cute, after all.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Then why did you leave her alone? It seems like she was worried about a lot of things at the academy before.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Well, I get what you're trying to say, but isn't that the fault of the me from the original world, not the current me?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"You'll go through the same thing once enough time passes.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Yes, yes, I understand. Once Tsubaki enters the academy, I'll support her thoroughly.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"But you know, you're worried about Tsubaki too, aren't you, Miyako? If so, you should just help her out.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"I'm not particularly worried about her.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Oh really? Then why did you warn me about it?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"...I really might not be good at talking with you.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Now, now, I actually have something to ask you, Miyako. Mind hearing me out for a bit?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"That's a loaded look you've got. Sure, if it's a wicked scheme, I'll help you out.\""
+  },
+  {
+    "message": "There are quite a few undeveloped areas in Sumiyoshi Academic Island. There's even land that Kazamine newly purchased."
+  },
+  {
+    "message": "I headed to one of them, an undeveloped plot where grass had grown wild after years without maintenance."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"...No good here either, huh.\""
+  },
+  {
+    "message": "I went around looking for a weak spot in the Sorcery Barrier, but it's sturdier than expected and I can't quite find a lead."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"I thought they were just third-rate, small-fry Exorcists relying on tools, but they're putting up quite a fight.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"They're using spiritual power in a much more tremendous way than I expected.\""
+  },
+  {
+    "message": "Spiritual power is, simply put, 'the power to accomplish things.'"
+  },
+  {
+    "message": "All life, including humans, can only exert influence in this world up to the amount of spiritual power filling the vessel known as the soul."
+  },
+  {
+    "message": "People often say someone has a 'large vessel' or a 'small vessel,' and what fills that vessel is spiritual power."
+  },
+  {
+    "message": "And spiritual power has no concept of 'Time'. In short, you can borrow against the future."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"So they're willing to bet the rest of their life just to make us kill each other, huh. Haha, they've got even worse taste than me.\""
+  },
+  {
+    "message": "This Sorcery Barrier probably won't last that long. Once the caster's spiritual power runs out, it's over."
+  },
+  {
+    "message": "However, the time we feel inside the barrier and the time flowing outside are different."
+  },
+  {
+    "message": "Even if it's an event of a few days in outside time, our perceived time might be over 100 years."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Even if we manage to return to the original world, it'll be like Urashima Taro, huh. Tough for anyone who has someone waiting for them.\""
+  },
+  {
+    "message": "As I shifted my gaze to the sky, memories of the past suddenly crossed my mind."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Come to think of it, was the sky back then this color too--\""
+  },
+  {
+    "message": "Going back a few years--"
+  },
+  {
+    "name": "Masamori",
+    "message": "\"...Miyako.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"What is it, Ojii-sama?\""
+  },
+  {
+    "name": "Masamori",
+    "message": "\"You are strong. Probably the strongest among the four sisters... no, you'd likely rank in the top five even in the history of the Suzakuin.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Is that so? Still, I can't beat you at all, Ojii-sama.\""
+  },
+  {
+    "name": "Masamori",
+    "message": "\"Kaka, that's because I'm the strongest.\""
+  },
+  {
+    "message": "The one puffing his chest out is my grandfather--Suzakuin Masamori. Though retired, his swordsmanship is the finest in Japan, second to none."
+  },
+  {
+    "name": "Masamori",
+    "message": "\"But I am growing old, and I will die eventually. If you keep growing like this, even I won't be able to hold you back.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hmm, then that'll be the time I make you fight me for real.\""
+  },
+  {
+    "name": "Masamori",
+    "message": "\"No. I will not kill you.\""
+  },
+  {
+    "name": "Masamori",
+    "message": "\"If you ever turn your blade on me in earnest, then I promise to hold back at the very best moment.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"What's that supposed to mean? That's the worst...!\""
+  },
+  {
+    "name": "Masamori",
+    "message": "\"Kakaka! I'm already looking forward to laughing at your pathetic display as I fall by your blade and head to the next world.\""
+  },
+  {
+    "message": "This man knew full well what I hated most. To me, he was both detestable and the one who understood me best."
+  },
+  {
+    "name": "Masamori",
+    "message": "\"--By the way, Miyako, there is something I want to tell you.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"What is it, Ojii-sama?\""
+  },
+  {
+    "name": "Masamori",
+    "message": "\"You are no longer someone of a caliber that can be contained within the land of Hinomoto.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"...What do you mean?\""
+  },
+  {
+    "name": "Masamori",
+    "message": "\"If you stay here, you will become nothing more than a sword-obsessed wretch. Therefore, Miyako, leave this house.\""
+  },
+  {
+    "name": "Masamori",
+    "message": "\"In short, there is no longer a place for you here.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"............\""
+  },
+  {
+    "message": "Now, I can understand that the words Ojii-sama spoke were filled with all kinds of feelings."
+  },
+  {
+    "message": "But back then, what I felt was--"
+  },
+  {
+    "name": "Miyako",
+    "message": "\"I see, got it.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"In the end, you just want to get rid of me too, Ojii-sama.\""
+  },
+  {
+    "message": "A few days later--I departed for America."
+  },
+  {
+    "message": "With no one to see me off, completely alone."
+  },
+  {
+    "message": "It was a journey of parting, taken by me when I was still a child."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hah, all talk and nothing to show for it.\""
+  },
+  {
+    "message": "Having crossed over to America, I went on an absolute rampage."
+  },
+  {
+    "message": "Nevada, Louisiana, Texas--"
+  },
+  {
+    "message": "As I traveled, I struck down everyone who stood in my way--ruffians, bodyguards, and even the local gangs."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hey, is that all? Anyone else want a piece of me?\""
+  },
+  {
+    "message": "Several years after coming to America. By then, I had grown into an insufferable brat."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Nobody? Right now I'll take you on with zero wait time!\""
+  },
+  {
+    "message": "In America, I couldn't use the Spirit Blade as I pleased. Yet that wasn't a problem at all."
+  },
+  {
+    "message": "I could read my opponents' movements like an open book, and there wasn't a single person capable of standing up to my swordsmanship."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Tch... How boring.\""
+  },
+  {
+    "message": "But then, he appeared before me."
+  },
+  {
+    "name": "Man in a Black Suit",
+    "message": "\"--You've been tearing it up pretty good, little lady.\""
+  },
+  {
+    "name": "Man in a Black Suit",
+    "message": "\"Pulling a street fight in my joint--messing with our turf ain't gonna end well for you!\""
+  },
+  {
+    "message": "The man was the joint's bouncer, and he came at me bare-handed. I brushed him off, thinking he was on the same level as the small fry I'd taken down so far, but--"
+  },
+  {
+    "name": "Miyako",
+    "message": "\"The one who picked a fight first is that bastard lying over there. I just gently knocked him out of the ring.\""
+  },
+  {
+    "name": "Freed",
+    "message": "\"That's rich, he's half-dead!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hehe, he's just tired and sleeping!\""
+  },
+  {
+    "name": "Man in a Black Suit",
+    "message": "\"Heh, not bad. You've got some serious skill for someone so young. Looks like I finally found someone who can give me a real fight!\""
+  },
+  {
+    "message": "The man introduced himself as Freed. He was the first man in America whose name I bothered to remember."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"You're pretty good at deflecting blades with your bare hands...!\""
+  },
+  {
+    "message": "The man was blocking my katana with his limbs. Normally, doing something like that would cost you an arm and a leg, but--"
+  },
+  {
+    "name": "Freed",
+    "message": "\"I was born a little special, see. When I put some strength into it, my body gets harder than steel.\""
+  },
+  {
+    "message": "Freed's entire body was covered in something like an aura. In Japan, I suppose you'd call it 'Armor of Fighting Spirit'."
+  },
+  {
+    "name": "Freed",
+    "message": "\"Still, your blade doesn't seem ordinary either. Dammit, my best suit is in tatters.\""
+  },
+  {
+    "message": "Freed and I were almost evenly matched. It was the first time I'd ever met someone like that."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hmm, then if you're still alive when this match is over, I'll buy you a new suit.\""
+  },
+  {
+    "name": "Freed",
+    "message": "\"Now that's what I like to hear. I was just thinking I wanted a new suit anyway!\""
+  },
+  {
+    "message": "I was happy. Coming to this land, I had finally found someone worth fighting."
+  },
+  {
+    "message": "Yes, I'm sure of it. I came to America just to meet him."
+  },
+  {
+    "message": "--After that, I spent about half a year together with Freed."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Freed...\""
+  },
+  {
+    "name": "Freed",
+    "message": "\"Yo, Miyako... Been two weeks, huh.\""
+  },
+  {
+    "message": "Our honeymoon period was shorter than I'd expected."
+  },
+  {
+    "message": "In the pouring rain--Freed was bleeding from all over his body, leaning against a wall as he greeted me."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Freed, what happened to our promise?\""
+  },
+  {
+    "name": "Freed",
+    "message": "\"Yeah, I kept it. I went right where they called me, and gave 'em an honest answer on the spot.\""
+  },
+  {
+    "name": "Freed",
+    "message": "\"Can't sell out the woman I've fallen for, y'know.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"You're an idiot...!\""
+  },
+  {
+    "name": "Freed",
+    "message": "\"Hah, right back atcha.\""
+  },
+  {
+    "name": "Freed",
+    "message": "\"I'm just a lowly bodyguard. It was always gonna end like this. Ain't something you need to worry about.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"...Don't joke around. You didn't keep your promise.\""
+  },
+  {
+    "name": "Freed",
+    "message": "\"I kept it just fine... oh, right. Come to think of it, I did make a promise to you too.\""
+  },
+  {
+    "message": "I had made a promise with Freed. That someday, we would fight to the death for real, without holding back."
+  },
+  {
+    "name": "Freed",
+    "message": "\"Sorry, but looks like I won't be able to keep that promise to you. Well, either way, I never intended to keep it.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"You lied?\""
+  },
+  {
+    "name": "Freed",
+    "message": "\"Well, yeah... I can't hit a woman I've fallen for.\""
+  },
+  {
+    "name": "Freed",
+    "message": "\"And what about you... if you were asked whether you could really cut me down... nah... well, maybe you could, haha...\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"That's...!\""
+  },
+  {
+    "message": "Truthfully. If I were to speak my real feelings. I didn't care about the promise."
+  },
+  {
+    "message": "As long as Freed lived and came back into my arms. I wouldn't have minded if the promise was broken."
+  },
+  {
+    "name": "Freed",
+    "message": "\"I lose... You're strong, Miyako...\""
+  },
+  {
+    "name": "Freed",
+    "message": "\"Thanks to you... I got to have a fun dream at the very end...\""
+  },
+  {
+    "message": "That was the end of my time with Freed."
+  },
+  {
+    "message": "I was alone again."
+  },
+  {
+    "message": "I don't mind. Self-Reliance--that is the teaching of the Suzakuin Family."
+  },
+  {
+    "message": "I never needed anyone to lean on in the first place."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"...Goodbye, Freed.\""
+  },
+  {
+    "message": "I have nowhere to go. Nowhere I belong."
+  },
+  {
+    "message": "Just as I thought that--a faint flame lit in a corner of my heart. A dark, dim purple flame."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Heh... I see.\""
+  },
+  {
+    "message": "It's all over anyway. In that case, I don't need to hold back or show courtesy to anyone."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hey, Freed, was your organization a good place?\""
+  },
+  {
+    "message": "There is no answer. But I already know."
+  },
+  {
+    "message": "The organization wanted me to settle the score, so they tried to use Freed to lure me out. But Freed refused."
+  },
+  {
+    "message": "Because of that, Freed was killed. They used him for all he was worth, and the moment they realized he was useless, they coldly cut him loose."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"In that case, I'll go to them myself.\""
+  },
+  {
+    "message": "They went out of their way to use Freed just to see me. It should be convenient for them, too."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"In exchange--I'll slaughter every last one of you.\""
+  },
+  {
+    "message": "Before I knew it, night had fallen."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"...A lot has happened.\""
+  },
+  {
+    "message": "What I gained on my journey in America, and what I lost. My thoughts drift to each of them."
+  },
+  {
+    "message": "In the end, I raided the organization, but I couldn't wipe them all out."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"To think I'd end up fighting in an underground arena.\""
+  },
+  {
+    "message": "Some arrogant bastard told me, 'If you want to see the boss, win your way through,' and the manager tried to get me to throw the match."
+  },
+  {
+    "message": "I thought I might at least have a little fun, but my opponent was a pushover, like Freed diluted tenfold."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Still, I did manage to drag their boss out, didn't I?\""
+  },
+  {
+    "message": "I took down my opponent in an instant, ran up into the spectator stands, and made the organization's boss pay the price."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"I nearly died because of it, though.\""
+  },
+  {
+    "message": "With their boss taken out, the organization's men fired at me like madmen. I fought back for a while, but in the end, I was battered and forced to flee."
+  },
+  {
+    "message": "However, thanks to that, I met Ojou-sama--Freesia-sama. The only reason I'm here today is because she saved me."
+  },
+  {
+    "message": "...Still, in the middle of my ordinary daily life, a thought sometimes crosses my mind."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Freed...\""
+  },
+  {
+    "message": "Every human dies eventually. No matter how strong you are, you cannot escape the fate of death."
+  },
+  {
+    "message": "Freed was just as strong as I am. Yet he died."
+  },
+  {
+    "message": "Even so, he stayed true to his own pride right up to his final moment. Though he may have had regrets, he must have been satisfied."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Then what about me...?\""
+  },
+  {
+    "message": "What lies at the end of self-reliance?"
+  },
+  {
+    "name": "Miyako",
+    "message": "\"If I'm going to die anyway, I want it to be against someone stronger than Freed. I've been searching for someone like that all this time, you know.\""
+  },
+  {
+    "message": "For a time, I saw that possibility in Sanjou Touki, but I've completely given up on that now."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"But you found it, didn't you?\""
+  },
+  {
+    "message": "A man who overcame harsh trials to become an Exorcist of the Spirit Agency."
+  },
+  {
+    "message": "Yet he was relegated to a sinecure like Warden of the Treasury Vault, growing old and wasting away without ever fulfilling his mission."
+  },
+  {
+    "message": "He must have been bitter. He must have felt frustrated. What a man like that would think of is--"
+  },
+  {
+    "name": "Miyako",
+    "message": "\"You really do want a blaze of glory at the end, don't you?\""
+  },
+  {
+    "message": "A person's worth is determined when they die."
+  },
+  {
+    "message": "That's why that man stole the forbidden cursed relic from the Treasury Vault and sealed us inside this jar."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Haha--I get it, I know how you feel.\""
+  },
+  {
+    "message": "Momiji, Nadeshiko, and Tsubaki would probably never understand, even if they spent their whole lives trying. But I understand it painfully well."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"If I were in your shoes, I'm sure I would have done the exact same thing.\""
+  },
+  {
+    "message": "To perform the ultimate deathmatch on the ultimate stage, undisturbed by anyone. And then, to be utterly defeated and end one's life."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Being able to live like that must be the absolute best. I'm a little jealous of you.\""
+  },
+  {
+    "message": "So--I've decided to lend you my strength."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"...Just as you wish, I'll dance for you.\""
+  },
+  {
+    "message": "I will prepare the ultimate place to die for you."
+  }
+]

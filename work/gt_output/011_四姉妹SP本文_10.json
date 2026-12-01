@@ -1,0 +1,256 @@
+[
+  {
+    "name": "Mikoto",
+    "message": "\"I see, so that's what happened. Sounds like you had a rough time.\""
+  },
+  {
+    "message": "--After defeating the Man in Black Darkness."
+  },
+  {
+    "message": "Miyako-neesan said she could 'sense Mikoto-san's presence,' so we came back to the academy's infirmary."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Are you going to be okay, Sasaki-sensei? You mentioned last time that it was hard to get here.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Yeah, if you try to cover a wide area with a barrier, gaps are bound to form. Especially since this academy is my turf--it's easy to deceive their eyes.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Still, if I exploit those gaps, they'll inevitably catch on eventually. It's a race against time before they notice.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I'm sorry for making you take such a risk just to contact us.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Don't worry about it. I'm doing this because I want to.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"More importantly, you guys tangled with that man, didn't you? Doesn't look like you're injured, though.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Someone on that level? I wouldn't lose to him even if I were blindfolded.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Hmph, don't talk so big... is what I'd like to say. What's scary is that when you say it, Miyako, it actually sounds true.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hehe, it's the undeniable truth~\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Still, what a careless guy. If he'd just kept his identity hidden, he could've pulled off all sorts of schemes.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"All sorts?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"For example, emphasizing that no matter what we do, we can't escape the barrier--stoking our fear to rob us of our normal judgment.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Or using shadows to create fakes of us, plunging us into paranoia so we'd end up fighting each other, stuff like that.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Whoa, that's way too sinister~!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Leave it to Momiji-neesan, your thoughts are always so wicked.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hey now, it's just a hypothetical!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"I think you're pretty twisted just for coming up with it.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Simulating the enemy's thought process is important, you know.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Either way, he was short-sighted. Or maybe he's getting impatient.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"That's a possibility. After all, it's a powerful barrier that distorts time--just keeping it up must consume an enormous amount of power.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"He managed to trap you, but since things aren't going his way, he probably lost his patience and came crawling out.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"If that's the case, then time is on our side. If we just take it easy like this, we'll win.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"I get why you'd want to jump to that conclusion. But the reality is different.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Wait, did you figure something out?\""
+  },
+  {
+    "message": "Sasaki-sensei glances at us and lets out a heavy sigh."
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"I've identified the Sorcery Barrier that trapped you.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"What was used is 'Enmi's Insect Jar'--a forbidden cursed relic that was sealed away in the Spirit Agency's Treasury Vault until very recently.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"What's that? Sounds super sketchy.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"...I've heard of it. It was used during a warring period in some country over a thousand years ago, wasn't it?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Almost everyone who got involved with that jar either died or became a vegetable.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"W-Was there no one who came out of it okay?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Who knows, I don't know the details, but it's sealed by the Spirit Agency as a Special-Grade Cursed Relic.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"It's probably not something you can deal with that easily.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Why on earth is something like that in Japan...?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"The story goes that some curious idiot among the high-ranking officials who sent envoys from this country smuggled it in secretly.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"There's always someone like that in every era, huh~\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"There are various theories about that, but it doesn't matter right now. What's important is that this cursed relic was used here on Sumiyoshi Academic Island.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"You did well to pinpoint it.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"I grabbed an Exorcist I'm acquainted with and made him confess.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"A few days ago, the seal on the Spirit Agency's Treasury Vault was broken, and that cursed relic was stolen.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"At the same time, one Exorcist disappeared. Apparently, the man was one of the Wardens entrusted with managing the Treasury Vault.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"So the Spirit Agency isn't involved?\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Yeah, though the mastermind is an Exorcist.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Normally, even if someone managed to steal a cursed relic from the Treasury Vault, it would be completely impossible for them to master using it.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"However, the man is an Exorcist who served as a Warden for a long time. He must have known exactly how to handle it.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"That's a troublesome situation.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"The problem is that you are the targets of the cursed relic.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"After all, this Sorcery Barrier will continue until only one of you remains.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"...Only one? What do you mean?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"In short, it's a Kodoku targeting humans, right? A curse that forces us to fight until only the last one is left.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"That's right. I'm looking into whether there's a way to break the curse, but as things stand, I have to say the situation is quite grim.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hehe, I thought so. There's no way a Special-Grade Cursed Relic's barrier completed hundreds of years ago could be broken so easily.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"How can you be so carefree about this...!\""
+  },
+  {
+    "message": "At this rate, we won't be able to get out of here. But to get out, I have no choice but to fight my sisters."
+  },
+  {
+    "message": "I can never accept something like that."
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"...Tch, they've noticed me. It seems this is as far as I can go.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Wait, what are we supposed to do!?\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Listen carefully, all of you.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"The reason I told you about this honestly is because I believed you could make a wise decision. Don't jump at any easy way out.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"And never fall into despair. That's playing right into the enemy's hands.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Listen, there is definitely a way. Don't any of you die--\""
+  },
+  {
+    "message": "Leaving those final words behind, Sasaki-sensei's figure scattered like mist."
+  }
+]

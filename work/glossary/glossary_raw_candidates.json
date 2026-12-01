@@ -1,0 +1,1174 @@
+{
+  "vn": {
+    "aliases": [
+      "朱雀四重奏"
+    ],
+    "alttitle": "朱雀四重奏 -\"最強\"ノ刀姫-",
+    "description": "The game is set in the 5th sea-top special district, the Sumiyoshi Academic Centre.\nThings seem somewhat strange today at Murakumo Academy, the only place you can learn Jindou.\nThe uniforms that were once unified are now all over the place, but the students don't seem find it strange at all.\nIt seems that a boundary has been set up all throughout the Sumiyoshi Academic Centre.\n\n[Translated from [url=https://dlsoft.dmm.co.jp/detail/spal_0198/]DMM[/url]]",
+    "developers": [
+      {
+        "id": "p7001",
+        "name": "CRYSTALiA",
+        "original": null
+      }
+    ],
+    "id": "v55293",
+    "length": 2,
+    "length_minutes": 128,
+    "length_votes": 11,
+    "relations": [
+      {
+        "id": "v21465",
+        "relation": "orig",
+        "relation_official": true,
+        "title": "Kizuna Kirameku Koi Iroha"
+      },
+      {
+        "id": "v28712",
+        "relation": "orig",
+        "relation_official": true,
+        "title": "Akatsuki Yureru Koi Akari"
+      },
+      {
+        "id": "v47880",
+        "relation": "orig",
+        "relation_official": true,
+        "title": "Setsuna ni Kakeru Koi Hanabi"
+      }
+    ],
+    "released": "2025-05-30",
+    "tags": [
+      {
+        "category": "cont",
+        "id": "g616",
+        "name": "Sword Wielding Protagonist",
+        "rating": 3,
+        "spoiler": 0
+      },
+      {
+        "category": "cont",
+        "id": "g47",
+        "name": "School",
+        "rating": 1,
+        "spoiler": 0
+      },
+      {
+        "category": "tech",
+        "id": "g355",
+        "name": "Brief NVL Scenes",
+        "rating": 1,
+        "spoiler": 0
+      },
+      {
+        "category": "cont",
+        "id": "g66",
+        "name": "Sword Combat",
+        "rating": 3,
+        "spoiler": 0
+      },
+      {
+        "category": "tech",
+        "id": "g32",
+        "name": "ADV",
+        "rating": 3,
+        "spoiler": 0
+      },
+      {
+        "category": "cont",
+        "id": "g293",
+        "name": "Confinement",
+        "rating": 3,
+        "spoiler": 0
+      },
+      {
+        "category": "cont",
+        "id": "g1196",
+        "name": "White Haired Heroine",
+        "rating": 2,
+        "spoiler": 0
+      },
+      {
+        "category": "cont",
+        "id": "g3161",
+        "name": "Non-twin Heroine Sisters",
+        "rating": 3,
+        "spoiler": 0
+      },
+      {
+        "category": "tech",
+        "id": "g145",
+        "name": "Linear Plot",
+        "rating": 2,
+        "spoiler": 0
+      },
+      {
+        "category": "tech",
+        "id": "g1646",
+        "name": "Varied Title Screens",
+        "rating": 1,
+        "spoiler": 0
+      }
+    ],
+    "title": "Suzaku Shijuusou -\"Saikyou\" no Katana Hime-",
+    "titles": [
+      {
+        "lang": "ja",
+        "latin": "Suzaku Shijuusou -\"Saikyou\" no Katana Hime-",
+        "main": true,
+        "official": true,
+        "title": "朱雀四重奏 -\"最強\"ノ刀姫-"
+      }
+    ]
+  },
+  "stats": {
+    "total_text_dat_entries": 5842,
+    "story_id_range": [
+      1203,
+      5827
+    ],
+    "unique_speakers": 19,
+    "unique_ruby_pairs": 64,
+    "music_tracks": 46,
+    "vndb_matched_characters": 21
+  },
+  "vndb_characters": [
+    {
+      "vndb_id": "c62574",
+      "source_vn": "v55293",
+      "v55293_role": "primary",
+      "name_en_vndb": "Suzakuin Tsubaki",
+      "original_jp": "朱雀院 椿",
+      "sex": "f",
+      "speaker_count": 436,
+      "text_hits": {
+        "朱雀院椿": 3,
+        "朱雀院": 44,
+        "椿": 624
+      }
+    },
+    {
+      "vndb_id": "c64321",
+      "source_vn": "v55293",
+      "v55293_role": "primary",
+      "name_en_vndb": "Suzakuin Miyako",
+      "original_jp": "朱雀院 都子",
+      "sex": "f",
+      "speaker_count": 469,
+      "text_hits": {
+        "朱雀院都子": 4,
+        "朱雀院": 44,
+        "都子": 700
+      }
+    },
+    {
+      "vndb_id": "c91890",
+      "source_vn": "v55293",
+      "v55293_role": "primary",
+      "name_en_vndb": "Suzakuin Momiji",
+      "original_jp": "朱雀院 紅葉",
+      "sex": "f",
+      "speaker_count": 516,
+      "text_hits": {
+        "朱雀院紅葉": 2,
+        "朱雀院": 44,
+        "紅葉": 681
+      }
+    },
+    {
+      "vndb_id": "c132292",
+      "source_vn": "v55293",
+      "v55293_role": "primary",
+      "name_en_vndb": "Suzakuin Nadeshiko",
+      "original_jp": "朱雀院 撫子",
+      "sex": "f",
+      "speaker_count": 385,
+      "text_hits": {
+        "朱雀院撫子": 5,
+        "朱雀院": 44,
+        "撫子": 593
+      }
+    },
+    {
+      "vndb_id": "c62573",
+      "source_vn": "v21465",
+      "v55293_role": "cameo_or_mentioned",
+      "name_en_vndb": "Kamiizumi Saya",
+      "original_jp": "上和泉 桜夜",
+      "sex": "f",
+      "speaker_count": 1,
+      "text_hits": {
+        "上和泉": 1,
+        "桜夜": 11
+      }
+    },
+    {
+      "vndb_id": "c62575",
+      "source_vn": "v21465",
+      "v55293_role": "cameo_or_mentioned",
+      "name_en_vndb": "Freesia Godspeed",
+      "original_jp": "フリージア・ゴッドスピード",
+      "sex": "f",
+      "speaker_count": 0,
+      "text_hits": {
+        "フリージア": 8,
+        "ゴッドスピード": 1
+      }
+    },
+    {
+      "vndb_id": "c62576",
+      "source_vn": "v21465",
+      "v55293_role": "cameo_or_mentioned",
+      "name_en_vndb": "Aihara Shion",
+      "original_jp": "藍原 しおん",
+      "sex": "f",
+      "speaker_count": 0,
+      "text_hits": {
+        "しおん": 3
+      }
+    },
+    {
+      "vndb_id": "c63831",
+      "source_vn": "v21465",
+      "v55293_role": "cameo_or_mentioned",
+      "name_en_vndb": "Sanjou Touki",
+      "original_jp": "三城 刀輝",
+      "sex": "m",
+      "speaker_count": 1,
+      "text_hits": {
+        "三城刀輝": 1,
+        "三城": 2,
+        "刀輝": 26
+      }
+    },
+    {
+      "vndb_id": "c65005",
+      "source_vn": "v21465",
+      "v55293_role": "cameo_or_mentioned",
+      "name_en_vndb": "Sasaki Mikoto",
+      "original_jp": "佐々木 巫琴",
+      "sex": "f",
+      "speaker_count": 80,
+      "text_hits": {
+        "佐々木巫琴": 1,
+        "佐々木": 23,
+        "巫琴": 87
+      }
+    },
+    {
+      "vndb_id": "c65007",
+      "source_vn": "v21465",
+      "v55293_role": "cameo_or_mentioned",
+      "name_en_vndb": "Yorishiro-kun",
+      "original_jp": "ヨリシロくん",
+      "sex": null,
+      "speaker_count": 0,
+      "text_hits": {
+        "ヨリシロくん": 4
+      }
+    },
+    {
+      "vndb_id": "c76272",
+      "source_vn": "v23744",
+      "v55293_role": "cameo_or_mentioned",
+      "name_en_vndb": "Kaguya",
+      "original_jp": "カグヤ",
+      "sex": "f",
+      "speaker_count": 0,
+      "text_hits": {
+        "カグヤ": 3
+      }
+    },
+    {
+      "vndb_id": "c91888",
+      "source_vn": "v28712",
+      "v55293_role": "cameo_or_mentioned",
+      "name_en_vndb": "Kazamine Setsugekka",
+      "original_jp": "風嶺 雪月花",
+      "sex": "f",
+      "speaker_count": 0,
+      "text_hits": {
+        "風嶺雪月花": 2,
+        "風嶺": 5,
+        "雪月花": 23
+      }
+    },
+    {
+      "vndb_id": "c91889",
+      "source_vn": "v28712",
+      "v55293_role": "cameo_or_mentioned",
+      "name_en_vndb": "Kuki Asahi",
+      "original_jp": "九鬼 旭",
+      "sex": "f",
+      "speaker_count": 0,
+      "text_hits": {
+        "九鬼旭": 1,
+        "九鬼": 1,
+        "旭": 5
+      }
+    },
+    {
+      "vndb_id": "c91892",
+      "source_vn": "v28712",
+      "v55293_role": "cameo_or_mentioned",
+      "name_en_vndb": "Muragaki Iori",
+      "original_jp": "村垣 伊織",
+      "sex": "m",
+      "speaker_count": 0,
+      "text_hits": {
+        "伊織": 1
+      }
+    },
+    {
+      "vndb_id": "c92310",
+      "source_vn": "v28712",
+      "v55293_role": "cameo_or_mentioned",
+      "name_en_vndb": "Kazamine Keisetsu",
+      "original_jp": "風嶺 蛍雪",
+      "sex": "f",
+      "speaker_count": 0,
+      "text_hits": {
+        "風嶺": 5,
+        "蛍雪": 8
+      }
+    },
+    {
+      "vndb_id": "c92970",
+      "source_vn": "v28712",
+      "v55293_role": "cameo_or_mentioned",
+      "name_en_vndb": "Suzakuin Miyako",
+      "original_jp": "朱雀院 都子",
+      "sex": "f",
+      "speaker_count": 469,
+      "text_hits": {
+        "朱雀院都子": 4,
+        "朱雀院": 44,
+        "都子": 700
+      }
+    },
+    {
+      "vndb_id": "c92971",
+      "source_vn": "v28712",
+      "v55293_role": "cameo_or_mentioned",
+      "name_en_vndb": "Suzakuin Tsubaki",
+      "original_jp": "朱雀院 椿",
+      "sex": "f",
+      "speaker_count": 436,
+      "text_hits": {
+        "朱雀院椿": 3,
+        "朱雀院": 44,
+        "椿": 624
+      }
+    },
+    {
+      "vndb_id": "c94719",
+      "source_vn": "v28712",
+      "v55293_role": "cameo_or_mentioned",
+      "name_en_vndb": "Kuki Takahisa",
+      "original_jp": "九鬼 隆久",
+      "sex": "m",
+      "speaker_count": 0,
+      "text_hits": {
+        "九鬼": 1
+      }
+    },
+    {
+      "vndb_id": "c132290",
+      "source_vn": "v47880",
+      "v55293_role": "cameo_or_mentioned",
+      "name_en_vndb": "Takigawa Kazuma",
+      "original_jp": "滝川 一馬",
+      "sex": "m",
+      "speaker_count": 0,
+      "text_hits": {
+        "一馬": 6
+      }
+    },
+    {
+      "vndb_id": "c132291",
+      "source_vn": "v47880",
+      "v55293_role": "cameo_or_mentioned",
+      "name_en_vndb": "Kuki Asahi",
+      "original_jp": "九鬼 旭",
+      "sex": "f",
+      "speaker_count": 0,
+      "text_hits": {
+        "九鬼旭": 1,
+        "九鬼": 1,
+        "旭": 5
+      }
+    },
+    {
+      "vndb_id": "c132621",
+      "source_vn": "v47880",
+      "v55293_role": "cameo_or_mentioned",
+      "name_en_vndb": "Kazamine Uino",
+      "original_jp": "風嶺 初乃",
+      "sex": "f",
+      "speaker_count": 0,
+      "text_hits": {
+        "風嶺": 5,
+        "初乃": 8
+      }
+    }
+  ],
+  "all_speakers": {
+    "紅葉": 516,
+    "都子": 469,
+    "椿": 436,
+    "撫子": 385,
+    "巫琴": 80,
+    "黒い闇の男": 54,
+    "フリード": 15,
+    "ゆるい女の子": 12,
+    "柾盛": 11,
+    "ふんわりした女の子": 9,
+    "謎の男": 8,
+    "雪月花の影": 5,
+    "？？？": 3,
+    "ちっこい椿": 3,
+    "黒スーツの男": 3,
+    "紅葉＆撫子": 2,
+    "桜夜": 1,
+    "刀輝": 1,
+    "椿＆撫子＆紅葉": 1
+  },
+  "ruby_terms": [
+    {
+      "jp": "厭魅",
+      "reading": "えんみ",
+      "count": 5,
+      "sample": "「使われたのは『厭魅の蟲壺』――ごく最近まで神所霊庁の宝物殿に封印されていた、禁忌の呪物だ」"
+    },
+    {
+      "jp": "蟲壺",
+      "reading": "ちゅうこ",
+      "count": 5,
+      "sample": "「使われたのは『厭魅の蟲壺』――ごく最近まで神所霊庁の宝物殿に封印されていた、禁忌の呪物だ」"
+    },
+    {
+      "jp": "餓狼疾駆",
+      "reading": "がろうしっく",
+      "count": 5,
+      "sample": "「朱雀院撫子が奥義――餓狼疾駆ッ！！」"
+    },
+    {
+      "jp": "神眼極手",
+      "reading": "しんがんのきわめて",
+      "count": 4,
+      "sample": "「神眼極手、開始――！！」"
+    },
+    {
+      "jp": "斬・霊・剣",
+      "reading": "ざんれいけん",
+      "count": 3,
+      "sample": "「これでどうだっ、神華刀滅――斬・霊・剣ッ！！」"
+    },
+    {
+      "jp": "朱雀演舞",
+      "reading": "すざくえんぶ",
+      "count": 3,
+      "sample": "「――秘選奥義、朱雀演舞ッ！！！！！」"
+    },
+    {
+      "jp": "縁",
+      "reading": "えにし",
+      "count": 2,
+      "sample": "「叢雲学園という《縁》で強引にお前たちを引っぱり寄せた。その結果、学園生だったお前たちが取り込まれた」"
+    },
+    {
+      "jp": "刻",
+      "reading": "とき",
+      "count": 2,
+      "sample": "「侮るなよ、都子。同じ時代の人間を集めるならともかく、こいつは《刻》を歪めて結界を発動させた」"
+    },
+    {
+      "jp": "蘊奥",
+      "reading": "うんのう",
+      "count": 2,
+      "sample": "「――蘊奥神髄、朱鋏ッ！！！」"
+    },
+    {
+      "jp": "神髄",
+      "reading": "しんずい",
+      "count": 2,
+      "sample": "「――蘊奥神髄、朱鋏ッ！！！」"
+    },
+    {
+      "jp": "朱鋏",
+      "reading": "あけばさみ",
+      "count": 2,
+      "sample": "「――蘊奥神髄、朱鋏ッ！！！」"
+    },
+    {
+      "jp": "開始",
+      "reading": "スタート",
+      "count": 2,
+      "sample": "「神眼極手、開始――！！」"
+    },
+    {
+      "jp": "明王剣",
+      "reading": "みょうおうけん",
+      "count": 2,
+      "sample": "「貫きなさいッ！！　天地神命――愛染・明王剣ッ！！！！」"
+    },
+    {
+      "jp": "無明道",
+      "reading": "むみょうどう",
+      "count": 2,
+      "sample": "「我流・無明道ッ……！！！」"
+    },
+    {
+      "jp": "賜",
+      "reading": "たま",
+      "count": 2,
+      "sample": "「八百萬の神等を神集えにて集え賜い――！！」"
+    },
+    {
+      "jp": "給",
+      "reading": "たま",
+      "count": 2,
+      "sample": "「祓え給え、清め給え――！！」"
+    },
+    {
+      "jp": "肴",
+      "reading": "さかな",
+      "count": 1,
+      "sample": "「あったあった！　よーし、今日の肴はキミに決めたっ！」"
+    },
+    {
+      "jp": "塩味",
+      "reading": "えんみ",
+      "count": 1,
+      "sample": "「で、この痺れるくらいの塩味を発泡麦茶で洗い流してっ……」"
+    },
+    {
+      "jp": "篁",
+      "reading": "たかむら",
+      "count": 1,
+      "sample": "全員で話をするため、ひとまず篁組の教室へ集まった。"
+    },
+    {
+      "jp": "異ノ道",
+      "reading": "いのみち",
+      "count": 1,
+      "sample": "「じゃあ言うけど、ここは強力な霊力で覆われた異ノ道。要は結界みたいなもので簡単には抜け出せない」"
+    },
+    {
+      "jp": "搦",
+      "reading": "から",
+      "count": 1,
+      "sample": "「ふふふ、旭さんは大奉演番付２位の凄腕演武士なんだよ。居合抜刀だけじゃなくて搦め手もすごいんだ」"
+    },
+    {
+      "jp": "金剛砲",
+      "reading": "こんごうほう",
+      "count": 1,
+      "sample": "「そういえば雪月花流の金剛砲とかも使ってた」"
+    },
+    {
+      "jp": "天元齊命流",
+      "reading": "てんげんさいめいりゅう",
+      "count": 1,
+      "sample": "「でも一番手強かったのは天元齊命流だね。あれを出された時は本気で負けると思ったな～」"
+    },
+    {
+      "jp": "忙",
+      "reading": "せわ",
+      "count": 1,
+      "sample": "「やれやれ、忙しないなぁ」"
+    },
+    {
+      "jp": "木瓜",
+      "reading": "ぼけ",
+      "count": 1,
+      "sample": "「ははっ、どこを見ているんだ、この木瓜がッ！！」"
+    },
+    {
+      "jp": "蛮愚",
+      "reading": "ばんぐ",
+      "count": 1,
+      "sample": "「ぐっ……小鬼の分際で蛮愚に任せたこの所業、絶対に許さんぞッ……！！！」"
+    },
+    {
+      "jp": "守人",
+      "reading": "もりびと",
+      "count": 1,
+      "sample": "「同時に一人の退魔師が失踪。男は宝物殿の管理を任されていた守人の一人だそうだ」"
+    },
+    {
+      "jp": "蟲毒",
+      "reading": "こどく",
+      "count": 1,
+      "sample": "「要するに人間を対象にした蟲毒ってことでしょ。最後の一人になるまで私たちを戦わせる呪いだよ」"
+    },
+    {
+      "jp": "柾盛",
+      "reading": "まさもり",
+      "count": 1,
+      "sample": "息巻いているのは私の祖父――朱雀院柾盛だ。隠居の身だが剣の腕は日本随一、右に出る者はいない。"
+    },
+    {
+      "jp": "戦人",
+      "reading": "いくさびと",
+      "count": 1,
+      "sample": "「――有史以前、この壺を使って太古の人々が自分たちを導く戦人を選別する儀式を行っていた」"
+    },
+    {
+      "jp": "骸",
+      "reading": "むくろ",
+      "count": 1,
+      "sample": "「戦いは最後まで立っていた人間が唯一の勝者だ。敗者は骸、何も語れやしない」"
+    },
+    {
+      "jp": "刃",
+      "reading": "は",
+      "count": 1,
+      "sample": "「お前が手に持ってるそのオリガミはなぜ刃を立ててある？バリアジャケットがなければ撫でられるだけで即死だぞ？」"
+    },
+    {
+      "jp": "業",
+      "reading": "ごう",
+      "count": 1,
+      "sample": "「私もお前もやっていることは結局はそれさ。それが朱雀院の美徳であり、そして逃れられない業だ」"
+    },
+    {
+      "jp": "謀",
+      "reading": "たばか",
+      "count": 1,
+      "sample": "「知ってる？　化妖っていうのは人間を謀るんだ。騙されないようにするには力が必要なんだよ」"
+    },
+    {
+      "jp": "鴨",
+      "reading": "かも",
+      "count": 1,
+      "sample": "「踏み込みが甘い！　鴨ネギか！そんな見え透いた手筋で突っ込んでくるな！」"
+    },
+    {
+      "jp": "棟",
+      "reading": "むね",
+      "count": 1,
+      "sample": "撫子の振るう刃を弾いた、と思ったら――棟で滑らせ自らの刃をこちらへ送り込んできた。"
+    },
+    {
+      "jp": "雷光・巌龍剣",
+      "reading": "らいこうがんりゅうけん",
+      "count": 1,
+      "sample": "「待ってたよ！！　真技――雷光・巌龍剣ッ！！！」"
+    },
+    {
+      "jp": "雷光剣",
+      "reading": "らいこうけん",
+      "count": 1,
+      "sample": "「隙あり、真技――雷光剣ッ！！」"
+    },
+    {
+      "jp": "軛",
+      "reading": "くびき",
+      "count": 1,
+      "sample": "思考をやめ、私は因果の軛から解放された。撫子の太刀筋も今は手に取るようにわかる。"
+    },
+    {
+      "jp": "裂帛",
+      "reading": "れっぱく",
+      "count": 1,
+      "sample": "撫子の放つ裂帛の一撃と、私の斬撃が交叉して――"
+    },
+    {
+      "jp": "侍",
+      "reading": "さむら",
+      "count": 1,
+      "sample": "「メイドになる前の私は剣士じゃなかった。道を志すこともなければ誰かに侍うこともない」"
+    },
+    {
+      "jp": "箍",
+      "reading": "たが",
+      "count": 1,
+      "sample": "そう、都子は剣の鬼だ。強いがゆえに、箍が外れれば誰にも制御できない。"
+    },
+    {
+      "jp": "主",
+      "reading": "あるじ",
+      "count": 1,
+      "sample": "「でも今は従うべき主のいるメイドになったんでしょ。それは一時の心変わり？」"
+    },
+    {
+      "jp": "終",
+      "reading": "つい",
+      "count": 1,
+      "sample": "武器を手に取り、戦いを選んだ者が迎える終にふさわしい場所。遠い過去、確かにそれは戦場だった。"
+    },
+    {
+      "jp": "埒外",
+      "reading": "らちがい",
+      "count": 1,
+      "sample": "防御しなければ、と思っても埒外の方向から刃が飛んでくる。因果の外側など読めるはずもない。"
+    },
+    {
+      "jp": "快絶",
+      "reading": "かいぜつ",
+      "count": 1,
+      "sample": "「ああ、走狗どもが一匹ずつ消えていくのは実に快絶であった。貴様も消えれば我が恨みも少しは晴れようというものだ」"
+    },
+    {
+      "jp": "姦",
+      "reading": "かしま",
+      "count": 1,
+      "sample": "「姦しいぞ、小娘が。貴様の命運は我が手中にある。それをゆめゆめ忘れるでない！」"
+    },
+    {
+      "jp": "躾",
+      "reading": "しつ",
+      "count": 1,
+      "sample": "「荒ぶるようならば直々に躾けてやろうと思っていたが、どうやらその必要はないと見える」"
+    },
+    {
+      "jp": "八百萬",
+      "reading": "やおよろず",
+      "count": 1,
+      "sample": "「八百萬の神等を神集えにて集え賜い――！！」"
+    },
+    {
+      "jp": "神等",
+      "reading": "かみたち",
+      "count": 1,
+      "sample": "「八百萬の神等を神集えにて集え賜い――！！」"
+    },
+    {
+      "jp": "神集",
+      "reading": "かむつど",
+      "count": 1,
+      "sample": "「八百萬の神等を神集えにて集え賜い――！！」"
+    },
+    {
+      "jp": "集",
+      "reading": "つど",
+      "count": 1,
+      "sample": "「八百萬の神等を神集えにて集え賜い――！！」"
+    },
+    {
+      "jp": "神議",
+      "reading": "かむはか",
+      "count": 1,
+      "sample": "「神議りにて議り賜い――！！」"
+    },
+    {
+      "jp": "議",
+      "reading": "はか",
+      "count": 1,
+      "sample": "「神議りにて議り賜い――！！」"
+    },
+    {
+      "jp": "天地清浄",
+      "reading": "てんちしょうじょう",
+      "count": 1,
+      "sample": "「天地清浄、六根清浄――！！」"
+    },
+    {
+      "jp": "六根清浄",
+      "reading": "ろっこんしょうじょう",
+      "count": 1,
+      "sample": "「天地清浄、六根清浄――！！」"
+    },
+    {
+      "jp": "祓",
+      "reading": "はら",
+      "count": 1,
+      "sample": "「祓え給え、清め給え――！！」"
+    },
+    {
+      "jp": "清",
+      "reading": "きよ",
+      "count": 1,
+      "sample": "「祓え給え、清め給え――！！」"
+    },
+    {
+      "jp": "巫山戯",
+      "reading": "ふざけ",
+      "count": 1,
+      "sample": "「巫山戯たことを抜かしおって！　絶対に許さんぞッ！！！」"
+    },
+    {
+      "jp": "洒落",
+      "reading": "しゃら",
+      "count": 1,
+      "sample": "「洒落臭いわ！　蹴散らしてくれるッ！！！」"
+    },
+    {
+      "jp": "贖",
+      "reading": "あがな",
+      "count": 1,
+      "sample": "「妹たちを惑わした罪、ここで贖ってもらうッ！！」"
+    },
+    {
+      "jp": "天元齊命",
+      "reading": "てんげんさいめい",
+      "count": 1,
+      "sample": "「闇へと還れ――天元齊命真伝・無明道ッ！！！」"
+    },
+    {
+      "jp": "性",
+      "reading": "さが",
+      "count": 1,
+      "sample": "「そんな人間の性と真っ正面から向き合ってるのは、この中では椿――あなただけなんだよ」"
+    },
+    {
+      "jp": "楔",
+      "reading": "くさび",
+      "count": 1,
+      "sample": "「あなたが私たちの楔で、最後の良心だから」"
+    }
+  ],
+  "quoted_terms": {
+    "《刻》": 5,
+    "『厭魅の蟲壺』": 2,
+    "『奉納演武』": 2,
+    "《厭魅の蟲壺》": 2,
+    "『まだおうちに帰りたくないよ～』": 1,
+    "『妹の椿がお世話になっております』": 1,
+    "『俺より強いやつに会いに行く』": 1,
+    "『こいつまた適当なことを言ってるな』": 1,
+    "《場》": 1,
+    "《縁》": 1,
+    "『この先は常に４人で行動する』": 1,
+    "『武士に二言はない』": 1,
+    "『巫琴さんの気配がする』": 1,
+    "『事を成す力』": 1,
+    "『器が大きい』": 1,
+    "『器が小さい』": 1,
+    "《闘気の鎧》": 1,
+    "『ボスに会いたければ勝ち抜け』": 1,
+    "『一生分の時間をそこで過ごした』": 1,
+    "『神々の舞台』": 1,
+    "《独立独行》": 1,
+    "『合理の剣』": 1,
+    "『正々堂々の試合じゃないと私はあなたに勝てません』": 1,
+    "《朱雀院》": 1,
+    "『力が溢れてくる』": 1,
+    "『ついで』": 1,
+    "『住吉学府は朱雀院家の生み出した汚れた地だ』": 1
+  },
+  "music_csv_tracks": [
+    {
+      "index": 0,
+      "flag": 0,
+      "file": "bgm001",
+      "icon": "bgm_note",
+      "title_jp": "FunctioN"
+    },
+    {
+      "index": 1,
+      "flag": 0,
+      "file": "bgm002",
+      "icon": "bgm_note",
+      "title_jp": "神理＜MYSTIC＞"
+    },
+    {
+      "index": 2,
+      "flag": 0,
+      "file": "bgm004",
+      "icon": "bgm_note",
+      "title_jp": "彫心鏤骨-DEVISING-"
+    },
+    {
+      "index": 3,
+      "flag": 0,
+      "file": "bgm005",
+      "icon": "bgm_note",
+      "title_jp": "見つめる瞳、見つめた朱"
+    },
+    {
+      "index": 4,
+      "flag": 0,
+      "file": "bgm008",
+      "icon": "bgm_note",
+      "title_jp": "天叢-KATANA-"
+    },
+    {
+      "index": 5,
+      "flag": 0,
+      "file": "bgm010",
+      "icon": "bgm_note",
+      "title_jp": "一騎当千、修羅の道"
+    },
+    {
+      "index": 6,
+      "flag": 0,
+      "file": "bgm013",
+      "icon": "bgm_note",
+      "title_jp": "天真爛漫-華-"
+    },
+    {
+      "index": 7,
+      "flag": 0,
+      "file": "bgm015",
+      "icon": "bgm_note",
+      "title_jp": "禍罪＜MAGATSUMI＞"
+    },
+    {
+      "index": 8,
+      "flag": 0,
+      "file": "bgm016",
+      "icon": "bgm_note",
+      "title_jp": "叢雲＜MURAKUMO＞"
+    },
+    {
+      "index": 9,
+      "flag": 0,
+      "file": "bgm019",
+      "icon": "bgm_note",
+      "title_jp": "Elucidation investigation"
+    },
+    {
+      "index": 10,
+      "flag": 0,
+      "file": "bgm020",
+      "icon": "bgm_note",
+      "title_jp": "こおりのせつな"
+    },
+    {
+      "index": 11,
+      "flag": 0,
+      "file": "bgm022",
+      "icon": "bgm_note",
+      "title_jp": "百花繚乱-凛-"
+    },
+    {
+      "index": 12,
+      "flag": 0,
+      "file": "bgm024",
+      "icon": "bgm_note",
+      "title_jp": "ShadowMoonNight"
+    },
+    {
+      "index": 13,
+      "flag": 0,
+      "file": "bgm025",
+      "icon": "bgm_note",
+      "title_jp": "刀争-CLIMAX-"
+    },
+    {
+      "index": 14,
+      "flag": 0,
+      "file": "bgm026",
+      "icon": "bgm_note",
+      "title_jp": "拮抗三頭-CONQUER-"
+    },
+    {
+      "index": 15,
+      "flag": 0,
+      "file": "bgm028",
+      "icon": "bgm_note",
+      "title_jp": "天衣無縫-翔-"
+    },
+    {
+      "index": 16,
+      "flag": 0,
+      "file": "bgm030",
+      "icon": "bgm_note",
+      "title_jp": "Battle of Eyelis"
+    },
+    {
+      "index": 17,
+      "flag": 0,
+      "file": "bgm032",
+      "icon": "bgm_note",
+      "title_jp": "The answer sleeps within me"
+    },
+    {
+      "index": 18,
+      "flag": 0,
+      "file": "bgm034",
+      "icon": "bgm_note",
+      "title_jp": "Slashing gusT"
+    },
+    {
+      "index": 19,
+      "flag": 0,
+      "file": "bgm038",
+      "icon": "bgm_note",
+      "title_jp": "絶望の行方"
+    },
+    {
+      "index": 20,
+      "flag": 0,
+      "file": "bgm039",
+      "icon": "bgm_note",
+      "title_jp": "感じる血の味は"
+    },
+    {
+      "index": 21,
+      "flag": 0,
+      "file": "bgm042",
+      "icon": "bgm_note",
+      "title_jp": "FUTURE　TALK"
+    },
+    {
+      "index": 22,
+      "flag": 0,
+      "file": "bgm048",
+      "icon": "bgm_note",
+      "title_jp": "則天去私-悟-"
+    },
+    {
+      "index": 23,
+      "flag": 0,
+      "file": "bgm051",
+      "icon": "bgm_note",
+      "title_jp": "EXPERIENCE SENTIENCE"
+    },
+    {
+      "index": 24,
+      "flag": 0,
+      "file": "bgm091",
+      "icon": "bgm_note",
+      "title_jp": "双繊月～歩きたりこう共に～"
+    },
+    {
+      "index": 25,
+      "flag": 0,
+      "file": "bgm122",
+      "icon": "bgm_note",
+      "title_jp": "SUnSHINER"
+    },
+    {
+      "index": 26,
+      "flag": 0,
+      "file": "bgm126",
+      "icon": "bgm_note",
+      "title_jp": "HEARTRADER"
+    },
+    {
+      "index": 27,
+      "flag": 0,
+      "file": "bgm202",
+      "icon": "bgm_note",
+      "title_jp": "普段の私といつもの私"
+    },
+    {
+      "index": 28,
+      "flag": 0,
+      "file": "bgm203",
+      "icon": "bgm_note",
+      "title_jp": "雪のように冷たい月と綺麗な花"
+    },
+    {
+      "index": 29,
+      "flag": 0,
+      "file": "bgm209",
+      "icon": "bgm_note",
+      "title_jp": "T-CAGE"
+    },
+    {
+      "index": 30,
+      "flag": 0,
+      "file": "bgm210",
+      "icon": "bgm_note",
+      "title_jp": "DiSTANCE"
+    },
+    {
+      "index": 31,
+      "flag": 0,
+      "file": "bgm212",
+      "icon": "bgm_note",
+      "title_jp": "PRESEIVCE"
+    },
+    {
+      "index": 32,
+      "flag": 0,
+      "file": "bgm213",
+      "icon": "bgm_note",
+      "title_jp": "SLiGHTBLΛDE"
+    },
+    {
+      "index": 33,
+      "flag": 0,
+      "file": "bgm214",
+      "icon": "bgm_note",
+      "title_jp": "SERiOUSNESS"
+    },
+    {
+      "index": 34,
+      "flag": 0,
+      "file": "bgm222",
+      "icon": "bgm_note",
+      "title_jp": "とらぶるっ！ばーじょんぜろ"
+    },
+    {
+      "index": 35,
+      "flag": 0,
+      "file": "bgm223",
+      "icon": "bgm_note",
+      "title_jp": "やっちまいやがりましたね？ばーじょんぜろ"
+    },
+    {
+      "index": 36,
+      "flag": 0,
+      "file": "bgm231",
+      "icon": "bgm_note",
+      "title_jp": "宙斬涙跡"
+    },
+    {
+      "index": 37,
+      "flag": 0,
+      "file": "bgm233",
+      "icon": "bgm_note",
+      "title_jp": "星霜流水"
+    },
+    {
+      "index": 38,
+      "flag": 0,
+      "file": "bgm234",
+      "icon": "bgm_note",
+      "title_jp": "DeeΓ thoughtS"
+    },
+    {
+      "index": 39,
+      "flag": 0,
+      "file": "bgm303",
+      "icon": "bgm_note",
+      "title_jp": "祭詩彩麗"
+    },
+    {
+      "index": 40,
+      "flag": 0,
+      "file": "bgm304",
+      "icon": "bgm_note",
+      "title_jp": "苦緊劣境"
+    },
+    {
+      "index": 41,
+      "flag": 0,
+      "file": "bgm305",
+      "icon": "bgm_note",
+      "title_jp": "愛染応報"
+    },
+    {
+      "index": 42,
+      "flag": 0,
+      "file": "bgm310",
+      "icon": "bgm_note",
+      "title_jp": "天真爛漫ー奇ー"
+    },
+    {
+      "index": 43,
+      "flag": 0,
+      "file": "bgm312",
+      "icon": "bgm_note",
+      "title_jp": "兄慈優存ー鈴ー"
+    },
+    {
+      "index": 44,
+      "flag": 0,
+      "file": "bgm316",
+      "icon": "bgm_note",
+      "title_jp": "NighTWalC"
+    },
+    {
+      "index": 45,
+      "flag": 0,
+      "file": "bgm318",
+      "icon": "bgm_note",
+      "title_jp": "/ntervaL."
+    }
+  ]
+}

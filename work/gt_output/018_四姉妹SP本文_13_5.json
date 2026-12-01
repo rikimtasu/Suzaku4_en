@@ -1,0 +1,621 @@
+[
+  {
+    "name": "Momiji",
+    "message": "\"Nadeshiko...\""
+  },
+  {
+    "message": "I walk over to the motionless Nadeshiko, wipe the mud off her face, and fold her hands over her chest."
+  },
+  {
+    "message": "I won't ask for forgiveness."
+  },
+  {
+    "message": "As swordsmen, neither Nadeshiko nor I ever expected to end our lives peacefully on tatami mats."
+  },
+  {
+    "message": "Even so--I couldn't help but say it."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"...I'm sorry, Nadeshiko.\""
+  },
+  {
+    "message": "I murmur softly and stand up. I still have something I must do."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"You really took a beating, Momiji.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"...Miyako.\""
+  },
+  {
+    "message": "Standing in my line of sight was Miyako."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"What happened to Tsubaki?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"The fact that I'm standing here right now should tell you everything.\""
+  },
+  {
+    "message": "Looking over, there is a lone figure at the edge of the stage. It's Tsubaki, lying motionless."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"That's nothing to be proud of. Stealing Tsubaki away from me and putting her through something so cruel.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"We all accepted that the moment we picked up a sword, didn't we? We're all swordsmen, after all.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Fair enough. I'm in no position to talk, am I?\""
+  },
+  {
+    "message": "I glance at Nadeshiko and let out a small laugh."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"More importantly, it looks like you had quite a tough time yourself.\""
+  },
+  {
+    "message": "Miyako's maid outfit is covered in dirt and countless small cuts. In short, she was in tatters."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Did you think Tsubaki would be an easy win?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"...Tsubaki changed after facing the Martial Festival and the Suzakuin Spirit Blade. If she had kept growing, she might have become a fine swordsman.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Well, that ends here, though.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Yeah.\""
+  },
+  {
+    "message": "Tsubaki and Nadeshiko have already fallen, leaving only Miyako and me. And in the end, only one of us will remain."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Shall we settle this?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Yes, let's.\""
+  },
+  {
+    "message": "We face each other, blades drawn."
+  },
+  {
+    "name": "Momiji",
+    "message": "(...So in the end, my final opponent is Miyako, huh.)"
+  },
+  {
+    "message": "The Miyako I knew was still young. Yet even back then, her talent with the sword stood out above everyone else's."
+  },
+  {
+    "message": "What happens when a swordsman blessed with such natural talent grows up? The outcome is as clear as day."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Here I come--!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Come at me!\""
+  },
+  {
+    "message": "Their blades clash, sending fierce sparks flying."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Just as expected of Momiji, you really are in a league of your own among the four of us!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"You're the one saying that?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"You don't need to be so modest. When it comes to skill as a swordsman, Momiji is definitely number one!\""
+  },
+  {
+    "message": "A sharp, wild slash. Yet she somehow manages to block it."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Tch... Look who's talking!\""
+  },
+  {
+    "message": "Miyako's strikes are heavy, and every single one aims for a vital spot. She specializes in killing her opponent."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I think the title of swordsman suits you much better, though!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Well, I wonder about that!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Before I became a maid, I wasn't a swordsman. I didn't aspire to any path, nor did I serve anyone.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Someone like that is just a ruffian holding a sword. My true nature hasn't changed a bit since then.\""
+  },
+  {
+    "message": "Yes, Miyako is a demon of the sword. Because she is so strong, once her restraints come off, no one can control her."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"But now you've become a maid with a master to serve, haven't you? Was that just a momentary change of heart?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Being a maid was just easier for me. That way I don't have to think about unnecessary things!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"But at my core, I'm a sword-wielder. Somewhere deep down, I've always thought...\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"That in the end, I still want to die fighting--!!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"You were born in the wrong era, Miyako!\""
+  },
+  {
+    "message": "A fitting place for the end of one who takes up a weapon and chooses to fight. In the distant past, that was certainly the battlefield."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"But that's not realistic, and it's an impossible wish!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Not necessarily. Because look, it's actually coming true right now, isn't it?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Inside this jar, even crossing blades with you sisters is justified!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Ngh...!!\""
+  },
+  {
+    "message": "Her body, exhausted from the match with Nadeshiko, is creaking and screaming in pain. Her willpower, stamina, and even her spiritual power are running thin."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Sorry, but I don't have the leeway to fight until you're satisfied.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"True, I got a little tired dealing with Tsubaki, too. What a shame, even though it's such a rare opportunity.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"So--I'm going to end it right here.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Go ahead, anytime.\""
+  },
+  {
+    "message": "Miyako's eyes glint sharply. Her bloodlust grows another notch sharper than before."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Inhale, exhale--...\""
+  },
+  {
+    "message": "I take a long, thin breath--and let it out. That serves as the trigger, and the third eye within me opens."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"...That thing of yours is really troublesome, Momiji.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Ultimate foresight. Ultimate evasion. The ultimate life-giving sword. In the end, you were the one who inherited it from Gramps, Momiji.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Because of that, I could never beat you even once in the original world, Momiji-neesan.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"But if it's you--if it's academy student Momiji, we still don't know.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Enough bluffing. Come at me, Miyako.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"You don't have to tell me twice!!\""
+  },
+  {
+    "message": "I can \"see\" the trajectory of Miyako's strikes, which until now I could only block with my blade. The flow of the \"wind\" tells me everything just as it is."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Tch, it still won't hit...!!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"There's no need to be sad. That's just how nature works.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Ngh...!!\""
+  },
+  {
+    "message": "When I send my blade toward Miyako as she charges in, it strikes her as if being pulled right in."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Then how about this--!!\""
+  },
+  {
+    "message": "The trajectory of the approaching blade ripples and wavers as it closes in."
+  },
+  {
+    "message": "But there is nothing to fear. If I accept the flow and entrust myself to it--"
+  },
+  {
+    "name": "Momiji",
+    "message": "\"See, it won't hit.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Guh...!!\""
+  },
+  {
+    "message": "My blade, extended in a swift counter-slash, reaches Miyako's body. It violently scrapes her Barrier Jacket, sending up a grand shower of sparks."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Haah, I guess I really can't win just fighting as a swordsman...\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Yeah.\""
+  },
+  {
+    "message": "As long as she swings her blade with the intent to defeat her opponent, I will naturally see right through it."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"In that case... how about this?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"...What?\""
+  },
+  {
+    "message": "For a moment, just a single moment. Something incomprehensible overflows from Miyako's body."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Now then, shall we get started?\""
+  },
+  {
+    "message": "Miyako kicks off the ground. Her figure still carries that same unmistakable bloodlust."
+  },
+  {
+    "message": "If I entrust myself to the flow of the \"wind\" like this, and unleash my blade ahead of it--"
+  },
+  {
+    "name": "Momiji",
+    "message": "\"...Huh?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"What's wrong, Momiji?\""
+  },
+  {
+    "message": "Impossible."
+  },
+  {
+    "message": "The \"wind\" I see reveals the causality of this world. Therefore, there is no way it could be mistaken."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Then how about this--!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"No, no way...!\""
+  },
+  {
+    "message": "The blade that by all appearances should have hit slipped cleanly right through."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Fufu, I wonder why it's not hitting?\""
+  },
+  {
+    "message": "This is crazy. Never once until now has the \"wind\" I see been a lie."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Then it's my turn now!!\""
+  },
+  {
+    "message": "Miyako's blade comes flying with a roar. Yet its trajectory is clear; if I move my body to match the flow--"
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Gahhh...!?\""
+  },
+  {
+    "message": "The blade should have completely missed and passed right by me. Despite that, pain assails me."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"W-Why...? How is it hitting me!?\""
+  },
+  {
+    "message": "Something impossible is happening. I mobilize every brain cell, searching for any conceivable possibility."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"No way... Miyako, you mean you can use it too...? The state of Shohou Muga...!!!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Fufu, just as expected of you, Momiji. Sharp intuition, that's right.\""
+  },
+  {
+    "message": "So it really is that--"
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Did you think I'd say that?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Huh?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hey Momiji, do you know what kind of existence a Keyou is?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I know, but that has nothing to do with this right now...!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Actually, it has everything to do with it.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"In ancient times, the darkness where light could not reach was uncharted territory for humans. They were born on the other side of unopened doors.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Mountains and rivers shrouded in darkness, isolated islands, and lands beyond the sea belonged to them. Thus, they became the dwelling place of many Keyou and gods.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"What have you been talking about this whole time!?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"A fun history lesson. Just shut up and listen...!!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Aaaaahhh...!!\""
+  },
+  {
+    "message": "Even though I dodged it perfectly, it somehow hit. It was truly an unavoidable flash."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"For us humans, things gather together to bring about events. But for Keyou, events gather together to become things.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"They create their own causality in the Darkness of Ignorance, and with the power of that causality, they interfere with us who dwell in the world of light.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"The Origami that you and I hold--the Spirit-Type Mechanical Blades--were created to control the causality born in that way using spiritual power.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"In short, controlled Keyou power is Tenju.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"...So that means.\""
+  },
+  {
+    "message": "Finally, I'm starting to understand what Miyako is trying to say."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"This 'wind' that I can see is nothing more than something controlled by the Origami?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"That's right. All you can perceive is the causality that has manifested in this world. You know nothing of the things writhing in the Darkness of Ignorance.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"But that's only natural.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Because Momiji, you can't 'see' Keyou, can you?\""
+  },
+  {
+    "message": "Miyako declares, looking utterly delighted."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"...I see, so there are things even I can't see.\""
+  },
+  {
+    "message": "It made a strange amount of sense."
+  },
+  {
+    "message": "The night of the crimson moon--when I fought Setsugekka. Back then, for some reason, I couldn't read Setsugekka's moves."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Then let me ask you in return--Miyako, can you see them?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"I can see them. Ever since I was old enough to remember, always.\""
+  },
+  {
+    "message": "Of course she can, otherwise Miyako would--"
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Wait a second. You can't just see Keyou--could it be that you can use the same power as them...!?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Heh, just as expected of you, Momiji. You've finally reached the answer.\""
+  },
+  {
+    "message": "Seeing Miyako's faint smile, I shudder--to my very core."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"That's right, what you can read is only the world of light. You can't read the world of darkness.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"That is your limit right now!!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Guh... h-how could something like that be possible...!?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Fufu, I'm not over there!!\""
+  },
+  {
+    "message": "Impossible. This is absolutely impossible. Because if that's true--"
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Miyako! Doesn't that mean you've stopped being human right now!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Haha, that's right!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"People who can see gradually drift away from being human. Regardless of whether they want to or not!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"But it's the same for swordsmen. As long as you keep being a swordsman, you'll little by little drift away from normal humans.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Momiji, you'll stop being a normal human eventually too.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"No, maybe you already have.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"After all, we're the 'Suzakuin'!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Guaaaah...!!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Our directions are just a little different, we're all walking the same path. So there's no point worrying about it.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"We're outcasts anyway--!!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Ugh, guh...!!\""
+  },
+  {
+    "message": "All of my attacks miss, and all of Miyako's attacks hit. It was the exact opposite of everything I had done up until now."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Guh... haah, hah, haaaah...!\""
+  },
+  {
+    "message": "Even when I think I have to defend, blades come flying from completely unimaginable directions. There's no way I could read something outside of causality."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Even so... there's no way I can give up...!!\""
+  },
+  {
+    "message": "I can't hold on any longer. Just standing was all I could manage."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Alright, shall we end this?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"...I can't afford to lose here.\""
+  },
+  {
+    "message": "For the sake of Nadeshiko and Tsubaki who fell, no matter what."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Miyako, prepare yourself--!!!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Farewell, Momiji. I'll have you die here.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"--Secret Ultimate Art, Suzaku Enbu!!!!!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Garyuu: Mumyoudou...!!!\""
+  },
+  {
+    "message": "Pouring all the strength I had left, I sent countless blades toward Miyako."
+  },
+  {
+    "message": "Yet those blades, which should have been overwhelmingly unavoidable, failed to hit."
+  },
+  {
+    "message": "With a single slash from Miyako clad in darkness, my consciousness was swiftly reaped--"
+  }
+]

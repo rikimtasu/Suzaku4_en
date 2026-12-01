@@ -1,0 +1,447 @@
+[
+  {
+    "name": "Tsubaki",
+    "message": "\"Hmm-hmm, hm~, hm~m, hm~m hmm-hmm~~\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Alright, looking good! Now then, shall we get going?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Phew, morning air really is the best.\""
+  },
+  {
+    "message": "The temperature is lower than usual, and I fill my lungs with the crisp air."
+  },
+  {
+    "message": "When I head to the training ground as usual--"
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Huh...?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Good morning, Tsubaki-sama.\""
+  },
+  {
+    "message": "Miyako-neesan was the only one left in the training ground, cleaning up."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"What's with that stiff attitude? Just talk to me normally.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hehe, this is normal for me when I am serving Ojou-sama.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"So, where is this Ojou-sama?\""
+  },
+  {
+    "message": "Even looking around, Sia-chan is nowhere to be seen."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"A teacher caught Ojou-sama's experimental Origami destroying the facility, so she was forcibly dragged away.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Again? Sia-chan really never learns.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Going by the usual routine, the lecture won't be over for another hour, so I thought I'd at least get some cleaning done in the meantime.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Then why not just act normal until then? Having you use polite language with me kind of gives me the creeps, Miyako-neesan.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Maybe I will. Using polite language with you feels pretty hollow to me too, Tsubaki.\""
+  },
+  {
+    "message": "Somehow, that's annoying in its own way."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"So, how are you feeling, Miyako-neesan?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Just like usual. Fit as a fiddle~\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I see. I'm fine too, but what about our sisters...\""
+  },
+  {
+    "message": "After returning to our original world, I immediately contacted Momiji-neesan and Nadeshiko-neesan."
+  },
+  {
+    "message": "I wanted to check if they remembered what happened inside the Sorcery Barrier created by Enmi's Insect Jar."
+  },
+  {
+    "message": "But neither of them remembered a thing."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Momiji-neesan would never forget, so maybe the jar summoned sisters from another timeline.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"You shouldn't think too deeply about it. Even if you uncover the Darkness of Ignorance, it's a given that only demons or serpents will crawl out.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Leave what you don't understand as it is. That's how you deal with the world of sorcery.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"...Yeah, you're right.\""
+  },
+  {
+    "message": "I'll leave what I don't understand as it is. I don't have any big complaints about that."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Come to think of it, Mikoto-san said she wanted to talk about this incident. Want to go see her?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Sure, let's do that.\""
+  },
+  {
+    "message": "Well, I guess it's fine to skip morning practice for one day."
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Oh, you're here, you two.\""
+  },
+  {
+    "message": "When we went to the infirmary, Sasaki-sensei was in the room as usual."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Good morning, Mikoto-san. It's rare to see you at the academy so early in the morning.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"I pulled an all-nighter. Once we're done talking, I'm going home to sleep.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Um, class is starting in a little while though...\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"So what? Not my problem. You won't die if you skip out for a day or so.\""
+  },
+  {
+    "message": "What is this delinquent school doctor even saying?"
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"In the first place, you guys are the reason I had to pull an all-nighter. I'd like a little respect here.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Is this about the jar?\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Yeah, the Spirit Agency finished their inspection and sent over the report.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"According to them, the cursed tool is definitely Enmi's Insect Jar. The exorcist who used it lost his spiritual power and was completely annihilated.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"That's good to hear.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I don't think that's good at all, though... Sasaki-sensei, does that mean that man died?\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"No, he used up his spirit and soul--the very source of his existence, including his spiritual power.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Normally, when someone dies, they might linger in this world as a grudge or an evil spirit, but he isn't even allowed that. It's literally complete annihilation.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"In short, he can't affect me in any way anymore, right?\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Yeah, that's right.\""
+  },
+  {
+    "message": "I see, so that's good news for Miyako-neesan."
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Still, those guys at the Spirit Agency were pretty shocked.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"They couldn't believe that a Special-Grade Cursed Relic they'd had no choice but to keep sealed because they couldn't destroy it was smashed to pieces so cleanly.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"What on earth did you do?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"The four of us combined our strength and went 'hyaaah!' and it broke.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"You girls are completely out of control. That thing isn't supposed to break so easily...\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Ahahaha...\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Isn't that just fine?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"With this, those bastards at the Spirit Agency will probably rethink their fucking condescending attitude toward the Suzakuin.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"As I said before, the one who used it was a former Exorcist of the Spirit Agency, and his motive was a twisted grudge.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Apparently, the man learned that the Suzakuin Family are descendants of fox-possessed folk, and he was dissatisfied that they're serving as the head of a martial clan.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"So, he targeted you, their descendants.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"And his reason for choosing the academy?\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"It seems the man had been boasting to his colleagues for a while that 'Sumiyoshi Academic Island is a filthy land created by the Suzakuin Family.'\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"That's why he insisted on making Sumiyoshi Academic Island the stage. Even to the point of warping 'Time' instead.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Isn't that just a misplaced grudge? What a nuisance.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"It really is, but the man had the talent to back it up.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"The skill to be recognized as an Exorcist at the Spirit Agency, and the status to be granted access to the Treasury Vault where cursed relics are stored.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"He abused those, took out the cursed relic, and used it.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Depending on the circumstances, it could have caused tremendous damage, but you girls kept it to a minimum.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"The folks at the Spirit Agency were grateful, too.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Fufu, I have not the slightest interest in the Spirit Agency's paper-thin gratitude that you can see right through.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"You're so cynical. At least accept it gracefully at a time like this.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"Anyway, the cursed relic in question has been destroyed. Rest assured, nothing like this will ever happen again.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"...Yes, you're right.\""
+  },
+  {
+    "name": "Mikoto",
+    "message": "\"And with that, we're done talking. I'm going home to sleep.\""
+  },
+  {
+    "message": "After talking with Sasaki-sensei, we somehow ended up walking to the park."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Sigh...\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"What's wrong, sighing like that?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"It's nothing, really.\""
+  },
+  {
+    "message": "The jar was destroyed, and a similar problem will never happen again. Of course, it's best if no problems happen at all."
+  },
+  {
+    "message": "But if there's just one thing I regret--"
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Momiji-neesan...\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"And Nadeshiko-neesan too...\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"...We'll never be able to see them again, will we?\""
+  },
+  {
+    "message": "I can never again see the sisters who fought alongside us back then. That thought clung to the back of my mind."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"What are you talking about, Tsubaki? Of course we can see them.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Momiji-neesan and Nadeshiko-neesan are right here in this world. Our real sisters.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"But the sisters from back then...\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Calm down and think about it. Older sisters who are younger than you? Use some common sense, that's impossible.\""
+  },
+  {
+    "message": "I know that. I know, but..."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Even so, I still think the time we spent together was real.\""
+  },
+  {
+    "message": "It still remains vivid in my memories. The image of my sisters, spending time together with me here at Murakumo Academy."
+  },
+  {
+    "message": "Both Momiji-neesan and Nadeshiko-neesan were students here once, walking these halls, crying and laughing just like me."
+  },
+  {
+    "message": "I don't want to pretend that time--which showed me my sisters so vividly--never happened."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Then we should just go see them again.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"See them? But that jar is already...\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Nadeshiko-neesan said she's free next week.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"And Momiji-neesan said she's coming back to our parents' house for the next break.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Huh? How do you know that, Neesan...?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"I figured you'd be lonely, so I asked them for you. Was I meddling?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"...No, thank you.\""
+  },
+  {
+    "message": "Miyako-neesan is hard to read."
+  },
+  {
+    "message": "But--she really is my older sister after all."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Hey, Miyako-neesan.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"What?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Let's go see them during the next break.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"You can go, Tsubaki. You don't really need me there, do you?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Yeah, but I want us to go together. Let's invite Momiji-neesan and Nadeshiko-neesan and bring them to the academy.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Good grief, you're such a spoiled little sister, Tsubaki~\""
+  },
+  {
+    "message": "I don't care what she thinks. Just one more time--I wanted the four of us to get together and talk."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Sigh, I suppose it can't be helped. Shall I ask Ojou-sama for some time off?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"All right, it's decided!\""
+  },
+  {
+    "message": "Let's have the four of us get together this coming break for the first time in a while."
+  },
+  {
+    "message": "I'll have my sisters tell me all sorts of stories about how they spent their time at this academy."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I'm so excited, Miyako-oneechan!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hehe, yeah.\""
+  },
+  {
+    "message": "I opened the call screen and started ringing my sisters."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Ah, hello? Long time no see, Neesan! Hey, about this coming break--\""
+  }
+]

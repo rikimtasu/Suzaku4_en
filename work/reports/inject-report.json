@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "output_overlay": {
+    "path": "d:\\Documents\\Suzaku4\\dist\\suzaku4_en.dat",
+    "entries": 4630,
+    "size": 273847,
+    "sha256": "921aa2314910138c57f19da34ca94e1eb02228b8f36fe32550bd6374d9a492f0"
+  },
+  "stats": {
+    "files_total": 22,
+    "files_translated": 21,
+    "files_missing_kept_original": 0,
+    "records_updated": 2616,
+    "names_updated": 2014,
+    "overflow_warnings": [],
+    "tag_errors": [],
+    "encoding_errors": [],
+    "overflow_warning_count": 0
+  }
+}

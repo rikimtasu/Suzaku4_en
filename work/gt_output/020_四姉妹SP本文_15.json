@@ -1,0 +1,557 @@
+[
+  {
+    "message": "The deadly battle with the Man in Black Darkness was over. Together, we stepped out of the arena."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Phew, all done, all done.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ahh, I'm beat! I'm so hungry~!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"After tearing up the place like that, that's all you have to say?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Man, everyone's totally battered.\""
+  },
+  {
+    "message": "Momiji-neesan, Nadeshiko-neesan, and Miyako-neesan all had their armor and clothes heavily dirtied and chipped in places from the fierce battle."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Momiji might be the grimiest one here.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hey, why me? It's not just me, you're just as bad, Miyako!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ehehe, maybe I'm the cleanest one out of all of us~.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Nadeshiko-neesan, the back of your outfit is torn pretty badly, though.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Eeh, really?!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Well, anyway, I guess that settles it. The guy using the jar is gone, so the barrier should disappear soon too.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"When that happens, it's goodbye, isn't it?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Oh, right. I totally forgot, we were gathered here from different 'Times', weren't we?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ehh, then I won't be able to see Miyako-chan and Tsubaki-chan as you are now anymore?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Yeah, we won't.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I see... so that's how it is...\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Isn't that fine? That was what we wished for, after all.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"The barrier disappears and we return to our original times. That's how it's supposed to be.\""
+  },
+  {
+    "message": "We couldn't stay trapped in this Sorcery Barrier forever. The time to part would inevitably come."
+  },
+  {
+    "message": "I knew that. I knew that, and yet--"
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Momiji-neesan, Nadeshiko-neesan...\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hey, Tsubaki, what's with the long face? It's not like anyone died--we're all alive and kicking.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Yeah, yeah! We won, so let's all celebrate!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Alright~, we're drinking tonight~!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"You never change, Momiji.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Of course! Something like this isn't going to change me! Even when I go back to my own world, I'll still be me.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Oh, but finding out that Miyako becomes seriously uncontrollable when she grows up was a good takeaway.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I'd better drill some ethics into her while I still can.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Ugh, no way.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Do you even have any ethics to begin with, Momiji-oneechan?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hey! Did you just casually say something super rude right now!?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I'm not expecting any ethics, but definitely stop Miyako-neesan from going to America.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"She'll definitely pick up some bad influences and bring them back.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Gotcha, I'll keep her under 24-hour surveillance.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Go ahead and try if you can.\""
+  },
+  {
+    "message": "As we were trading banter like that--"
+  },
+  {
+    "name": "Momiji",
+    "message": "\"...Oops, looks like my ride's already here.\""
+  },
+  {
+    "message": "Suddenly, Momiji-neesan's presence began to fade."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Sigh, and here I was planning to bring out my special non-alcoholic stash~. Oh well, guess I'll just have a celebratory drink after I get back.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Momiji-neesan!\""
+  },
+  {
+    "message": "I rushed over in a panic and took her hand."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Come on, I'm just going back to my own time. You don't need to worry so much.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I know, but still...\""
+  },
+  {
+    "message": "Even though I understood that, parting was still lonely."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"...You know what? At times like this, it's always Tsubaki who's the first to rush over.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"You've gotten strong, Tsubaki. I'm glad I got to see you.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Neesan...\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"The Tsubaki I know is still so little, chasing after our backs with everything she's got.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Knowing she grows up like this made me really happy.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"You're the Toujinegi now, aren't you, Tsubaki? Are you going to keep aiming to be an even stronger swordswoman?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Of course. I'm going to become a swordswoman who won't lose to any of you.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I see... Still, I wouldn't want you to end up like that.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Huh, what do you mean?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"You're smart, Tsubaki, so I think you're aware of it yourself, but I think you're still lacking as a swordswoman.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"But that's fine. Once you reach that point, you're no longer an ordinary person.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Maybe it's just me, Nadeshiko, and of course Miyako too, but we're already losing our sense of being ordinary people.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Then what about me...?\""
+  },
+  {
+    "message": "Will I never be able to catch up to my sisters."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hey Tsubaki, do you remember? When I suggested we hold the Sacred Martial Dedication, you were the one who said you didn't want to do it until the very end, weren't you?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"And when it came time to fight, you were the only one who shed tears, Tsubaki.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"That was just me being selfish...\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"No, that's not it, Tsubaki.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Getting angry at what you should be angry at, grieving over what you should grieve over, worrying about what you should worry about, and rejoicing in what you should rejoice in.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Out of all of us, you're the only one who faces human nature head-on like that, Tsubaki.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"You're more human than anyone else among us. I think that's far more important than being a swordswoman.\""
+  },
+  {
+    "message": "Hearing her say that, I'm taken aback. I had never once thought of it that way before."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"So, if any of us ever looks like we're about to stray from the human path--when that happens, I want you to stop us.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Because you're our anchor, and our last conscience.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"...Yeah, I got it.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hehe, thanks. You've grown into a good girl, Tsubaki.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Knowing that puts your big sister's mind at ease!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Momiji-neesan...\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Well then, Tsubaki--take care in your original world too!\""
+  },
+  {
+    "message": "Leaving those words behind, Momiji-neesan vanished."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"...Momiji-oneechan disappeared, didn't she?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"She went back, to her original world.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Yeah, right? That's the best thing, isn't it!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I want to get back soon too and do mutual-attack sparring with Kazuma-san again~!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Wait, wha--? I'm starting to disappear too!?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"You're next, Nadeshiko.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Nadeshiko-neesan...\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Waaah, it's so lonely having to part ways with you guys, Tsubaki-chan~!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I wanted to stay together longer, and I wanted to do way more mutual-attack sparring too!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Going out to all sorts of places, eating meals together... There was so much I still wanted to do~!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Hehe, you're just as lively as ever, Nadeshiko-neesan.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Yeah... but it can't be helped, right? Tsubaki-chan, Miyako-chan, and I all have to go back to our own worlds.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Yeah, it's goodbye.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Oh, then since it's the last time, let me say this.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I'm sorry... Tsubaki-chan. For not being reliable like Momiji-oneechan.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I wanted to protect you, Tsubaki-chan, but I had my hands full just dealing with myself. I'm a pretty useless big sister, aren't I?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"That's not true at all. Thank you, Nadeshiko-oneechan.\""
+  },
+  {
+    "message": "I hug the apologizing Nadeshiko-neesan tightly."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Sniff, sniff... You're such a good girl, Tsubaki-chan~!\""
+  },
+  {
+    "message": "Up until now, I had always looked at Nadeshiko-neesan as an older sister. There were even times I was disappointed by how pathetic she could be."
+  },
+  {
+    "message": "But seeing Nadeshiko-neesan when she's younger than me, I finally realized it. Nadeshiko-neesan is always giving it everything she's got."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Oh right, while we're at it, should we hug Miyako-chan too?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"I'll pass. Not when you put it as 'while we're at it.'\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Waaah, I said something unnecessary again!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Sniff, sniff, this is why I'm no good... I'm quitting being Touji Gon-guuji!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Come to think of it, there's a junior of mine who became a swordswoman because she admired my big sister, the Touji Gon-guuji.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"R-Really!? Am I actually being helpful to people?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Yeah, so it's okay.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Once we're back in our original world, I'll come introduce them to you.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Whoa~, thanks! I'll introduce Uino to you too! She's a super reliable partner!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"...Wait, I just remembered!!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Come to think of it, I got caught up in this barrier while I was running late for a match and heading to the station!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"W-What happens if we go back to our original world? Do we time-warp right back to that exact moment?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Who knows, we won't know until we go back.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"If we go back to that exact moment, I'm pretty much guaranteed to be late for the match, and if several days have passed, it's a guaranteed last-minute cancellation...\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Uwaaaah~~, wh-wh-what do I do, what do I do! Either way, Uino's gonna get mad at me~!!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I-I don't wanna go back after all! I don't wanna go back to our original world~~~~~~~!!\""
+  },
+  {
+    "message": "Letting out a loud scream, Nadeshiko-neesan's figure vanished."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Good grief, so noisy.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Hehe, just like Nadeshiko-neesan right up to the end.\""
+  },
+  {
+    "message": "She's probably going to get chewed out by that Uino-san person back in the original world."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"So we're the last ones. I guess things will go back to normal now.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"I wonder about that.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Huh, what do you mean?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"The reason I'm leaving the Sorcery Barrier is different from the three of you.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"For the three of you, it's because the jar was destroyed, but for me, it's because I'm the last one standing. I just hope the jar's pact doesn't take effect in some weird way.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"It grants power to the last person remaining, right?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"There's that, too, but it also adds a compulsion to obey the owner. Well, the owner isn't around anymore, though.\""
+  },
+  {
+    "message": "I see, so there's still something to worry about."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"It'll be fine, I'm sure.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"What are you basing that on?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Because you're Miyako-neesan.\""
+  },
+  {
+    "message": "I hate to admit it, but Miyako-neesan is stronger than any of us. So no matter what happens, she'll definitely pull through on her own."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Must be nice being so carefree, Tsubaki~. Well, I'll manage somehow.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Ah, our ride is here.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Finally. I hope Ojou-sama isn't worried.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I had a date planned with Touki-kun. I wonder if he's waiting for me.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"This time, I won't let anyone get in the way!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Take your bragging somewhere else. It's going to ruin my appetite.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Hmph, don't be jealous.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"As long as I have Ojou-sama, I am completely satisfied.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Is that really true?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Well then, shall we go home?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Yeah.\""
+  },
+  {
+    "message": "We look at each other."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Well then--see you later, Miyako-oneechan!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Yes, yes, do enjoy your happiness.\""
+  },
+  {
+    "message": "And so, Miyako-neesan and I vanished."
+  },
+  {
+    "message": "The world a single man had built from years of obsession disappeared without a trace--"
+  }
+]

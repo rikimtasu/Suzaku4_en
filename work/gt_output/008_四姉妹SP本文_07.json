@@ -1,0 +1,415 @@
+[
+  {
+    "name": "Tsubaki",
+    "message": "\"Haa, haa... I'm kind of tired...\""
+  },
+  {
+    "message": "My sisters really took a toll on my mental stamina."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Now, now, it just shows that even Tsubaki has her cute side.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"When we get back, I'm going to tattle on you to Father, Momiji-neesan.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Stop it! My future self is definitely going to be in trouble!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I wonder what I should do~\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Hey, you two.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I have something very important to tell you right now. I want you to listen carefully.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"What's wrong, Nadeshiko?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"You're unusually serious. All right, let's hear it.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"...I'm super hungry.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"If I don't get some calories soon, I'm going to lose all my energy!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"...Sigh.\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"I wondered what it was... good grief.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Nadeshiko-neesan is Nadeshiko-neesan, through and through.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"I was a fool for trying to listen to Nadeshiko seriously.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Hey!? Why are you reacting like that! I think my point is super important, you know!?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Nadeshiko-neesan is just right when she's a little low on energy.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"That's mean! If you say things like that, I'm going to cry!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Is that really something to appeal with crocodile tears?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Waaah, I'm hungry, I'm hungry, I'm hungry~!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"I haven't eaten anything since this morning! At this rate, if something happens, I won't even be able to swing my sword properly~!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Well, just as Nadeshiko says, it's probably better to fill our stomachs properly to deal with any unforeseen circumstances.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Yes, that! That's exactly what I wanted to say!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Nadeshiko's growling stomach aside, it's definitely true that we should eat something.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Then should we go buy something at the convenience store?\""
+  },
+  {
+    "message": "The convenience store we'd glanced at earlier was open as usual."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ehh, convenience store food is kinda meh~. I want to eat something more substantial.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"You're being picky even though we're in an abnormal situation...!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"B-But all four of us are finally together. I want to eat something tastier~\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Then I know just the place.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Eh, what, what? What are you gonna treat us to?\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"...I think I have a pretty good idea of what Momiji's thinking.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Heh heh heh, I won't let you down, so follow me.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"I have a feeling it's somewhere sketchy...\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"And so, when it comes to swordsmen, it's gotta be yakiniku!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Move a lot and eat a lot! Savor that protein! That's the true way of the swordsman, right!\""
+  },
+  {
+    "message": "Because we'd ordered like crazy right off the bat, the table was already packed with all kinds of meat without a single gap."
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hmph, I knew it.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"You really love yakiniku, Momiji-neesan.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"If it's yakiniku, I love it too!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Alright everyone, grill what you like and eat what you like~!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Oh, this salted tongue might already be done.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Yay, I'm gonna eat, I'm gonna eat~!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hey everyone, this territory is mine alone. I'm raising it to the optimal state, so don't go taking it without asking!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Stop saying such finicky things. We're gonna eat it all anyway, so we might as well just keep grilling.\""
+  },
+  {
+    "message": "Miyako-neesan lined up the meat with enough vigor to cover the entire grill."
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hey, Miyako, don't throw kalbi into my territory!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"It's fine, it's fine~, kalbi is delicious! Let's keep grilling as much as we have~!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hafu, hamu... Mmm~ Shoveling meat into my mouth with rice soaked in this sauce is, to put it mildly, the absolute best!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Aww~, I was just about to eat that piece of meat~!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hmph, any meat that steps foot into my territory belongs to me. No complaints accepted!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"If you're gonna say that... take this!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hey, don't just eat my skirt steak when it was 4 seconds away from being grilled to perfection!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Sooo good~ As expected, the meat you raise is always cooked to perfection, Momiji-oneechan~\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Curse you... This unreasonable usurpation is unforgivable! Nadeshiko, from this moment on, I consider you my meat-nemesis!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"The grill is a battlefield, after all. You can eat whatever you like.\""
+  },
+  {
+    "message": "Miyako-neesan deftly collects pieces from the edges where no one else is reaching. Then, the moment a spot opens up on the grill, she tosses more meat on."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Yeah, this one's almost done too.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Wide open!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"What are you doing, Nadeshiko-neesan?! That one was mine!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Ehehe~, first come, first served!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Yakiniku isn't about being fast! What are you gonna do if it's still raw?!\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Hmm~? I'm totally fine with that, though?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"This girl...! Honestly, what kind of stomach does she have?\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Oh, I'll take this one too~\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hehe, I'm not giving you my meat.\""
+  },
+  {
+    "message": "Miyako-neesan knocks aside the metal chopsticks Nadeshiko-neesan reached out with using her own."
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Mmm, so that's how you're gonna play it... Then how about this!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"That one's mine too. If you want some, look elsewhere.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Why you--! I won't lose!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"Hmph, thinking you can steal meat from me with that level of chopstick skill is naive.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Hey, you two, don't start a battle on top of the grill!\""
+  },
+  {
+    "name": "Miyako",
+    "message": "\"That's not happening. Yakiniku is serious business, after all.\""
+  },
+  {
+    "name": "Nadeshiko",
+    "message": "\"Damn it, take this, and this!\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Good grief, so restless.\""
+  },
+  {
+    "message": "The two of them deftly wield their metal chopsticks, locked in a back-and-forth battle. Thanks to that, I can barely get any meat."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Ugh, this is why I didn't want to do yakiniku.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Now, now, don't say that. Here, I'll give you this.\""
+  },
+  {
+    "message": "Momiji-neesan secretly hands me a plate piled with meat from the side."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Can I eat this?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Yeah, I grilled it myself, so it's cooked to perfection!\""
+  },
+  {
+    "message": "When I stuff my cheeks with the meat she gave me, the savory meat and rich sauce blend together, hitting me with an intense umami."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Mmh, it's delicious... Thank you, Momiji-neesan.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hehe, you're welcome.\""
+  },
+  {
+    "message": "Eating Momiji-neesan's meat together with fluffy, freshly cooked white rice was beyond delicious."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Come to think of it, something like this happened in the past too, didn't it?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"It did, it did. The time Nadeshiko snatched up all the meat left and right so you couldn't eat at all and ended up crying, Tsubaki.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"R-Really?\""
+  },
+  {
+    "message": "I'm not sure if I cried or not, but I clearly remember yakiniku almost becoming a trauma for me."
+  },
+  {
+    "message": "And also how, just like now, Momiji-neesan helped me out."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"For all you say, you're always watching over everyone, aren't you, Momiji-neesan?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Well of course, all three of you are my cute little sisters. I want you to be happy if at all possible.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Though I think you'd all do fine on your own even if I didn't do anything. You're all stronger than your average swordsman, after all.\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"You just want an excuse to leave us alone, don't you? You're lazy at heart, Momiji-neesan.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Don't say that~ I'm trying my best too, you know~\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Yes, yes, it's fine. I know.\""
+  },
+  {
+    "message": "When I entered Murakumo Academy, Momiji-neesan was swamped with work. I think there were plenty of times she couldn't even leave the dorm."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "(Even so, she was probably worrying about me)"
+  },
+  {
+    "message": "Meeting her in person like this lets me feel Momiji-neesan's thoughtfulness. That made me just a little bit happy."
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Hey, Momiji-neesan.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hmm?\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Having yakiniku together like this once in a while isn't bad, huh.\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"Hehe, yeah!\""
+  },
+  {
+    "name": "Tsubaki",
+    "message": "\"Well then, shall we join the fray too?\""
+  },
+  {
+    "name": "Momiji",
+    "message": "\"You bet! Like heck we're gonna let Nadeshiko and Miyako have it all to themselves~!\""
+  },
+  {
+    "message": "With that, both Momiji-neesan and I joined the heated battle unfolding atop the iron grill."
+  }
+]

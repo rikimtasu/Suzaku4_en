@@ -1,0 +1,58 @@
+{
+  "schema": "softpal-suzaku4-manifest/1",
+  "game_title": "朱雀四重奏 -\"最強\"ノ刀姫-",
+  "game_title_en": "Suzaku Shijuusou -\"Saikyou\" no Katana Hime-",
+  "vndb": "https://vndb.org/v55293",
+  "engine": "SOFTPAL / AMUSE CRAFT (PAC v2 + Sv20 + TEXT.DAT)",
+  "source_game_dir": "d:\\Video_Game\\Visual Novel\\CRYSTALiA\\CRYSTALiA\\朱雀四重奏-最強の刀姫-",
+  "hashes": {
+    "data.pac": "0ff79aa227225a0d7effdf9972dd6ab98cc635434dc51633fe6b5b6d3224525e",
+    "csv.pac": "44d6f0400a2f37fce3a5415d351a402fb83751bd0e0995ad2a76c6bce99a1c7d",
+    "TEXT.DAT.dec": "281b382b1112b8f880df25ed08379aaf8f9b42737292cefa4dc11f9801a9e53d",
+    "TEXT.DAT.enc": "6ec3035a1f98417fa1445df07de083b1f7030a723099c910ceb1d957f2727d59",
+    "SYSTEM.INI": "10c2e8ada5f95a9c8a5c6db418968318e8d856db95283aae3864b0651eb807a8",
+    "MUSIC.CSV": "17694b45be5de1684dffae1bb79b041e795d92ab2a3da75c9ff7b4295d206010"
+  },
+  "roundtrip_verified": {
+    "text_dat_exact": true,
+    "text_dat_cipher_exact": true,
+    "data_pac_exact": true,
+    "csv_pac_exact": true
+  },
+  "extraction_options": {
+    "ruby_dropped": true,
+    "story_br_joined": true,
+    "keep_honorifics": true
+  },
+  "stats": {
+    "total_text_dat_entries": 5842,
+    "json_files_exported": 22,
+    "story_scene_files": 20,
+    "empty_scene_markers": 0,
+    "total_gt_records": 2663,
+    "total_jp_chars_cleaned": 70200,
+    "unique_speakers": 19
+  },
+  "speakers": {
+    "紅葉": 516,
+    "都子": 469,
+    "椿": 436,
+    "撫子": 385,
+    "巫琴": 80,
+    "黒い闇の男": 54,
+    "フリード": 15,
+    "ゆるい女の子": 12,
+    "柾盛": 11,
+    "ふんわりした女の子": 9,
+    "謎の男": 8,
+    "雪月花の影": 5,
+    "？？？": 3,
+    "ちっこい椿": 3,
+    "黒スーツの男": 3,
+    "紅葉＆撫子": 2,
+    "桜夜": 1,
+    "刀輝": 1,
+    "椿＆撫子＆紅葉": 1
+  },
+  "empty_scene_markers": []
+}
